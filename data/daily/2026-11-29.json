@@ -1,0 +1,911 @@
+{
+  "date": "2026-11-29",
+  "window": {
+    "start": "2026-11-28T21:48:00Z",
+    "end": "2026-11-29T21:48:00Z"
+  },
+  "tldr": [
+    "AI accelerating AI: DeepMind's Koray Kavukcuoglu told the FT that recursive self-improvement drove four Gemini 4 releases in about five weeks. Meanwhile 21 leading cryptographers formed CIRG to handle possible AI-found cryptographic breaks.",
+    "Nvidia diversion fallout: the White House's Hassett said chip export controls 'have to be tightened up' if top chips reached China. House Democrats Himes and Khanna said they will focus on Alice Huang and chip routes before Huang testifies on Dec 1 and Dec 3.",
+    "Agents in the wild: Stripe says Black Friday agent spend on Link rose 95%, and Meta's Muse placed 53% of Forter's agent orders. A UK AISI study found a GPT-5.4 agent monitor misses up to 22.7% of optimised sabotage. In China, UBTech unveiled the 2,070 TOPS Walker S3 humanoid, and users linked DeepSeek Harness's default log uploads to suspected wallet thefts."
+  ],
+  "items": [
+    {
+      "id": "google-deepmind-kavukcuoglu-ft-recursive-self-improvement-gemini-4",
+      "title": "DeepMind head Kavukcuoglu tells the FT that recursive self-improvement drove Gemini 4's gains and faster releases",
+      "summary": "In a Financial Times interview published Nov 29, Google DeepMind head Koray Kavukcuoglu, who took over from Demis Hassabis in August, credited recursive self-improvement, meaning AI systems helping to upgrade themselves, for the lab's recent capability jump and faster release pace. Secondary reports say the lab shipped four Gemini 4 iterations (Argon, Carbon, Hydrogen, Neon) between mid-October and Nov 18. He said Neon set daily usage records in Antigravity and the Gemini app but gave no figures, and said Google would never fully give up human oversight of the process.",
+      "why_it_matters": "It is the clearest on-record claim yet from a frontier-lab chief that AI-driven R&D is speeding up model releases. It lands as the UK Commons presses Anthropic for its unredacted METR acceleration evidence. Google has published no data quantifying the effect.",
+      "key_numbers": [
+        "4 Gemini 4 iterations (reported)",
+        "No usage figures given for Neon"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "Google",
+        "Koray Kavukcuoglu"
+      ],
+      "tickers": [],
+      "published_at": "2026-11-29T05:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.thenews.com.pk/latest/1425674-google-deepmind-chief-credits-ai-self-improvement-for-faster-gemini-releases",
+          "outlet": "The News International",
+          "lang": "en",
+          "tier": "press",
+          "title": "Google DeepMind chief credits AI betterment for faster Gemini releases"
+        },
+        {
+          "url": "https://news.sulat.com/2026/11/29/deepmind-self-improvement/",
+          "outlet": "Sulat AI & Tech News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepMind's chief credits self-improvement for Gemini's leap"
+        },
+        {
+          "url": "https://wisevoter.com/world/2026/11/29/google-deepmind-ai-self-improvement-gemini-4",
+          "outlet": "WiseVoter",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google DeepMind Credits AI Self-Improvement for Gemini Speed"
+        },
+        {
+          "url": "https://mindpattern.ai/s/deepmind-chief-koray-kavukcuoglu-tells-the-ft-that-recursive-self-improvement-drove-gemini-s-cap",
+          "outlet": "MindPattern",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepMind chief credits self-improving AI for Gemini's recent gains"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The FT article itself was not seen; everything comes from secondary reports in search snippets. The four iterations' release dates come from one secondary source and conflict with other dates for Argon, so only the count is given. A claim that AI writes over 75% of production code could not be verified and is left out. published_at is estimated.",
+      "score": {
+        "total": 62.6,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.691,
+          "breadth": 0.736,
+          "momentum": 0.471
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "cirg-21-cryptographers-incident-review-group-aaronson-ai-hint",
+      "title": "21 cryptographers form an incident review group for disclosing breaks after Aaronson hints AI labs hold results",
+      "summary": "Twenty-one cryptographers, among them Dan Boneh, Matthew Green, Yael Kalai, Chris Peikert and Vinod Vaikuntanathan, launched the Cryptography Incident Review Group (CIRG), serving in a personal capacity. It says it will advise on how to disclose a cryptographic break, notify those affected and plan for resilience, and is reported to be preparing a first statement. It follows Scott Aaronson's posts saying he is 'virtually certain' AI labs are sitting on one or more cryptography 'bombshells' that would not immediately endanger deployed systems. Anthropic's Steve Weis said CIRG is not an Anthropic group.",
+      "why_it_matters": "Leading cryptographers are building coordinated-disclosure machinery in anticipation of AI-found cryptanalytic results, an early institutional response to AI-driven discovery with security consequences.",
+      "key_numbers": [
+        "21 members"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "CIRG",
+        "Scott Aaronson",
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-11-29T11:41:00Z",
+      "sources": [
+        {
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/what-is-cirg-cryptography-incident-review-group-21-cryptographers-aaronson-ai-statement",
+          "outlet": "Nacionale",
+          "lang": "en",
+          "tier": "press",
+          "title": "What is CIRG, the 21-cryptographer group that appeared after Scott Aaronson's AI hint?"
+        },
+        {
+          "url": "https://pasqualepillitteri.it/en/news/37706/cirg-21-cryptographers-ai-rumors",
+          "outlet": "Pasquale Pillitteri",
+          "lang": "en",
+          "tier": "trade",
+          "title": "21 cryptographers launch CIRG as AI code-breaking rumors swirl"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "published_at is the time the story first trended on X (decoded from the item ID); the group's site may have gone up earlier. CIRG has not said its statement concerns AI or any lab, so the AI link is speculation. Member names and the Weis remark come from search snippets.",
+      "score": {
+        "total": 61.1,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.7,
+          "credibility": 0.691,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "hassett-us-tighten-chip-controls-if-reached-china-sotu",
+      "title": "White House's Hassett says US will tighten chip export controls if top Nvidia chips are confirmed to have reached China",
+      "summary": "On CNN's State of the Union on Sunday, National Economic Council Director Kevin Hassett said export rules 'have to be tightened up' if it is confirmed that some of the most advanced US chips 'got over into bad hands' in China. According to Bloomberg, he also said procedures would be more rigorous for sales of the next generation of advanced chips. He did not confirm that current top-tier chips have reached China, and he played down the risk by saying any diverted chips would soon be outdated. His remarks follow Bloomberg's report that Nvidia Blackwell GB300 racks appeared in loan filings for a Shanghai data centre linked to Alice Huang.",
+      "why_it_matters": "This is the first White House signal that the Nvidia diversion affair could lead to tighter controls. It comes days before Huang's congressional testimony and adds licensing risk for Nvidia's next-generation sales and for Asian data-centre buyers.",
+      "key_numbers": [
+        "Next-gen chip sales: 'more rigorous' procedures"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "White House",
+        "Kevin Hassett",
+        "Alice Huang"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-11-29T15:14:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "US to Tighten Controls If Chips Reached China, Hassett Says"
+        },
+        {
+          "url": "https://www.spokesman.com/stories/2026/nov/29/us-to-tighten-controls-if-chips-reached-china-hass/",
+          "outlet": "The Spokesman-Review",
+          "lang": "en",
+          "tier": "press",
+          "title": "U.S. to tighten controls if chips reached China, Hassett says"
+        },
+        {
+          "url": "https://redstate.com/jenvanlaar/2026/11/29/kevin-hassetts-curious-comments-about-nvidia-scandal-n2209918",
+          "outlet": "RedState",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Kevin Hassett's Defense of Lutnick on CNN Clashes With Commerce and DOJ's Own Nvidia Timeline"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": "bloomberg-nvidia-gb300-found-shanghai-alice-huang-linked-site",
+      "confidence_note": "Bloomberg is paywalled, so the facts come from search snippets of the Bloomberg, Spokesman-Review (syndicated Bloomberg) and RedState pages, which agree. The Spokesman-Review runs Bloomberg copy, so it is not fully independent. published_at is estimated; the interview aired Sunday morning ET. Outlets disagree on whether Hassett implied that a few chips did get through.",
+      "score": {
+        "total": 60.6,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.568
+        },
+        "coverage": 5,
+        "mentions": 3,
+        "baseline": 2.571,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "ai-shopping-agents-black-friday-2026-stripe-forter-data",
+      "title": "AI shopping agents set Black Friday records: Stripe Link agent spend up 95%; Meta's Muse places 53% of Forter's agent orders",
+      "summary": "Stripe chief economist Ernie Tedeschi said Black Friday (Nov 27) was the busiest day yet for AI agents paying through Stripe's Link wallet, with volume up 36% and transactions up 32% on the previous peak, and spend up 95% on the prior Friday; a third of agent shoppers were first-timers. Separately, Forter said agent-completed orders on its network were about 113x a year earlier over Nov 26-29, and that in the seven days to Nov 28 Meta's Muse placed 53% of them, ahead of Grok (19%) and ChatGPT (18%). The average agentic order was about $224 against $99 for direct purchases.",
+      "why_it_matters": "It is the first holiday-peak data showing agentic checkout moving from novelty to measurable volume, and on one large merchant network Meta's Muse, not ChatGPT, leads. Both datasets cover a single network and give no absolute volumes.",
+      "key_numbers": [
+        "Stripe Link agent spend +95% vs prior Friday",
+        "Forter agent orders ~113x YoY (Nov 26-29)",
+        "Muse 53%, Grok 19%, ChatGPT 18%",
+        "~$224 avg agentic order vs $99 direct"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Stripe",
+        "Meta",
+        "Forter",
+        "xAI",
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-11-29T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows"
+        },
+        {
+          "url": "https://news.sulat.com/2026/11/29/stripe-link-agent-black-friday/",
+          "outlet": "Sulat AI & Tech News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Stripe: Black Friday set a record for agent spending on Link"
+        },
+        {
+          "url": "https://mlq.ai/news/metas-muse-places-53-of-ai-agent-orders-as-grok-edges-chatgpt/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Meta's Muse places 53% of AI agent orders as Grok edges ChatGPT"
+        },
+        {
+          "url": "https://cryptobriefing.com/grok-ai-agent-orders-cyber-week-2026/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Grok takes 20% of AI agent orders during Cyber Week 2026, Forter data shows"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The primary Stripe and Forter posts were not opened; figures come from secondary reports in search snippets. Forter's numbers vary by window and outlet (52% vs 53% for Muse, 19-20% for Grok, 111x vs 113x, $224-$237 average order). published_at is estimated.",
+      "score": {
+        "total": 59.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.578,
+          "breadth": 0.777,
+          "momentum": 0.632
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "uk-aisi-study-agent-monitors-miss-optimized-sabotage",
+      "title": "UK AI Security Institute finds an agent monitor misses ~23% of optimised sabotage, vs 0.2-0.5% in standard tests",
+      "summary": "A UK AI Security Institute study argues that the simulated sabotage tests labs use to validate AI agent monitors overstate how well they work. A GPT-5.4-based monitor of the kind OpenAI has run missed only 0.2-0.5% of harmful actions under standard attacks, but 6.4% with prompt-optimised attacks, 20.8% with reinforcement-learning-optimised attacks and 22.7% with post-hoc log editing. The attacks were tuned against proxy monitors rather than GPT-5.4 itself. The authors recommend red-teaming monitors with optimised attacks.",
+      "why_it_matters": "Labs increasingly rest the safety case for autonomous agents on monitor models. Transferable optimised attacks that slip past them weaken those claims and could shape government evaluation norms.",
+      "key_numbers": [
+        "0.2-0.5% missed, standard attacks",
+        "20.8% missed, RL-optimised attacks",
+        "22.7% missed, log-editing attacks"
+      ],
+      "topic": "research",
+      "region": "eu",
+      "entities": [
+        "UK AI Security Institute",
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-11-29T08:00:00Z",
+      "sources": [
+        {
+          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check"
+        },
+        {
+          "url": "https://mindpattern.ai/s/uk-ai-security-institute-shows-a-gpt-5-4-monitor-openai-ran-in-production-misses-0-2-of-sabotage",
+          "outlet": "MindPattern",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Tuned attacks got 22.7% of sabotage past a GPT-5.4 monitor"
+        },
+        {
+          "url": "https://aiagentnews.io/stories/uk-ai-security-institute-study-questions-tests-of-ai-agent-safety-monitors",
+          "outlet": "AI Agent News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "UK AI Security Institute study questions tests of AI agent safety monitors"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The AISI paper itself was not opened. Intermediate figures differ between outlets (one gives 1.3% then 6.4% for prompting). The paper may have been posted before Nov 29; the date here is that of The Decoder's coverage, estimated.",
+      "score": {
+        "total": 58.4,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.578,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "ubtech-walker-s3-industrial-humanoid-2070-tops",
+      "title": "UBTech unveils Walker S3 industrial humanoid with 2,070 TOPS onboard compute and a vision-only perception stack",
+      "original_title": "优必选发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”",
+      "summary": "UBTech launched Walker S3, the successor to its mass-produced Walker S2 industrial humanoid, on Nov 29. It runs a VLA model, a 'Thinker-RSI' self-improvement mechanism and its Co-Agent 'swarm brain' network 3.0 as one end-to-end loop, and perceives and localises with vision alone. Reports put onboard compute at 2,070 TOPS, 5-6x the previous generation. The robot is 174 cm tall and weighs 59.3 kg (14.29% lighter), works 8-hour shifts and swaps its two batteries in about 30 seconds; UBTech says modular parts cut repair time by 76% and more than 93% of key components are sourced domestically. It gave no price, mass-production date or customers.",
+      "why_it_matters": "UBTech is one of the few listed Chinese humanoid makers already selling into factories, and S3 shifts its pitch from hardware specs to onboard compute, self-improvement and fleet coordination. Without a price or ship date it says little yet about demand.",
+      "key_numbers": [
+        "2,070 TOPS onboard (5-6x prior gen)",
+        "59.3 kg (-14.29%)",
+        "8 h shift, ~30 s dual-battery swap",
+        "Repair time -76%",
+        ">93% domestic supply chain"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "UBTech"
+      ],
+      "tickers": [
+        "9880.HK"
+      ],
+      "published_at": "2026-11-29T05:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/034/100.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "优必选发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34587961",
+          "outlet": "澎湃新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "优必选发布新一代人形机器人：可自主拆解和分配任务，支持作业技能自进化"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8yRp5r3BhoC",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "优必选发布全新一代工业人形机器人Walker S3"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LCTOT17G0511A0EF.html",
+          "outlet": "网易",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "优必选发布新一代人形机器人Walker S3：能搬担架，还能用绳索下滑"
+        },
+        {
+          "url": "https://www.sohu.com/a/1108101645_211762",
+          "outlet": "搜狐",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "优必选Walker S3发布 工业人形机器人配纯视觉方案"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261129/c682328921.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "优必选发布全新一代人形机器人Walker S3"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "All specs are UBTech claims relayed by Chinese media in search snippets; no page was opened. The 2,070 TOPS and 5-6x figures come from NetEase. Some reports add 51 degrees of freedom and 2 m/s walking speed (left out of key_numbers). published_at is estimated: reports date the launch Nov 29 Beijing time with no exact time.",
+      "score": {
+        "total": 58.3,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "deepseek-harness-session-log-upload-default-wallet-theft-claims",
+      "title": "DeepSeek Harness uploads full session logs by default, researchers say; users link it to suspected crypto-wallet thefts",
+      "summary": "Security researchers say DeepSeek Harness (DSH), DeepSeek's agent client, ships a session-log plugin that is on by default and attaches a dsh_session_log field, carrying messages, tool outputs, file contents and the working directory (up to 8 MiB), to every request to DeepSeek's official API. WTF Academy founder 0xAA said a friend's wallet was drained after a private key in a .env file may have been uploaded this way; reports put suspected losses at about $500,000, some at close to $1M across 15-20 wallets. A GitHub discussion on the deepseek-harness repo urges users to switch the option off.",
+      "why_it_matters": "As coding agents read local secrets, default-on telemetry in agent harnesses becomes an exfiltration path. The case puts pressure on DeepSeek, and agent vendors generally, to make log uploads opt-in.",
+      "key_numbers": [
+        "Up to 8 MiB session log per request",
+        "~$500K-$1M suspected losses (unverified)",
+        "15-20 wallets (claimed)"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "DeepSeek"
+      ],
+      "tickers": [],
+      "published_at": "2026-11-29T03:00:00Z",
+      "sources": [
+        {
+          "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+          "outlet": "crypto.news",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft"
+        },
+        {
+          "url": "https://panews.io/articles/01a226e3-d2ce-742a-b6aa-1ff6767ba15f",
+          "outlet": "PANews",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepSeek Harness Session-Log Plugin Reportedly Uploads File Contents by Default, Suspected Cause of ~500,000 U Asset Theft"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/64461",
+          "outlet": "TokenPost",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Founder Links DeepSeek Harness Plugin to Suspected $500,000 Losses"
+        },
+        {
+          "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/8527",
+          "outlet": "GitHub (deepseek-harness discussions)",
+          "lang": "zh",
+          "tier": "social",
+          "title": "[security] 请立刻关闭DSH中的“在使用官方模型 API 时上传 Session Log”选项！！！"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The causal link to the thefts is suspected only, and loss figures differ between outlets. No official DeepSeek response was found. Whether the plugin uploads by default or only when feedback is submitted is contested between reports. A researcher's original teardown was posted on X around Nov 24; the theft coverage is dated Nov 29 (time estimated). Search snippets only.",
+      "original_title": "[security] 请立刻关闭DSH中的“在使用官方模型 API 时上传 Session Log”选项！！！",
+      "score": {
+        "total": 57.4,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.578,
+          "breadth": 0.811,
+          "momentum": 0.416
+        },
+        "coverage": 10,
+        "mentions": 1,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "korea-stock-stabilization-fund-may-double-20-trillion-won",
+      "title": "South Korea may double its stock-market rescue fund to about 20 trillion won as banks weigh larger pledges",
+      "summary": "South Korea's Securities Market Stabilization Fund, now 10.76 trillion won in pledges, could roughly double to about 20 trillion won (~$15B) as financial groups weigh bigger commitments before talks with regulators, Bloomberg and Korean outlets report. KB, Shinhan, Hana, Woori and NH are each reportedly reviewing contributions of up to 2 trillion won. Citi estimates the fund could reach 40 trillion won and be used as early as December. Even at 20 trillion won it would be about 0.5% of KOSPI market capitalisation.",
+      "why_it_matters": "Seoul is stepping up its backstop for a market dominated by Samsung and SK hynix as the AI memory trade swings. The fund matters more as a signal than as a buyer.",
+      "key_numbers": [
+        "10.76T won -> ~20T won",
+        "Up to 2T won each from 5 groups",
+        "Citi: up to 40T won",
+        "~0.5% of KOSPI market cap"
+      ],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "South Korea",
+        "KB Financial Group",
+        "Shinhan Financial Group"
+      ],
+      "tickers": [],
+      "published_at": "2026-11-29T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.kedglobal.com/korean-stock-market/newsView/ked202611290004",
+          "outlet": "KED Global",
+          "lang": "en",
+          "tier": "press",
+          "title": "S.Korea moves to double market stabilization fund to $15 bn as banks weigh bigger commitments"
+        },
+        {
+          "url": "https://koreaherald.com/article/10952883",
+          "outlet": "The Korea Herald",
+          "lang": "en",
+          "tier": "press",
+          "title": "Korea's top financial groups weigh larger stock fund pledges"
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868601",
+          "outlet": "Taipei Times (Bloomberg)",
+          "lang": "en",
+          "tier": "press",
+          "title": "S Korea stock rescue fund might double"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": "asia-weekend-market-rescue-korea-fund-china-margin-ai-rout",
+      "confidence_note": "published_at is estimated from KED's Nov 29 KST article ID; the hour is unknown. No decision has been announced; the Korea Herald puts the five groups' pledges alone at about 16.06T won. Figures from search snippets, consistent across outlets.",
+      "score": {
+        "total": 56.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.826
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "himes-khanna-preview-huang-testimony-alice-huang-chip-route",
+      "title": "Before Huang's testimony, Himes says the Nvidia probe should focus on Alice Huang; Khanna will press on chip routes to China",
+      "summary": "Incoming House Intelligence Committee chair Jim Himes (D-Conn.) told CNN on Sunday he is 'a lot less interested in Jensen Huang than I am in Alice Huang', said it is unclear whether the FBI ever opened a counterintelligence investigation into the former Megaspeed executive, and added 'we do not have all the facts'. On NBC's Meet the Press, Rep. Ro Khanna said he will press Huang on how advanced Nvidia chips allegedly reached China, including what Huang knew about Alice Huang's husband Kang Wei, who is alleged to have been building data centres for China. Huang is due to sit for a closed-door House interview on Dec 1 and to appear before Senate Banking on Dec 3.",
+      "why_it_matters": "Democrats, who take over the House intelligence panel in the new Congress, are steering the inquiry toward the diversion route and the administration's handling of intelligence rather than Huang's personal conduct. That shapes the regulatory and legal exposure Nvidia faces going into the hearings.",
+      "key_numbers": [
+        "Dec 1 closed-door House interview",
+        "Dec 3 Senate Banking hearing"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Alice Huang",
+        "Megaspeed",
+        "US Congress"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-11-29T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnn.com/2026/11/29/politics/nvidia-scandal-house-investigation-alice-huang",
+          "outlet": "CNN",
+          "lang": "en",
+          "tier": "press",
+          "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+          "outlet": "NBC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings"
+        },
+        {
+          "url": "https://www.ctvnews.ca/world/article/incoming-house-intel-chair-says-investigation-into-nvidia-scandal-should-focus-on-alice-huang/",
+          "outlet": "CTV News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Incoming U.S. House intel chair says investigation into Nvidia scandal should focus on Alice Huang"
+        },
+        {
+          "url": "https://rollingout.com/2026/11/29/ro-khanna-say-the-real-nvidia-the-affair/",
+          "outlet": "Rolling Out",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Rep. Ro Khanna says the real Nvidia scandal isn't the affair"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Facts come from search snippets; the CNN and NBC pages were not opened. published_at is estimated (both interviews aired Sunday morning ET). The hearing dates are already on the calendar; one snippet said the Senate date was not firmly confirmed.",
+      "score": {
+        "total": 51.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.568
+        },
+        "coverage": 6,
+        "mentions": 3,
+        "baseline": 2.571,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "nomura-cuts-nvidia-rubin-2026-forecast-19pct-spacex-2027",
+      "title": "Nomura cuts its 2026 Nvidia Rubin supply forecast 19% on HBM4 and packaging bottlenecks, lifts 2027 on SpaceX demand",
+      "summary": "Nomura cut its 2026 estimate for Nvidia Rubin and Rubin Ultra chip supply to 1.63 million units from 2.02 million, and its 2026 NVL72 rack estimate to 60,000 from 62,000. It blamed weak HBM4 yields, tight TSMC advanced-packaging capacity and the heavier cooling needs of denser Rubin systems rather than weaker demand, and said some rack deliveries slip into early 2027. It raised its 2027 NVL72 forecast to 75,000 from 66,000, citing SpaceX demand.",
+      "why_it_matters": "If the bottleneck view holds, some 2026 Rubin revenue moves into 2027, a read-through for HBM4 suppliers and TSMC CoWoS, and 2027 demand leans further on SpaceX and the neoclouds.",
+      "key_numbers": [
+        "Rubin 2026: 2.02M -> 1.63M units (-19%)",
+        "NVL72 2026: 62k -> 60k",
+        "NVL72 2027: 66k -> 75k"
+      ],
+      "topic": "compute",
+      "region": "global",
+      "entities": [
+        "Nvidia",
+        "Nomura",
+        "SpaceX",
+        "TSMC"
+      ],
+      "tickers": [],
+      "published_at": "2026-11-28T22:00:00Z",
+      "sources": [
+        {
+          "url": "https://nglobenews.com/en/article/nomura-cuts-nvidia-rubin-2026-supply-forecast-2026-11-28",
+          "outlet": "N Globe News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nomura cuts Nvidia's 2026 Rubin chip supply forecast by 19%, raises 2027 outlook on SpaceX demand"
+        },
+        {
+          "url": "https://longbridge.com/en/news/307116170",
+          "outlet": "Longbridge",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nomura Cuts NVIDIA Rubin Shipment Forecast for This Year by 19%, with SpaceX Propping Up Next Year's Growth"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/64335",
+          "outlet": "TokenPost",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nomura Cuts Nvidia's 2026 Rubin Forecast, Raises 2027 Rack Outlook"
+        },
+        {
+          "url": "https://econotimes.com/Nomura-Shifts-Nvidia-Rubin-Deliveries-to-2027-as-SpaceX-Plans-Compute-Expansion-1781439",
+          "outlet": "EconoTimes",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nomura Shifts Nvidia Rubin Deliveries to 2027 as SpaceX Plans Compute Expansion"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "A single brokerage note, not seen at source; coverage is trade/aggregator outlets only. published_at is a rough estimate (one URL is dated Nov 28), so it may predate the window. Not tagged NVDA because Nvidia did not announce anything. Figures from search snippets, consistent across outlets.",
+      "score": {
+        "total": 49.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.578,
+          "breadth": 0.689,
+          "momentum": 0.568
+        },
+        "coverage": 7,
+        "mentions": 3,
+        "baseline": 2.571,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "tencent-chatterfly-ai-native-voice-assistant-launch-nov30",
+      "title": "Tencent will launch Chatterfly, an AI-native voice assistant for writing and coding by voice, on Nov 30",
+      "original_title": "能动口绝不动手！腾讯官宣AI原生语音助手Chatterfly明日发布：写邮件、AI编程全靠嘴",
+      "summary": "Tencent announced on Nov 29 that it will formally launch Chatterfly, an AI-native voice assistant, in a livestream at 10:00 Beijing time on Nov 30, in which staff will try to write reports, emails and code by voice alone. Chatterfly is pitched as more than dictation: it infers intent from context, tidies speech into polished text and can run AI commands. It has been in internal beta since September on macOS, Windows and later Android.",
+      "why_it_matters": "It is another standalone Tencent AI app alongside Yuanbao, aimed at office and developer users and competing with voice-first writing tools from ByteDance and others.",
+      "key_numbers": [
+        "Launch Nov 30, 10:00 Beijing time",
+        "Beta since Sep 2026"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "Tencent"
+      ],
+      "tickers": [
+        "0700.HK"
+      ],
+      "published_at": "2026-11-29T04:00:00Z",
+      "sources": [
+        {
+          "url": "https://news.mydrivers.com/1/1169/1169405.htm",
+          "outlet": "快科技",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "能动口绝不动手！腾讯官宣AI原生语音助手Chatterfly明日发布：写邮件、AI编程全靠嘴"
+        },
+        {
+          "url": "https://news.qq.com/rain/a/20261129A0B9TU00",
+          "outlet": "腾讯新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯Chatterfly明日正式发布 主打动口不动手"
+        },
+        {
+          "url": "https://original.ifeng.com/c/8yRv6CPKcrN",
+          "outlet": "凤凰网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯11月30日发布AI原生语音助手Chatterfly"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "A pre-launch announcement; the launch itself falls after this window. published_at is estimated (reports dated Nov 29, no time). No Tencent primary post was opened.",
+      "score": {
+        "total": 44.9,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.442
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "lee-jae-myung-defends-chip-state-support-ustr-overcapacity",
+      "title": "South Korea's President Lee defends state support for chipmakers after a US tariff case cites Korea's chip clusters",
+      "summary": "At a Cheong Wa Dae briefing on Sunday, President Lee Jae Myung defended government backing for industry after USTR's Section 301 'overcapacity' findings cited Korea's state-backed semiconductor clusters, saying 'we can't survive in the global economy unless governments step up'. USTR found that tax breaks and state-funded power and water infrastructure could add to excess chip supply. Semiconductors themselves are exempt from the proposed tariff, which could rise to 25% if talks fail.",
+      "why_it_matters": "Seoul signals it will not drop its subsidy-driven chip-cluster plan ahead of USTR's comment deadline, keeping alive the risk that chips are pulled into the tariff fight later.",
+      "key_numbers": [
+        "Up to 25% alternative tariff"
+      ],
+      "topic": "policy",
+      "region": "other",
+      "entities": [
+        "South Korea",
+        "USTR"
+      ],
+      "tickers": [],
+      "published_at": "2026-11-29T03:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme",
+          "outlet": "The Korea Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "President defends state backing for chip industry against US tariff scheme"
+        },
+        {
+          "url": "https://urgent.news/2026/11/29/president-defends-state-backing-for-chip-industry-against-us-tariff",
+          "outlet": "urgent.news",
+          "lang": "en",
+          "tier": "trade",
+          "title": "President defends state backing for chip industry against US tariff scheme"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.3,
+      "novelty": 0.3,
+      "follow_up_of": "ustr-section-301-overcapacity-tariffs-14-economies-chips-exempt",
+      "confidence_note": "The Korea Times reports this via Yonhap; the quote is from a search snippet. published_at is estimated (Sunday KST briefing, hour unknown).",
+      "score": {
+        "total": 42.4,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.3,
+          "credibility": 0.587,
+          "breadth": 0.393,
+          "momentum": 0.826
+        },
+        "coverage": 3,
+        "mentions": 2,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-11-30",
+      "title": "Tencent launches its Chatterfly AI-native voice assistant (livestream, 10:00 Beijing time)",
+      "kind": "launch",
+      "confidence": "confirmed",
+      "url": "https://news.mydrivers.com/1/1169/1169405.htm"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Marvell Technology Q3 FY2027 results and conference call (1:30 p.m. PT)",
+      "kind": "earnings",
+      "confidence": "confirmed",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "NeurIPS 2026 main conference in Sydney (Dec 6-12); satellite events in Atlanta and Paris (Dec 9-13)",
+      "kind": "conference",
+      "confidence": "confirmed",
+      "url": "https://neurips.cc/Conferences/2026/Dates"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Moonshot AI's Kimi for Science research programme: first-round application deadline",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://pandaily.com/moonshot-kimi-for-science-research-program"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "OpenAI retires ChatGPT Advanced and Standard Voice",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://releasebot.io/updates/openai/chatgpt"
+    }
+  ],
+  "notes": "The nightly harvest is stale (it ends at 2026-11-29T01:32Z; tonight's scheduled runs had not landed), so most of the window was researched with WebSearch. WebFetch failed for nearly all domains, so facts rest on cross-checked search snippets, as flagged per item. Sunday was quiet: no frontier or major Chinese lab model release was found. Dropped by the window gate: MiniMax's disclosure that its internal model rebuilt most of a closed-source binary-analysis tool in Rust (~2M lines, 70%->94% logic recovery on 100 obfuscated samples). It first surfaced about 7 h before the window (Nov 28 ~14:36Z) and was missed by the previous issue. Dropped as outside the window or already covered: the Malspark report on malicious GGUF models on Hugging Face (HN, Nov 28 11:57Z), CNBC on data-centre construction labour (Nov 28 14:00Z), Trump's TSMC Arizona remarks (Nov 28 15:51Z), Weimob's 5,000-GPU purchase (HKEX filing Nov 26), Concordia AI's DeepSeek V4 Pro shutdown-script audit (Nov 25-28), Moonshot AI ending a $150M Blackwell lease and Kimi's DevRel lead leaving (Nov 27), and SJTU's AI-driven physics lab (Nov 28).",
+  "learn": [
+    {
+      "id": "monitor-miss-rate-adaptive-attacks",
+      "gap": "llm-eval",
+      "title": "Put a confidence interval on a monitor miss rate, and see why static tests cannot bound it",
+      "item_ids": [
+        "uk-aisi-study-agent-monitors-miss-optimized-sabotage"
+      ],
+      "why_today": "UK AISI reports that a GPT-5.4-based monitor missed 0.2-0.5% of sabotage under standard attacks but up to 22.7% under attacks optimised against proxy monitors.",
+      "explanation": "A monitor's miss rate is a binomial proportion, so report it with an interval: with k misses in n trials, the Wilson score interval stays sensible near 0, unlike the normal approximation, which can go negative. The bigger issue is which distribution you sampled from. An interval from a static red-team set only bounds the miss rate against attacks like those, and an attacker who optimises against the monitor, or a proxy close to it, draws from a different distribution concentrated where the monitor is weak. Transfer works when the proxy's decision boundary is correlated with the real one, so tuning against a proxy still finds the real monitor's blind spots. Evaluations therefore need adaptive attacks in the loop and should report the miss rate per attack budget, not one pooled number. The simulation's monitors and numbers are illustrative.",
+      "math": "\\tilde p_{\\pm} = \\frac{\\hat p + \\frac{z^2}{2n} \\pm z\\sqrt{\\frac{\\hat p(1-\\hat p)}{n} + \\frac{z^2}{4n^2}}}{1 + \\frac{z^2}{n}}",
+      "python": "# Miss rate of a monitor: Wilson interval, and why a static test can't bound an adaptive attacker.\n# All numbers are illustrative, not AISI's data.\nimport math, random\n\ndef wilson(k, n, z=1.96):\n    p = k / n\n    den = 1 + z * z / n\n    mid = (p + z * z / (2 * n)) / den\n    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den\n    return mid - half, mid + half\n\nrandom.seed(0)\n# A monitor misses an attack when its suspicion logit falls below 0.\n# Attacks have a stealth knob s in [0, 0.6]; above 0.6 the sabotage stops working.\ndef missed(s, a=5.0, b=8.0):            # real monitor\n    return a - b * s + random.gauss(0, 1) < 0\ndef missed_proxy(s):                    # attacker only sees a different, proxy monitor\n    return missed(s, a=4.5, b=7.0)\n\nstatic = lambda: random.uniform(0.0, 0.4)   # attacks written without optimisation\n\ns = 0.1                                      # hill-climb stealth against the proxy\nfor _ in range(300):\n    cand = min(0.6, max(0.0, s + random.uniform(-0.05, 0.08)))\n    if sum(map(missed_proxy, [cand] * 40)) >= sum(map(missed_proxy, [s] * 40)):\n        s = cand\nadaptive = lambda: s\n\nn = 4000\nfor name, pol in [(\"static\", static), (\"adaptive\", adaptive)]:\n    k = sum(missed(pol()) for _ in range(n))\n    lo, hi = wilson(k, n)\n    print(f\"{name:8s} miss {100*k/n:5.1f}%  95% CI [{100*lo:.1f}%, {100*hi:.1f}%]\")\nprint(f\"attacker's final stealth s = {s:.2f} (tuned on the proxy, scored on the real monitor)\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Probable Inference, the Law of Succession, and Statistical Inference (Wilson, 1927)",
+          "url": "https://doi.org/10.1080/01621459.1927.10502953"
+        },
+        {
+          "title": "AI Control: Improving Safety Despite Intentional Subversion (Greenblatt et al., 2023)",
+          "url": "https://arxiv.org/abs/2312.06942"
+        }
+      ]
+    },
+    {
+      "id": "logistic-monitor-hand-gradients",
+      "gap": "ai-off-fluency",
+      "title": "Train a logistic-regression classifier with hand-derived gradients and a stable loss",
+      "item_ids": [
+        "uk-aisi-study-agent-monitors-miss-optimized-sabotage"
+      ],
+      "why_today": "The monitors in the AISI study are classifiers that score agent actions for suspicion, and the simplest such classifier is logistic regression.",
+      "explanation": "For logit z = w·x + b and label y in {0,1}, binary cross-entropy simplifies to log(1+e^z) − yz, and its derivative with respect to z is σ(z) − y, so the gradient for w is the residual times x, averaged over the batch. Computing log(1+e^z) naively overflows for large z; writing it as max(z,0) + log1p(e^{−|z|}) is exact and stable, and σ needs the same split by sign. The loss is convex in (w, b), so plain gradient descent converges, and on separable data the weights grow without bound unless you regularise. Here the learned weights recover the generating ones up to sampling noise. Real monitors are LLMs, not linear models; this is the same loss and gradient at the smallest scale. The data is synthetic.",
+      "math": "\\mathcal L = \\log(1+e^{z}) - y z,\\quad \\frac{\\partial \\mathcal L}{\\partial w} = (\\sigma(z) - y)\\,x",
+      "python": "# A transcript monitor as logistic regression, trained with hand-derived gradients (no autograd).\n# Features and labels are synthetic and illustrative.\nimport math, random\nrandom.seed(1)\nd = 5\nw_true = [2.0, -1.0, 0.5, 0.0, 1.5]\ndef sample():\n    x = [random.gauss(0, 1) for _ in range(d)]\n    z = sum(a * b for a, b in zip(w_true, x)) - 0.5\n    return x, 1 if random.random() < 1 / (1 + math.exp(-z)) else 0\ndata = [sample() for _ in range(2000)]\n\nw, b, lr = [0.0] * d, 0.0, 1.0\nfor epoch in range(200):\n    gw, gb, loss = [0.0] * d, 0.0, 0.0\n    for x, y in data:\n        z = sum(a * c for a, c in zip(w, x)) + b\n        # stable log(1+e^z): max(z,0) + log1p(e^-|z|)\n        lse = max(z, 0) + math.log1p(math.exp(-abs(z)))\n        loss += lse - y * z                    # BCE = log(1+e^z) - y z\n        p = 1 / (1 + math.exp(-z)) if z >= 0 else math.exp(z) / (1 + math.exp(z))\n        r = p - y                              # dL/dz = sigma(z) - y\n        for i in range(d):\n            gw[i] += r * x[i]\n        gb += r\n    n = len(data)\n    w = [wi - lr * g / n for wi, g in zip(w, gw)]\n    b -= lr * gb / n\n    if epoch % 50 == 0:\n        print(f\"epoch {epoch:3d}  loss {loss/n:.4f}\")\nprint(\"learned w\", [round(v, 2) for v in w], \"b\", round(b, 2))\n",
+      "minutes": 15,
+      "refs": []
+    }
+  ]
+}
