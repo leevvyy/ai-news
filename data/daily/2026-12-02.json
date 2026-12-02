@@ -1,0 +1,2265 @@
+{
+  "date": "2026-12-02",
+  "window": {
+    "start": "2026-12-01T21:48:00Z",
+    "end": "2026-12-02T21:48:00Z"
+  },
+  "tldr": [
+    "OpenAI is bringing Dots, its always-on agents, to the $20 ChatGPT Plus plan worldwide, including the EEA, UK and Switzerland for the first time. Most users previously needed the $100 plan, so the entry price falls by $80 a month.",
+    "Nvidia's China-chip scandal widened: the DOJ subpoenaed Nvidia as a witness, not a target, in chip-smuggling probes, and general counsel Tim Teter was questioned by House lawmakers. Those lawmakers had already accused Jensen Huang of 'willful blindness' after nearly 12 hours of testimony, and said he admitted some chips were diverted to China.",
+    "China moves to domestic compute: DeepSeek's Ascend 950 production code puts revenue per card-hour at $17.6, about 37% of an unnamed rival's $47.5, and Huawei-compute stocks surged. Reuters says Tencent may shift up to half of a ≥¥30B 2027 Nvidia budget to local chips, with Alibaba and ByteDance also shifting spend."
+  ],
+  "items": [
+    {
+      "id": "openai-dots-chatgpt-plus-worldwide-eea-mobile-redesign",
+      "title": "OpenAI brings its always-on Dots agent to $20 ChatGPT Plus worldwide, including the EEA, UK and Switzerland",
+      "summary": "OpenAI is rolling out Dots, the always-on agents it launched in September, to ChatGPT Plus subscribers worldwide. Until now most users needed the $100-a-month plan, so the entry price falls by $80 a month. The rollout is gradual and reaches the European Economic Area, the UK and Switzerland for the first time. US Plus and Pro users can let a dot pay through ChatGPT Wallet and fill in saved 1Password or ChatGPT Password Manager logins. A redesigned ChatGPT mobile app adds a Dots tab.",
+      "why_it_matters": "Moving a compute-heavy agent from a $100 plan to the $20 tier puts always-on agents in front of OpenAI's largest paying base and raises the price pressure on Meta's Muse and other assistant products. Fortune reports OpenAI credits improved efficiency for the move.",
+      "key_numbers": [
+        "$20/month Plus (was $100 for most users)",
+        "-$80/month entry price",
+        "10,000+ plug-ins (TechCrunch)",
+        "EEA, UK, Switzerland added"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T14:30:00Z",
+      "sources": [
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "outlet": "OpenAI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Bringing dots to more people in ChatGPT"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Rolls Out Its Always-On Agent, Dots, to More Users"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "outlet": "The Verge",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI just dropped the cost of Dots by $80 a month"
+        },
+        {
+          "url": "https://fortune.com/2026/12/02/openai-makes-compute-heavy-dots-available-for-lower-subscription-tier-citing-improved-efficiency/",
+          "outlet": "Fortune",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI ramps up fight with Meta Muse by making its Dots agentic assistant available to more users"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability",
+          "outlet": "9to5Mac",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability"
+        }
+      ],
+      "coverage": 12,
+      "impact": 0.7,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "openai.com could not be fetched from the sandbox. The details come from search summaries of TechCrunch, 9to5Mac, Fortune, Android Authority and OpenAI's help centre. The harvest dated the OpenAI post 2026-12-01T19:09Z in one feed and 2026-12-02T00:00Z in another, so the post may predate the window start by about 2.6h. The press embargo lifted at 14:30Z Dec 2. Help-centre and press reports say usage is 'temporarily extended' and that dots will soon get their own email addresses. The 10,000+ plug-ins figure is from a TechCrunch snippet only.",
+      "score": {
+        "total": 72.8,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.5,
+          "credibility": 0.879,
+          "breadth": 0.865,
+          "momentum": 0.771
+        },
+        "coverage": 12,
+        "mentions": 4,
+        "baseline": 1.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "doj-subpoenas-nvidia-witness-blanche-not-target-teter-house-interview",
+      "title": "DOJ subpoenas Nvidia as a witness in smuggling probes; Blanche says it is not a target as Teter testifies",
+      "summary": "The Justice Department has served Nvidia with subpoenas in recent weeks as a witness, not a target, in criminal probes into suspected smuggling of AI chips to China, including the investigation of Singapore's Megaspeed and suspected diversion of Super Micro products, according to Bloomberg, which reported it first, plus ABC News and NBC. Attorney General Todd Blanche said on Fox News that the department's several illegal-chip-sale investigations do not include Nvidia, calling the company a good corporate citizen that is cooperating. The same day, Nvidia general counsel Tim Teter sat for a closed-door interview with the same House lawmakers who questioned Jensen Huang, who had told them Teter ran export-control compliance and customer due diligence. Nvidia said it cooperates with all government requests for information.",
+      "why_it_matters": "Witness status and Blanche's public statement lower the risk of criminal exposure for Nvidia itself, but the subpoenas show DOJ's diversion cases are now reaching into Nvidia's own records, and Teter's compliance role is the next focus for Congress.",
+      "key_numbers": [
+        "Subpoenas served over the past ~2-3 weeks",
+        "Nvidia: witness, not target"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "US Department of Justice",
+        "Megaspeed",
+        "US Congress"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-02T15:44:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "DOJ Isn't Investigating Nvidia Over Chip Sales, Blanche Says"
+        },
+        {
+          "url": "https://abc30.com/story/nvidia-subpoenaed-justice-department-part-investigation-alleged-china-ai-chip-smuggling-sources/20110613/",
+          "outlet": "ABC News (ABC30)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia subpoenaed by Justice Department as part of investigation into alleged China AI chip smuggling: Sources"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies"
+        },
+        {
+          "url": "https://qz.com/doj-subpoenas-nvidia-witness-china-chip-smuggling-probe-120226",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "DOJ subpoenaed Nvidia as witness in China chip-smuggling probe"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang",
+          "outlet": "PBS NewsHour",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia's top lawyer faces House questions after marathon interview with Jensen Huang"
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned",
+          "outlet": "Al Jazeera",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia CEO back on US Capitol Hill as company's top lawyer is questioned"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": "huang-house-testimony-dec1-denies-leak-alice-huang-not-spy",
+      "confidence_note": "Bloomberg's original subpoena story was not seen directly; subpoena details (timing, Super Micro/Megaspeed scope) come from search snippets of ABC/Quartz/aggregators relaying Bloomberg. Blanche quote paraphrased from search summaries of CNBC/Bloomberg. No readout of Teter's interview was available by the end of the window. published_at = first harvest sighting of the ABC story (Bloomberg's was earlier, time unknown). Pages could not be fetched; summaries come from multiple search results.",
+      "score": {
+        "total": 71.9,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.777,
+          "momentum": 0.709
+        },
+        "coverage": 9,
+        "mentions": 6,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "deepseek-deepinfer-ascend-950-production-code-cost-table-huawei-stocks",
+      "title": "DeepSeek's production Ascend 950 inference code shows ~37% of a rival's revenue per card; Huawei-compute stocks surge",
+      "original_title": "DeepSeek晒昇腾950对比表：单卡每小时118元，约为竞品37%",
+      "summary": "DeepSeek has open-sourced production-grade code for running its DeepInfer inference framework on Huawei Ascend 950 NPUs. The update adds fused attention, Mega Gate/Mega-MHC, FP8 einsum, native DeepSelect, batch-invariant inference and deterministic sampling, and the code serves DeepSeek-V4.1-Flash under Apache-2.0. DeepSeek says it already carries large-scale V4.1 Flash user traffic. Its published comparison, picked up widely on Dec 2, puts gross revenue per Ascend 950DT card-hour at $17.6 (about ¥118), against $47.5 for an unnamed competitor that the community takes to be Nvidia's GB series. Ascend throughput and latency figures also trail. On Dec 2 Huawei-Ascend concept stocks led the A-share market: the concept index rose more than 6% intraday and Changshan Beiming hit its fifth straight limit-up.",
+      "why_it_matters": "This is the first time a top Chinese lab has published production economics for domestic accelerators: they are usable at scale but still earn roughly a third per card. That gap shapes how fast Chinese labs and cloud buyers can move off Nvidia.",
+      "key_numbers": [
+        "$17.6 (~¥118) revenue per Ascend card-hour vs $47.5 for the competitor (~37%)",
+        "Prefill 26.03K vs 77.74K tok/s per card",
+        "Decode 7.409K vs 17.84K tok/s per card",
+        "TTFT P50 277ms vs 205ms",
+        "Changshan Beiming 5th straight limit-up",
+        "Huawei-Ascend concept index +6% intraday"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "DeepSeek",
+        "Huawei"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T03:44:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/deepseek-ai/DeepInfer",
+          "outlet": "DeepSeek (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "deepseek-ai/DeepInfer"
+        },
+        {
+          "url": "https://www.ithome.com/1/035/314.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性"
+        },
+        {
+          "url": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612023945204462.html",
+          "outlet": "东方财富",
+          "lang": "zh",
+          "tier": "press",
+          "title": "000158百万封单，五连板！DeepSeek重磅官宣，华为算力概念火了（附名单）"
+        },
+        {
+          "url": "https://www.21jingji.com/article/20261202/herald/a1118d972ecce9076c21efed77a6278f.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "DeepSeek开源昇腾推理代码！华为概念走强，常山北明5连板"
+        },
+        {
+          "url": "https://post.smzdm.com/p/al34nw8e/",
+          "outlet": "什么值得买",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "DeepSeek开源生产级昇腾推理代码：昇腾卡每小时挣17.6美元，与「某竞品」的差距仍在"
+        }
+      ],
+      "coverage": 13,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": "deepseek-deepinfer-inference-framework-open-sourced",
+      "confidence_note": "DeepSeek's announcement went out on Dec 1, with first reports at about 14:48Z (IT之家/QQ), roughly 7 hours before the window. The Dec 1 issue missed it. published_at is set to the Dec 2 A-share reaction (03:44Z); the cost-table story appeared at 05:11Z. The GitHub README dates the Ascend update '2026.11.28' and shows performance only as Pareto charts. The per-card revenue and throughput table comes from search-snippet summaries of Chinese coverage (Zhihu, smzdm) of DeepSeek's post, not from a page I opened. Revenue is gross, at idle-time prices and 80% prefill load. The competitor is anonymous; the Nvidia GB attribution is community inference. Stock moves are intraday or midday figures. The DeepInfer/Ascend 155T tokens/day figure is unverified.",
+      "score": {
+        "total": 70.9,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.885,
+          "momentum": 0.354
+        },
+        "coverage": 13,
+        "mentions": 1,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "reuters-tencent-alibaba-bytedance-shift-2027-nvidia-budgets-domestic-chips",
+      "title": "Reuters: Tencent, Alibaba and ByteDance shift part of 2027 Nvidia budgets to domestic chips",
+      "summary": "Tencent, Alibaba and ByteDance are shifting part of their 2027 budgets for Nvidia chips and offshore Nvidia compute to domestic suppliers, Reuters reported citing four people familiar, after last month's Commerce rule made it harder to rent Nvidia capacity in Southeast Asian data centres. Tencent had planned at least 30 billion yuan of Nvidia spending next year and may move up to half to local suppliers, chiefly Huawei, and also Tencent-backed Enflame; Alibaba plans to raise spending on its T-Head unit, and ByteDance is putting more into its own chips and buying from Huawei and Cambricon. The amounts are not final, and Chinese production capacity may limit how much can shift.",
+      "why_it_matters": "Losing China's largest buyers would cut Nvidia's remaining China and offshore revenue, and the shift would add to demand for Huawei and Cambricon at a time when domestic supply is already short.",
+      "key_numbers": [
+        "≥¥30B Tencent 2027 Nvidia plan",
+        "Up to half could shift"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Tencent",
+        "Alibaba",
+        "ByteDance",
+        "Nvidia",
+        "Huawei"
+      ],
+      "tickers": [
+        "0700.HK",
+        "9988.HK"
+      ],
+      "published_at": "2026-12-02T04:19:00Z",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
+          "outlet": "Reuters (via Yahoo Finance)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say"
+        },
+        {
+          "url": "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/",
+          "outlet": "TrendForce",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Tencent, Alibaba, ByteDance Reportedly Shift 2027 NVIDIA Budgets Toward Domestic Chips as U.S. Curbs Tighten"
+        },
+        {
+          "url": "https://thenextweb.com/news/tencent-alibaba-bytedance-nvidia-budgets-chinese-chips",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "China's tech giants reportedly shift Nvidia budgets to domestic chips"
+        },
+        {
+          "url": "https://www.voachinese.com/a/tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-20261202/8230407.html",
+          "outlet": "美国之音中文网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算"
+        },
+        {
+          "url": "http://stock.10jqka.com.cn/20261202/c682450860.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "消息称腾讯、阿里、字节将英伟达预算转向国内芯片"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/tencent-alibaba-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs",
+          "outlet": "Free Malaysia Today (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": "tencent-cut-loss-making-businesses-fund-2027-chip-purchases",
+      "confidence_note": "Anonymous sources; companies did not comment and Nvidia declined to comment. Outlets convert ¥30B at different rates ($4.2B vs $4.5B), so the dollar figure is left out. published_at taken from the Yahoo article ID (04:19Z). Related to the earlier item tencent-cut-loss-making-businesses-fund-2027-chip-purchases, but this is a separate story. China desk: the Reuters original was blocked; Chinese reprints confirm the Tencent/Alibaba/ByteDance shift, but the ¥30bn Tencent figure appears in some snippets only.",
+      "original_title": "消息称腾讯、阿里巴巴、字节跳动将 2027 年用于英伟达芯片的部分采购预算转向国产芯片",
+      "score": {
+        "total": 70.0,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.583
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "house-lawmakers-huang-willful-blindness-admitted-chips-diverted",
+      "title": "Lawmakers say Huang admitted some Nvidia chips were diverted to China, accuse him of 'willful blindness'",
+      "summary": "After Jensen Huang's nearly 12-hour closed-door House interview on Dec 1, Foreign Affairs chair Brian Mast said the testimony showed \"a very willful blindness\" on national-security risk and called the answers \"certainly not satisfactory\"; China Select Committee chair John Moolenaar made a similar charge. Ranking Democrat Gregory Meeks said Huang now agrees that some Nvidia chips had been diverted to China, contrary to earlier denials. A Republican committee summary said Huang could not recall how many chips Nvidia sold to Megaspeed, the revenue involved, or why sales stopped, and that he pointed to general counsel Tim Teter as responsible for export compliance.",
+      "why_it_matters": "The admission that chips leaked, after Nvidia's earlier denials, strengthens the case for tighter controls in Congress and helped push Nvidia shares down about 3% on Dec 2, ahead of Huang's Senate Banking hearing.",
+      "key_numbers": [
+        "~11-12 hours of closed-door testimony"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "US Congress",
+        "Megaspeed"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-01T23:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Jensen Huang accused of 'willful blindness' by lawmaker as another says he admitted Nvidia chips were smuggled to China"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+          "outlet": "Tom's Hardware",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Jensen Huang accused of 'willful blindness' over testimony given in committee hearings, admitted chips were diverted to China"
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868788",
+          "outlet": "Taipei Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "US lawmakers accuse Huang of willful blindness"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/",
+          "outlet": "CBS News",
+          "lang": "en",
+          "tier": "press",
+          "title": "After evasive House hearing, here's what Jensen Huang previously said about China and chip smuggling"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": "huang-house-testimony-dec1-denies-leak-alice-huang-not-spy",
+      "confidence_note": "published_at is an estimate (CNBC's Dec 1 evening story; exact time not seen); lawmakers spoke after the session ended late Dec 1 ET, which may fall just before the window. No transcript; accounts are lawmakers' characterizations, and some coverage says Huang also distanced himself from claims Nvidia itself diverted chips.",
+      "score": {
+        "total": 66.4,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.777,
+          "momentum": 0.709
+        },
+        "coverage": 9,
+        "mentions": 6,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "google-gemini-4-live-live-translate-audio-models",
+      "title": "Google launches Gemini 4 Live and Live Translate audio models, citing 0.39s time to first audio",
+      "summary": "Google released two real-time audio models. Gemini 4 Live cuts time to first audio to 0.39 seconds, which Google says is more than 3x faster than Gemini 3.8 Live. Gemini 4 Live Translate covers 70+ languages and cuts the wait before translation starts from over 3 seconds to under 2. Live ships in the Gemini app, Search Live and Antigravity, and to developers through AI Studio and the Gemini Live API with 2,000+ preset voices. Live Translate is rolling out in Google Translate and Meet. All generated audio carries a SynthID watermark.",
+      "why_it_matters": "Speed is now the main contest in voice agents. Coverage says the reported API prices undercut ElevenLabs and OpenAI's flagship voice models, and the models also power the Google eyewear going on sale Dec 10.",
+      "key_numbers": [
+        "0.39 s time to first audio",
+        ">3x faster than Gemini 3.8 Live",
+        "70+ languages (Live Translate)",
+        "translation wait 3.20 s → 1.83 s",
+        "$3 / $12 per 1M audio tokens in/out (reported)",
+        "2,000+ preset voices"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "Google"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-02T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "outlet": "Google",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate"
+        },
+        {
+          "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+          "outlet": "Google DeepMind",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Gemini 4 Audio - Model Card"
+        },
+        {
+          "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+          "outlet": "9to5Google",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more"
+        },
+        {
+          "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+          "outlet": "VentureBeat",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x"
+        },
+        {
+          "url": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/",
+          "outlet": "Android Authority",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google rolls out Gemini 4 Live, cutting voice response times by over 3x"
+        },
+        {
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The publish time is estimated as 17:00Z Dec 2. All coverage is dated Dec 2, but the exact hour was not seen. The latencies are Google's own tests. API pricing ($3/$12 per 1M audio tokens for Live, $3.50/$21 for Translate) comes from The Decoder and wpnews, not from Google's pricing page. The 3.20s→1.83s figure is from a single report. The Gemini/Google pages were not fetched (search summaries only).",
+      "score": {
+        "total": 63.8,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.88,
+          "breadth": 0.736,
+          "momentum": 0.416
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "openai-jalapeno-chips-sb-energy-300mw-texas-talks",
+      "title": "OpenAI in talks to put ~300 MW of its Broadcom-designed 'Jalapeño' chips in an SB Energy Texas data centre",
+      "summary": "OpenAI is negotiating to lease space for about 300 MW of its custom Jalapeño AI chips, co-designed with Broadcom, at SoftBank-owned SB Energy's 1.2 GW Stargate campus in Milam County, Texas, The Information reported. The campus plans buildings of roughly 300 MW and 450 MW. SB Energy is talking to lenders about borrowing billions at interest rates reportedly in the high teens, and Broadcom has weighed some form of credit support. Nothing is final.",
+      "why_it_matters": "It would be one of the first large-scale deployments of OpenAI's in-house silicon, which reduces its dependence on Nvidia. High-teens borrowing costs show how expensive the financing for the AI build-out has become.",
+      "key_numbers": [
+        "~300 MW of Jalapeño chips",
+        "1.2 GW campus",
+        "High-teens % debt pricing (reported)"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "SB Energy",
+        "Broadcom",
+        "SoftBank"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T00:53:00Z",
+      "sources": [
+        {
+          "url": "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center",
+          "outlet": "The Information",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI in Talks to Put Its 'Jalapeño' AI Chips in SB Energy Data Center"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-talks-deploy-300-111420902.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Reportedly in Talks to Deploy 300 MW of Custom AI Chips at SB Energy's Texas Data Centre"
+        },
+        {
+          "url": "https://ca.investing.com/news/stock-market-news/openai-in-talks-to-place-custom-chips-in-sb-energy-data-center-the-information-93CH-4989364",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI in talks to place custom chips in SB Energy data center- The Information"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Single-origin report (The Information, paywalled); details seen only through search summaries and rewrites. No confirmation from OpenAI, SB Energy or SoftBank. Broadcom's role is unclear.",
+      "score": {
+        "total": 62.4,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.771
+        },
+        "coverage": 5,
+        "mentions": 4,
+        "baseline": 1.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "openai-cash-burn-45b-2026-80pct-above-plan",
+      "title": "The Information: OpenAI now expects to burn about $45B of cash in 2026, roughly 80% above plan",
+      "summary": "OpenAI expects cash burn of about $45 billion this year, roughly 80% above its February forecast, after spending surged in the second half, The Information reported; the FT said investors were given the same figure. It projects about $35 billion of 2026 revenue rising to roughly $105 billion in 2027, with burn of about $40 billion next year. Reports say only about $11 billion of a planned $20 billion round has arrived.",
+      "why_it_matters": "The overshoot raises OpenAI's dependence on outside capital just as its funding round reportedly struggles. That puts pressure on partners that are exposed to its compute commitments.",
+      "key_numbers": [
+        "~$45B 2026 cash burn",
+        "~80% above Feb plan",
+        "~$35B 2026 revenue",
+        "~$105B 2027 revenue target"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-01T18:36:00Z",
+      "sources": [
+        {
+          "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
+          "outlet": "The Information",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts"
+        },
+        {
+          "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI expects to burn $45bn in cash this year, The Information reports"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/02/openai-is-burning-45-billion-this-year-80-more-than-it-planned/",
+          "outlet": "24/7 Wall St.",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Is Burning $45 Billion This Year, 80% More Than It Planned"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "First seen 2026-12-01T18:36Z, about 3h before the window opened (inside the 6h grace period). Figures come from anonymous sources; OpenAI did not comment. The 80% figure rests on a ~$25B February baseline that is less firmly sourced. The $20B round status ($11B in, $1.25T valuation target) was seen only in a secondary summary citing the FT.",
+      "score": {
+        "total": 61.0,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.771
+        },
+        "coverage": 5,
+        "mentions": 4,
+        "baseline": 1.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "vistra-diamondback-helix-2-3b-west-texas-ai-campus-486mw-gas",
+      "title": "Vistra, Diamondback and KKR's Helix plan $2.3B gas-powered AI campus in West Texas for a frontier lab",
+      "summary": "Vistra, Diamondback Energy and KKR-backed Helix Digital Infrastructure formed a joint venture to build an AI data-centre campus on Diamondback's Bryant Ranch near Midland, Texas. The first phase, about $2.3 billion, uses a 486 MW modular natural-gas 'bridge-to-grid' plant under a 15-year PPA, targets commercial operation in late 2027, and has a grid connection expected in 2029. The site could grow to about 1.2 GW in phases. An unnamed 'leading frontier AI lab' has signed definitive power agreements.",
+      "why_it_matters": "Permian gas producers are becoming power suppliers to AI labs, and on-site gas is turning into the default way to get around grid interconnection queues in Texas.",
+      "key_numbers": [
+        "$2.3B first phase",
+        "486 MW gas bridge power",
+        "15-year PPA",
+        "~1.2 GW potential",
+        "Late 2027 COD"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Vistra",
+        "Diamondback Energy",
+        "Helix Digital Infrastructure",
+        "KKR"
+      ],
+      "tickers": [
+        "VST",
+        "FANG"
+      ],
+      "published_at": "2026-12-02T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/vistra-diamondback-plan-2-3-billion-data-center-in-west-texas",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Vistra, Diamondback Plan $2.3 Billion Data Center in West Texas"
+        },
+        {
+          "url": "https://www.dallasnews.com/business/energy/article/vistra-diamondback-texas-data-center-22560698.php",
+          "outlet": "Dallas Morning News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Vistra, Diamondback to build $2.3 billion data center in West Texas"
+        },
+        {
+          "url": "https://www.stocktitan.net/news/FANG/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-uwd7nbhaanzc.html",
+          "outlet": "Diamondback/Vistra press release (via StockTitan)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Vistra, Diamondback Energy and Helix Digital Infrastructure announce partnership agreement for a data center campus in West Texas"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Reports differ on whether the $2.3B covers only the power project or the data-centre buildings too. The AI lab customer is unnamed. published_at = Bloomberg harvest time; the release may have gone out earlier that morning.",
+      "score": {
+        "total": 60.9,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.879,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "salesforce-q3-fy27-revenue-11-63b-q4-guide-miss-shares-fall",
+      "title": "Salesforce beats Q3 with $11.63B revenue but Q4 guidance misses; shares fall about 10% after hours",
+      "summary": "Salesforce reported record fiscal Q3 2027 revenue of $11.63 billion, up 13% including about $470 million from Informatica, and adjusted EPS of $4.14, both above estimates. Agentic Work Units rose to 7.2 billion in the quarter (15.2 billion cumulative), but it gave no Agentforce ARR figure, after reporting over $1.5 billion in Q2. Q4 revenue guidance of $12.14-12.29 billion (+8-10%) and EPS of $3.39-3.41 fell short of consensus (about $12.34 billion and $3.55), sending shares down roughly 9-12% after hours. It narrowed FY27 revenue guidance to $46.25-46.4 billion.",
+      "why_it_matters": "Leaving out the Agentforce ARR figure and guiding Q4 weak add to investor doubt that agentic AI is speeding up growth at legacy SaaS vendors.",
+      "key_numbers": [
+        "$11.63B Q3 revenue (+13%)",
+        "Q4 guide $12.14-12.29B",
+        "~-10% after hours",
+        "7.2B agentic work units in Q3"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Salesforce"
+      ],
+      "tickers": [
+        "CRM"
+      ],
+      "published_at": "2026-12-02T21:05:00Z",
+      "sources": [
+        {
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+          "outlet": "Salesforce",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates"
+        },
+        {
+          "url": "https://www.investing.com/news/earnings/salesforce-shares-drop-as-q4-outlook-misses-estimates-q3-beats-5062517",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Salesforce shares drop as Q4 outlook misses estimates, Q3 beats"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/earnings/26/12/63815066/salesforce-stock-sinks-as-soft-outlook-overshadows-q3-double-beat",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Salesforce Stock Tanks Despite Earnings Beat as 2027 Forecast Disappoints"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Release page not fetched (blocked); figures come from multiple search summaries. The after-hours decline varies with timing (9.3% to 11.5%). published_at = approximate after-close release time.",
+      "score": {
+        "total": 60.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.879,
+          "breadth": 0.736,
+          "momentum": 0.583
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "eu-ai-act-nudification-csam-ban-applies-guidelines-consultation",
+      "title": "EU AI Act ban on nudification and AI child-abuse image generators takes effect; guidelines out for comment",
+      "summary": "From Dec 2, new AI Act Article 5 prohibitions apply to AI systems that generate non-consensual intimate imagery of identifiable people or child sexual abuse material, added by the AI Omnibus. Providers may not place such nudification-capable systems on the EU market without adequate technical safeguards. The Commission opened a consultation on a draft addendum to its prohibited-practices guidelines, running until Jan 8, 2027. Breaches of Article 5 carry fines of up to €35 million or 7% of global turnover.",
+      "why_it_matters": "This is the first AI Act ban aimed squarely at generative image tools. General-purpose image and video model providers selling in the EU will have to show their safeguards work.",
+      "key_numbers": [
+        "Applies from 2 Dec 2026",
+        "Fines up to €35M or 7% of turnover",
+        "Consultation to 8 Jan 2027"
+      ],
+      "topic": "policy",
+      "region": "eu",
+      "entities": [
+        "European Commission"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T09:00:00Z",
+      "sources": [
+        {
+          "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+          "outlet": "European Commission",
+          "lang": "en",
+          "tier": "primary",
+          "title": "AI Act ban on nudification apps starts applying"
+        },
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+          "outlet": "European Commission (Digital Strategy)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
+        },
+        {
+          "url": "https://mlq.ai/news/eu-ban-on-ai-nudifier-apps-takes-effect-with-fines-up-to-7-of-turnover/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "EU ban on AI nudifier apps takes effect, with fines up to 7% of turnover"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Scheduled milestone already in the calendar. Commission pages could not be fetched; details come from search summaries. The fine level comes from secondary sources (the standard Art. 5 penalty tier). published_at estimated. The Art. 50(2) marking deadline for older generative systems was not separately verified.",
+      "score": {
+        "total": 59.9,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.88,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "tencent-hunyuan-hy4-100-trillion-tokens-per-day",
+      "title": "Tencent says its Hunyuan Hy4 models passed 100 trillion tokens in a single day",
+      "original_title": "腾讯混元：Hy4系列模型单日Tokens调用量首次突破100万亿",
+      "summary": "Tencent Hunyuan said on Dec 2 that daily token calls for its Hy4 model series passed 100 trillion for the first time, a record for Hunyuan models. Hy4 flash, released on Nov 16 for everyday high-frequency use, passed 50 trillion tokens on its first day. Tencent says it processed 125 trillion tokens on the OpenCode platform between Nov 16 and 30, with 164,800 unique trial users. Hy4, launched on Nov 4, targets complex tasks and computer use; Tencent puts Hy4 flash's per-task cost at about 1/20 of Hy4's. Both models are open-weight.",
+      "why_it_matters": "The figure is on the same scale as DeepSeek's OpenRouter record and the most-used Chinese models. It supports Tencent's internal push to use Hunyuan and its plan to spend on 2027 compute.",
+      "key_numbers": [
+        "100T+ tokens in one day (Hy4 series)",
+        "50T+ tokens on Hy4 flash's first day",
+        "125T tokens on OpenCode, Nov 16-30",
+        "164,800 unique OpenCode trial users",
+        "Hy4 flash ~1/20 the per-task cost of Hy4"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "Tencent"
+      ],
+      "tickers": [
+        "0700.HK"
+      ],
+      "published_at": "2026-12-02T09:00:00Z",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkauaaw6781096.shtml",
+          "outlet": "新浪科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "刷新混元模型单日调用纪录！Hy4系列模型单日Tokens调用量首破100万亿"
+        },
+        {
+          "url": "https://tech.cnr.cn/techgd/20261202/t20261202_527890265.shtml",
+          "outlet": "央广网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯混元 Hy4 系列模型单日 Tokens 调用量突破 100 万亿"
+        },
+        {
+          "url": "https://36kr.com/newsflashes/4094954308272649",
+          "outlet": "36氪",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "腾讯混元：Hy4系列模型单日Tokens调用量突破100万亿"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8yX5IHyVdk5",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯混元：Hy4系列模型单日Tokens调用量首次突破100万亿"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "These are Tencent's own figures, repeated from one announcement; there is no independent verification. published_at is an estimate (all reports dated Dec 2 Beijing time; the IT之家 reprint was about 11:33Z). It is unclear whether the 100T counts internal Tencent usage, which an earlier report said Tencent mandates.",
+      "score": {
+        "total": 58.3,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.583
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "warren-wyden-letter-nvidia-singapore-revenue-accounting-dec-14",
+      "title": "Warren and Wyden ask whether Nvidia stopped itemizing $23.7B of Singapore sales to hide smuggling links",
+      "summary": "Senators Elizabeth Warren and Ron Wyden wrote to Jensen Huang asking why Nvidia stopped itemizing sales billed to Singapore customers after federal investigators began probing its dealings with Megaspeed in May 2025, CNBC reported. Singapore-billed sales had more than tripled to $23.7 billion in the fiscal year ended January 2025, per Nvidia's SEC filing, and the letter cites WSJ reporting that Megaspeed bought nearly $12 billion of Nvidia chips between March 2024 and June 2025. The senators ask for Nvidia's federal tax filings and whether Huang or other executives have been told they are subjects or targets of a criminal probe, with a Dec 14 deadline.",
+      "why_it_matters": "It moves the scandal from export compliance to financial disclosure, which matters for the SEC accounting inquiry the NYT reported and for the pending securities class action.",
+      "key_numbers": [
+        "$23.7B Singapore-billed sales (FY ended Jan 2025)",
+        "~$12B Megaspeed purchases (Mar 2024-Jun 2025, per WSJ)",
+        "Reply due Dec 14"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Elizabeth Warren",
+        "Ron Wyden",
+        "Megaspeed"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-02T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Warren, Wyden question Nvidia accounting over suspected chip smuggling"
+        },
+        {
+          "url": "https://qz.com/warren-wyden-nvidia-singapore-sales-accounting-120226",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Warren and Wyden question whether Nvidia hid Singapore chip sales"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "published_at estimated (CNBC Dec 2, time not seen). Letter not published; details come from search summaries of CNBC's copy. The letter raises questions and does not establish that Nvidia hid anything.",
+      "score": {
+        "total": 57.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.698,
+          "breadth": 0.487,
+          "momentum": 0.709
+        },
+        "coverage": 4,
+        "mentions": 6,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "microsoft-freehand-minimal-agent-harness-paper",
+      "title": "Microsoft-led 'Freehand' paper finds a minimal shell harness beats first-party agent harnesses at 49% lower cost",
+      "summary": "In 'Freehand: The Bitter Lesson Comes to Agent Harnesses' (arXiv 2612.02442), researchers from Microsoft Research, Xi'an Jiaotong, Zhejiang and Fudan give frontier models only a short runtime prompt, a single bash tool, editable history and a meter for context, tokens, cost and time, and leave the rest to the model. They report it beats first-party harnesses such as Claude Code and Codex in all 11 frontier-model settings tested, by 5.1 points on average at 49% lower cost. With lower-tier models, the first-party harnesses win again. Code is on GitHub.",
+      "why_it_matters": "Technical takeaway: as models improve, hand-built agent scaffolding may hurt more than help. That challenges the product moat of elaborate coding harnesses and supports giving strong models more freedom.",
+      "key_numbers": [
+        "11/11 frontier settings won",
+        "+5.1 pts average",
+        "-49% cost",
+        "1 tool (bash)"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "Microsoft"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.02442",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses"
+        },
+        {
+          "url": "https://microsoft.github.io/FreeHand/",
+          "outlet": "Microsoft (project page)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses"
+        },
+        {
+          "url": "https://mlq.ai/news/microsofts-minimalist-freehand-harness-beats-claude-code-and-codex-at-49-lower-cost/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Microsoft's minimalist Freehand harness beats Claude Code and Codex at 49% lower cost"
+        },
+        {
+          "url": "https://groundtruth.day/news/microsoft-freehand-agent-harness-paper.html",
+          "outlet": "Ground Truth",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Microsoft researchers report that a minimal shell harness improved frontier-agent benchmark results"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Search summaries said 'posted around December 1'. The time is estimated as the Dec 1 arXiv announcement (~01:00Z Dec 2) and could be just before the window. Summaries also disagree on which models were tested (GPT-6-astra, Claude Opus 5.5, Claude Sonnet 5.5). arXiv was not fetched. HF Trending Papers listed it. No ticker is tagged because this is an academic paper.",
+      "score": {
+        "total": 57.5,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.6,
+          "credibility": 0.88,
+          "breadth": 0.565,
+          "momentum": 0.541
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "xiaomi-robotics-u1-multiview-generation-editing-open-source",
+      "title": "Xiaomi open-sources Robotics-U1, a 34B model that generates and edits robot camera views for training data",
+      "original_title": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1",
+      "summary": "Xiaomi released and open-sourced Xiaomi-Robotics-U1 under Apache-2.0, with weights, a technical report (arXiv 2612.01730) and training and serving code. It is a 34B autoregressive model, the successor to U0 and derived from BAAI's Emu3.5. It generates and edits consistent views from a robot's head and two wrist cameras using five edit types: transfer, replace, add, remove and move. It is used offline to augment training data, not at deployment. Post-training Xiaomi's XR-1 policy on edited demonstrations lifted average out-of-distribution success on five bimanual tasks from 11.1% to 82.2%, and a new ScanAR decoding method cut single-image generation from 57.17s to 4.37s on an H20.",
+      "why_it_matters": "Synthetic multi-view data is one of the cheapest ways round the robot-data bottleneck. Xiaomi releasing a permissively licensed generator adds to China's push in open embodied AI.",
+      "key_numbers": [
+        "34B parameters",
+        "Out-of-distribution success 11.1% → 82.2% (5 tasks)",
+        "6.56 avg on a 336-case edit benchmark, top of 10 editors",
+        "57.17s → 4.37s per 512px image with ScanAR (H20)"
+      ],
+      "topic": "research",
+      "region": "cn",
+      "entities": [
+        "Xiaomi"
+      ],
+      "tickers": [
+        "1810.HK"
+      ],
+      "published_at": "2026-12-02T10:00:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
+          "outlet": "Xiaomi Robotics (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "XiaomiRobotics/Xiaomi-Robotics-U1"
+        },
+        {
+          "url": "https://www.ithome.com/1/035/837.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8yX4mX4CgDU",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "小米发布Xiaomi-Robotics-U1：具身智能领域首个通用多视角生成与编辑模型"
+        },
+        {
+          "url": "https://news.mydrivers.com/1/1170/1170367.htm",
+          "outlet": "快科技",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "小米发布具身领域新模型：Xiaomi-Robotics-U1"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The benchmarks are Xiaomi's own; the edit benchmark uses a single LLM judge (Gemini 4 Argon) and the README cautions against reading small differences. 'First general multi-view generation and editing model' is Xiaomi's claim. published_at is an estimate: the GitHub news entry is dated 2026-12-02 and Chinese reprints appeared about 11:30Z.",
+      "score": {
+        "total": 57.5,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.6,
+          "credibility": 0.835,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "ai2-molmoweb-2-open-web-agents-rl",
+      "title": "Ai2 releases MolmoWeb 2 open web agents trained with RL on live sites; 27B reports 75.3% Online-Mind2Web",
+      "summary": "Ai2 released MolmoWeb 2, a family of open visual web agents in 4B, 9B and 27B sizes built on Qwen3.5. It publishes weights, training data, code and an evaluation harness. Unlike the original MolmoWeb, which learned only from demonstrations, the models add reinforcement learning on live websites after two supervised stages. Ai2 reports the 27B reaches 75.3% on Online-Mind2Web (64.8% before RL), completes 46.0% of Odysseys tasks against 44.5% reported for Claude Opus 4.6, and refuses 95.5% of harmful requests on WebTailBench-Refusals.",
+      "why_it_matters": "Technical takeaway: RL on live websites added about 10 points over SFT alone. A fully open recipe (weights, data and RL code) brings open browser agents to within reach of earlier proprietary frontier models on long web tasks.",
+      "key_numbers": [
+        "4B / 9B / 27B",
+        "75.3% Online-Mind2Web (27B), from 64.8% pre-RL",
+        "46.0% Odysseys vs 44.5% Claude Opus 4.6",
+        "95.5% harmful-request refusal"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Ai2",
+        "Alibaba"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T15:59:23Z",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "outlet": "Hugging Face Blog (Ai2)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+        },
+        {
+          "url": "https://allenai.org/blog/molmoweb2",
+          "outlet": "Ai2",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+        },
+        {
+          "url": "https://neurohive.io/en/news/molmoweb2-ai2-open-web-agent/",
+          "outlet": "Neurohive",
+          "lang": "en",
+          "tier": "trade",
+          "title": "MolmoWeb2: Ai2's Open Web Agents Take On GLM-5.3-Flash and Claude Opus 4.6"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The figures are Ai2-reported and come from search summaries; huggingface.co and allenai.org could not be fetched. One secondary source dates the release Dec 1. The Odysseys comparison is against the older Claude Opus 4.6, not current frontier models.",
+      "score": {
+        "total": 55.2,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.88,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "us-chip-stocks-dec2-nvidia-falls-3-6pct-smh-2-5pct-marvell",
+      "title": "US chip stocks end a three-day rally: Nvidia falls ~3.6% on China admission and subpoenas, SMH down 2.5%",
+      "summary": "Chip and AI stocks closed lower on Wed Dec 2: the VanEck SMH semiconductor ETF was down 2.51% at the close, and the Nasdaq Composite slipped about 0.4% while the Dow rose about 0.6% and the S&P 500 finished near flat. Nvidia fell about 3.6% after Huang's admission to Congress that some chips reached China and reports of DOJ subpoenas. Marvell fell after Tuesday's results came with an outlook investors found disappointing. Memory names also slid, with Sandisk down about 5% and Micron about 2% in intraday trading.",
+      "why_it_matters": "Washington scrutiny of Nvidia is now moving the whole sector, and the selloff reversed part of Tuesday's ~4.7% SOX rally.",
+      "key_numbers": [
+        "SMH -2.51%",
+        "NVDA ~-3.6%",
+        "Nasdaq ~-0.4%",
+        "Micron ~-2% (intraday)"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Marvell",
+        "Micron",
+        "Sandisk"
+      ],
+      "tickers": [
+        "NVDA",
+        "MRVL"
+      ],
+      "published_at": "2026-12-02T21:10:00Z",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026",
+          "outlet": "StockTitan",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Stock Market Today Live, December 2, 2026: Chip Stocks Close Lower"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nasdaq 100 Slips With Chips Under Pressure After Marvell Miss"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/equities/26/12/63803392/stock-market-today-nvidia-subpoenas-health-care-rally-amgen",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/",
+          "outlet": "24/7 Wall St.",
+          "lang": "en",
+          "tier": "trade",
+          "title": "SanDisk Falls 5%, Micron Dips 2% as DOJ's NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3%"
+        },
+        {
+          "url": "https://www.thenewpulsefm.com/2026/12/02/the-closing-bell-much-of-wall-street-rises-but-nvidias-drop-keeps-the-us-stock-market-in-check/",
+          "outlet": "AP (via New Pulse FM)",
+          "lang": "en",
+          "tier": "press",
+          "title": "THE CLOSING BELL: Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check"
+        },
+        {
+          "url": "https://tickeron.com/blogs/why-is-nvidia-corporation-nvda-stock-down-3-63-today-52433/",
+          "outlet": "Tickeron",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Why Is NVIDIA Corporation (NVDA) Stock Down -3.63% Today?"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Exact closes were not seen on an official data page. Nvidia's close varies by source: one report gives $150.82 (-3.58%), Tickeron's headline -3.63%, and midday -3.3% at $151.51. No SOX close was found (Bloomberg had it -2.3% mid-morning, Tickeron ~-2.5%), so SMH's close is used. Index closes differ slightly between reports (another had Nasdaq -0.1%, S&P +0.2% late in the session). Micron and Sandisk figures are intraday. Marvell's percentage drop is not given because figures conflict.",
+      "score": {
+        "total": 54.7,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.811,
+          "momentum": 0.709
+        },
+        "coverage": 10,
+        "mentions": 6,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "china-nine-ministries-ai-plus-urban-governance-action-2030",
+      "title": "China's housing ministry, NDRC and seven other agencies launch an 'AI+ urban governance' action plan with 2030 targets",
+      "original_title": "我国将实施“人工智能+城市治理”行动",
+      "summary": "On Dec 2 the Ministry of Housing and Urban-Rural Development, the National Development and Reform Commission and seven other agencies issued an opinion on implementing an 'AI+ urban governance' action, Xinhua reported. By 2030 it aims to build a set of high-level, self-controllable 'urban governance agents' and flagship projects. It calls for high-quality datasets on urban renewal, construction supervision, buildings and municipal facilities, plus sector-specific large models and agents. Sector models face security assessments and an algorithm-filing regime. It sets up pilot cities and mixed funding, including venture and private capital, and asks the Beijing-Tianjin-Hebei, Yangtze River Delta and Greater Bay Area city clusters to lead.",
+      "why_it_matters": "It opens a nationwide government-procurement channel for domestic agents and sector models in city management, a market where 'self-controllable' (domestic-stack) requirements favour local vendors and chips.",
+      "key_numbers": [
+        "9 ministries and agencies",
+        "2030 target for 'urban governance agents'",
+        "Pilot cities plus pilot-scale (中试) bases"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Ministry of Housing and Urban-Rural Development",
+        "National Development and Reform Commission"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T08:02:00Z",
+      "sources": [
+        {
+          "url": "http://www.xinhuanet.com/20261202/a9a1281d0d254c72944936484e42a945/c.html",
+          "outlet": "新华网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "我国将实施“人工智能+城市治理”行动"
+        },
+        {
+          "url": "https://www.cs.com.cn/xwzx/01/2026/12/02/detail_2026120210056181.html",
+          "outlet": "中国证券报",
+          "lang": "zh",
+          "tier": "press",
+          "title": "我国将实施“人工智能+城市治理”行动"
+        },
+        {
+          "url": "https://m.21jingji.com/article/20261202/herald/aa0ef4e0256d20bcb7d3dbf1aea024b2.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "9部门：到2030年将建成一批“人工智能+城市治理”标志性创新工程"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261202/c682454350.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "住房城乡建设部等9部门关于 实施“人工智能+城市治理”行动的意见"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "I could not find the original text on mohurd.gov.cn; details come from search snippets of the Xinhua report and reprints. The other seven agencies are not named in the snippets I saw.",
+      "score": {
+        "total": 54.5,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "china-ai-stocks-dec2-zhipu-falls-hstech-down-amazon-ergo",
+      "title": "China AI stocks Dec 2: Zhipu falls about 6% in Hong Kong as Hang Seng Tech drops 1.3%",
+      "original_title": "恒生科技指数下跌1.3%，中医药板块表现强势｜港股收评",
+      "summary": "Hong Kong-listed Zhipu (2513.HK) reversed after early gains and closed down nearly 6%. It had fallen as much as 9.61% to HK$329.2 by 11:01 local time, and it was again the most-traded name through Southbound Connect, at about HK$4.26bn. MiniMax (0100.HK) swung between gains and losses, and reports disagree on its close. The Hang Seng Index fell 0.6% to 22,663.35, the HSCEI 0.92% to 7,605.91 and the Hang Seng Tech Index 1.3% to 3,540.35, after being down as much as 2.6% intraday. On the mainland, the Shanghai Composite closed up 0.40% as Huawei-Ascend compute stocks rallied on DeepSeek's open-source release.",
+      "why_it_matters": "The two listed Chinese model labs remain very volatile, and new open-weight competition from US hyperscalers (Amazon's Ergo was pitched against Kimi K3.1 Pro) is being priced as a threat to their open-weight model businesses.",
+      "key_numbers": [
+        "Zhipu ~-6% close (-9.61% intraday low, HK$329.2)",
+        "Zhipu Southbound turnover ~HK$4.26bn",
+        "HSTECH -1.3% to 3,540.35",
+        "HSI -0.6% to 22,663.35",
+        "HSCEI -0.92% to 7,605.91",
+        "Shanghai Composite +0.40%"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Zhipu AI",
+        "MiniMax"
+      ],
+      "tickers": [
+        "2513.HK",
+        "0100.HK"
+      ],
+      "published_at": "2026-12-02T08:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.21jingji.com/article/20261202/herald/fa54ef70e28f31ef8fb68e5dc1c61349.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "恒生科技指数下跌1.3%，中医药板块表现强势｜港股收评"
+        },
+        {
+          "url": "https://www.caiwennews.com/article/1729450.shtml",
+          "outlet": "财闻网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "智谱盘中跌超9%，成交额28.39亿港元"
+        },
+        {
+          "url": "https://www.sohu.com/a/1109439554_122014422",
+          "outlet": "搜狐",
+          "lang": "zh",
+          "tier": "press",
+          "title": "蔚来、比亚迪股份、吉利汽车、小鹏集团、零跑汽车，集体下跌"
+        },
+        {
+          "url": "https://wallstreetcn.com/articles/3787149",
+          "outlet": "华尔街见闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "科创50午后拉升涨近2%，算力芯片爆发，“宁王”跌超3%，恒科指跌超1%，新能源汽车股集体调整"
+        },
+        {
+          "url": "https://bastillepost.com/hongkong/article/17306608-%E6%99%BA%E8%AD%9C%E3%80%81minimax%E9%AB%98%E9%96%8B%E4%BD%8E%E8%B5%B0%E9%BD%8A%E5%80%92%E8%B7%8C-%E4%BA%9E%E9%A6%AC%E9%81%9C%E7%99%BC%E9%96%8B%E6%94%BE%E6%AC%8A%E9%87%8Dai%E6%A8%A1%E5%9E%8B%E5%BC%95",
+          "outlet": "巴士的報",
+          "lang": "zh",
+          "tier": "press",
+          "title": "智譜、MiniMax高開低走齊倒跌 亞馬遜發開放權重AI模型引發競爭加劇疑慮"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "china-ai-stocks-dec1-zhipu-gains-hstech-star50-fall",
+      "confidence_note": "Reports conflict. Early reports had Zhipu up about 3% and MiniMax up 2.4-5% at the open; one Bastille Post headline says both 'opened high and fell' on worries about Amazon's open-weight model. Zhipu's ~6% close comes from a Sohu snippet. MiniMax's close is unconfirmed (one Southbound list shows it flat; an undated flash says -12%). The HK$4.26bn Zhipu turnover is from a Southbound turnover list snippet. The STAR 50 close was not found (Wallstreetcn says it rose nearly 2% in the afternoon). published_at is approximately the HK close.",
+      "score": {
+        "total": 53.3,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "icecat-sues-openai-amsterdam-155m-database-rights",
+      "title": "Dutch product-data firm Icecat sues OpenAI in Amsterdam for a reported €155M over GPTBot scraping",
+      "summary": "Icecat, an Amsterdam provider of product-specification data, has filed a writ against OpenAI in the District Court of Amsterdam alleging infringement of its database rights and copyright, reportedly claiming €155 million. It says server logs show GPTBot made up to 1.4 million URL requests a day at peak, including on its licensees' sites. It seeks a halt, removal of its data from OpenAI's models and compensation for lost licensing revenue. Icecat says OpenAI rejected the claims, citing US law and the EU text-and-data-mining exception. NOS called it the first lawsuit by a Dutch company against OpenAI.",
+      "why_it_matters": "It tests whether the EU's sui generis database right can reach AI training crawls, a legal route US copyright suits do not have.",
+      "key_numbers": [
+        "€155M claim (reported)",
+        "1.4M GPTBot requests/day at peak (Icecat claim)"
+      ],
+      "topic": "policy",
+      "region": "eu",
+      "entities": [
+        "OpenAI",
+        "Icecat"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T10:00:00Z",
+      "sources": [
+        {
+          "url": "https://english.news.cn/20261203/89ed5dccc317430bb804222317c78667/c.html",
+          "outlet": "Xinhua",
+          "lang": "en",
+          "tier": "press",
+          "title": "Dutch technology company sues OpenAI over alleged database and copyright infringement"
+        },
+        {
+          "url": "https://rd.nl/artikel/nederlands-bedrijf-eist-155-miljoen-euro-van-open-ai",
+          "outlet": "Reformatorisch Dagblad",
+          "lang": "other",
+          "tier": "press",
+          "title": "Nederlands bedrijf eist 155 miljoen euro van OpenAI"
+        },
+        {
+          "url": "https://mlq.ai/news/dutch-data-firm-icecat-sues-openai-for-155-million-over-scraping/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Dutch data firm Icecat sues OpenAI for €155 million over scraping"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Claims are Icecat's own account; no ruling yet. published_at estimated (reported Dec 2 CET). The €155M figure comes from Dutch press via search summaries.",
+      "score": {
+        "total": 52.2,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.771
+        },
+        "coverage": 5,
+        "mentions": 4,
+        "baseline": 1.714,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "aws-context-ga-iam-for-agents-aurora-branching-reinvent-day2",
+      "title": "AWS makes Context GA with free context graphs and previews IAM for Agents at re:Invent data and AI keynote",
+      "summary": "In Swami Sivasubramanian's data and AI keynote, AWS made AWS Context generally available. The service builds a context graph of how a company's data connects and what business terms mean, which agents query over MCP while inheriting IAM permissions, with results traceable to source. Creating and storing graphs across AWS database and analytics services is free; Databricks and Snowflake connections and ontologies are in preview. AWS also previewed IAM for Agents, which gives agents and sub-agents their own workload identities, and agent-oriented Aurora features including database branching that gives each agent an isolated copy of production.",
+      "why_it_matters": "After Monday's model and guardrail launches, AWS is now fighting for the data and identity layer agents need. Free context graphs aim to keep agent workloads on AWS data services rather than Snowflake or Databricks.",
+      "key_numbers": [
+        "context graph creation/storage free",
+        "BBVA agent accuracy 54% → 89% (97% after corrections, early test)",
+        "3 regions at GA"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Amazon"
+      ],
+      "tickers": [
+        "AMZN"
+      ],
+      "published_at": "2026-12-02T16:30:00Z",
+      "sources": [
+        {
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+          "outlet": "AWS",
+          "lang": "en",
+          "tier": "primary",
+          "title": "AWS Context is now generally available"
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
+          "outlet": "Amazon",
+          "lang": "en",
+          "tier": "primary",
+          "title": "AWS Context makes AI agents more accurate with free graph creation"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Sources disagree on whether Context was announced at Garman's Dec 1 keynote or Swami's Dec 2 keynote. It is dated Dec 2 here (estimated 16:30Z) per the ITPro day-two live blog and DEV recaps. IAM for Agents and Aurora branching are known only from secondary or blog coverage. The BBVA figures are vendor-reported early tests. This item is distinct from the already-covered Greenlight, Ergo and Quick items.",
+      "score": {
+        "total": 51.9,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.84,
+          "breadth": 0.565,
+          "momentum": 0.659
+        },
+        "coverage": 5,
+        "mentions": 2,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 21
+    },
+    {
+      "id": "huang-surprise-gtc-dc-appearance-after-capitol-hill",
+      "title": "Huang makes a surprise appearance at Nvidia's GTC DC after his Capitol Hill testimony",
+      "summary": "Jensen Huang appeared unannounced on stage at Nvidia's GTC Washington, D.C. conference on Dec 2, joking that he had \"missed Nvidia for like two weeks\" and thanking developers and partners, while general counsel Tim Teter was being questioned on Capitol Hill. Nvidia had previously said Huang would not attend. He spoke for about 20 minutes and made no product announcements, according to reports.",
+      "why_it_matters": "It was his first public stage appearance since the scandal, and it signals that Huang remains Nvidia's public face while congressional probes continue.",
+      "key_numbers": [
+        "~20 minutes on stage"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-02T15:26:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Huang jokes about his ouster in surprise GTC DC appearance"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+          "outlet": "NBC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Jensen Huang drops in on Nvidia conference as lawmakers grill company's top lawyer"
+        },
+        {
+          "url": "https://www.semafor.com/article/12/02/2026/huang-makes-surprise-appearance-at-gtc",
+          "outlet": "Semafor",
+          "lang": "en",
+          "tier": "press",
+          "title": "Huang makes surprise appearance at GTC"
+        },
+        {
+          "url": "https://www.foxbusiness.com/business-leaders/jensen-huang-makes-surprise-return-nvidia-developer-conference-great-back",
+          "outlet": "Fox Business",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia CEO Jensen Huang makes surprise GTC Washington appearance hours after Capitol Hill grilling"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": "huang-skips-gtc-dc-keynote-congress-week-schedule",
+      "confidence_note": "Quotes come from search summaries (Semafor's wording differs slightly). Reports disagree on the venue. One summary calls it his first public remarks since 'returning as CEO'; his formal role was not verified, so it is left out of the summary.",
+      "score": {
+        "total": 51.7,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.709
+        },
+        "coverage": 6,
+        "mentions": 6,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 22
+    },
+    {
+      "id": "perplexity-post-mortem-autonomous-ai-attack-bedrock-tokens",
+      "title": "Perplexity details an autonomous AI-agent attack that tried to steal cloud tokens for frontier models on Bedrock",
+      "summary": "Perplexity published a post-mortem of an AI-driven intrusion campaign it blocked in early November. The attacker used Cairn, an open-source tool that coordinates AI agents, to try to obtain cloud credentials or service tokens that would unlock two unnamed latest-generation models through Amazon Bedrock. Perplexity says no internal services, customer data or platform secrets were reached, and that standard controls such as outbound URL checks and strict authorisation stopped the theft. It found the attacker's exposed command-and-control server and notified two other affected companies on Nov 4.",
+      "why_it_matters": "This is a documented case of agent-orchestrated attacks aimed at stealing frontier-model access, not data. Model tokens are becoming a target in their own right, so providers and API customers face pressure to harden credential scoping.",
+      "key_numbers": [
+        "2 targeted frontier models via Bedrock",
+        "~48,000 requests in 13 minutes at peak (reported)",
+        "2 other companies notified Nov 4"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Perplexity",
+        "Amazon"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+          "outlet": "BleepingComputer",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.4,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The Perplexity post-mortem URL was not found, so this rests on TechCrunch and BleepingComputer via search summaries. TechCrunch says the post was published Wednesday (Dec 2); the hour is estimated. The 48,000-requests figure is from wpnews only. Sources disagree on the attack timeline (first week of November vs about two weeks ending around Nov 8). Amazon is not tagged because it was the targeted platform, not a party.",
+      "score": {
+        "total": 51.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.6,
+          "credibility": 0.587,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 23
+    },
+    {
+      "id": "asia-chip-stocks-dec2-kospi-fifth-gain-sk-hynix-taiex-slips-tsmc",
+      "title": "Asian chip stocks: KOSPI up 1.22% for a fifth day, SK hynix +2.5%; Taiex slips 0.7% despite TSMC gain",
+      "summary": "The KOSPI rose 1.22% to 5,348.86 on Dec 2, its fifth straight gain and first close above 5,300 in 14 sessions, after giving back much of an intraday rise of about 3% as Huang's testimony weighed. Samsung Electronics closed up 1.19% at 195,500 won and SK hynix up 2.46% at 1,291,000 won, with foreigners net buyers of about 957 billion won. Taiwan's Taiex fell 0.69% to 41,252.01, ending a four-day winning streak, even as TSMC gained about 1.3% to NT$2,310; MediaTek fell about 5.7%. Japan's Nikkei 225 rose about 0.5% to 60,632.73 for a fifth gain after fading from a 1,400-point intraday advance as chip stocks lost momentum.",
+      "why_it_matters": "Korea's memory makers kept rising on HBM demand and foreign buying, but the faded intraday gains show Asian chip stocks are exposed to the Nvidia probe news coming out of Washington.",
+      "key_numbers": [
+        "KOSPI +1.22% to 5,348.86",
+        "SK hynix +2.46%",
+        "Samsung +1.19%",
+        "Taiex -0.69% to 41,252.01",
+        "TSMC ~+1.3%",
+        "Nikkei ~+0.5% to 60,632.73"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "SK hynix",
+        "Samsung Electronics",
+        "TSMC",
+        "MediaTek"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "2330.TW",
+        "2454.TW"
+      ],
+      "published_at": "2026-12-02T07:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/economy/20261202/kospi-pares-3-intraday-gain-as-nvidia-ceos-testimony-weighs",
+          "outlet": "The Korea Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI pares 3% intraday gain as Nvidia CEO's testimony weighs"
+        },
+        {
+          "url": "https://www.khan.co.kr/en/article/202612021719017/",
+          "outlet": "The Kyunghyang Shinmun",
+          "lang": "en",
+          "tier": "press",
+          "title": "Samsung Electronics and SK hynix regain '200,000·1,300,000' intraday···Are foreign investors back?"
+        },
+        {
+          "url": "https://www.tradingkey.com/analysis/stocks/more/262330727-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
+          "outlet": "TradingKey",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Japan, South Korea Stocks Pare Gains to Close Higher; Kospi Rises 1.22% to Log Five-Day Winning Streak, Nikkei 225 Gains 0.50%, SK Hynix Rises Over 2%"
+        },
+        {
+          "url": "https://taiwannews.com.tw/news/6483755",
+          "outlet": "Taiwan News",
+          "lang": "en",
+          "tier": "press",
+          "title": "TAIEX ends 4-session winning streak"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Closing figures come from search summaries; exchange data was not seen directly. The Nikkei change differs between sources (+0.46%/+276.88 pts vs TradingKey +0.50%). The TSMC and MediaTek moves come from a single aggregator summary. The foreign net-buying figure comes from one Korean outlet.",
+      "score": {
+        "total": 50.9,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.393
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 24
+    },
+    {
+      "id": "zhipu-glm-5-4-api-live-pricing-unchanged",
+      "title": "Zhipu opens GLM-5.4 pay-as-you-go API at GLM-5.3 prices, with 1M context and 128K output",
+      "original_title": "GLM-5.4 API 上线智谱开放平台，价格与上代模型一致",
+      "summary": "Zhipu has opened GLM-5.4, its Loop Transformer flagship launched on Nov 23 for Coding Plan subscribers only, as a pay-as-you-go API on its BigModel open platform. Prices are unchanged from GLM-5.3: ¥8 per million input tokens, ¥28 output and ¥2 for cache hits, with cache storage free for a limited time. The international Z.ai site charges $1.4 input, $4.4 output and $0.26 cached. The model ID glm-5.4 has a 1M-token context window and up to 128K output tokens, and accepts image, video, file and text input.",
+      "why_it_matters": "Zhipu has kept prices flat on a larger, looped model and promised API access after a security review, which shows Chinese labs still competing on price. It also means GLM-5.4 can now be benchmarked and integrated by third parties, which was not possible at launch.",
+      "key_numbers": [
+        "¥8 / ¥28 per M tokens in/out",
+        "¥2 per M cached input",
+        "$1.4 / $4.4 per M on Z.ai",
+        "1M context, 128K max output"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Zhipu AI"
+      ],
+      "tickers": [
+        "2513.HK"
+      ],
+      "published_at": "2026-12-02T05:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/035/646.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "GLM-5.4 API 上线智谱开放平台，价格与上代模型一致"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8yWnueUMLkP",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "GLM-5.4 API上线智谱开放平台，价格与上代模型一致"
+        },
+        {
+          "url": "https://post.smzdm.com/p/anv54gg2/",
+          "outlet": "什么值得买",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "智谱GLM-5.4 API上线：定价与5.3持平，但别急着拿11月的套餐Key去调"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": "zhipu-glm-5-4-loop-transformer-coding-plan-launch",
+      "confidence_note": "Pricing comes from search-snippet summaries of IT之家 and smzdm; I did not open bigmodel.cn/pricing. Weights are still unreleased: Z.ai says open-sourcing will follow further safety work.",
+      "score": {
+        "total": 50.9,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.691,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 2,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 25
+    },
+    {
+      "id": "snowflake-q3-fy27-product-revenue-45pct-raises-guide",
+      "title": "Snowflake Q3 product revenue grows 45% to $1.68B and it raises full-year guidance; shares rise ~8% after hours",
+      "summary": "Snowflake reported fiscal Q3 2027 product revenue of $1.68 billion, up 45% year over year, and total revenue of $1.74 billion, up 43%. Net revenue retention rose to 129% and $1M+ customers reached 906. It raised FY27 product revenue guidance to $6.232 billion from $6.07 billion and guided Q4 product revenue to $1.719-1.724 billion (+40-41%), while trimming product gross-margin guidance to 73.5%. Shares rose about 8% after hours.",
+      "why_it_matters": "Snowflake's growth is speeding up on AI-driven data workloads, the opposite of Salesforce on the same night. Investors are rewarding data-infrastructure vendors over application vendors.",
+      "key_numbers": [
+        "$1.68B product revenue (+45%)",
+        "NRR 129%",
+        "FY27 product guide $6.232B",
+        "~+8% after hours"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Snowflake"
+      ],
+      "tickers": [
+        "SNOW"
+      ],
+      "published_at": "2026-12-02T21:05:00Z",
+      "sources": [
+        {
+          "url": "https://stockhouse.com/news/press-releases/2026/12/02/snowflake-reports-financial-results-for-the-third-quarter-of-fiscal-2027",
+          "outlet": "Snowflake press release (via Stockhouse)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027"
+        },
+        {
+          "url": "https://www.techi.com/salesforce-snowflake-q3-results-after-hours-forecast-informatica-product-revenue/",
+          "outlet": "TECHi",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Salesforce falls 9% after hours, Snowflake rises 8% after both beat forecasts"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Figures come from search summaries of the release. The ~8% after-hours move comes from a single trade source. The gross-margin guidance cut comes from one secondary source.",
+      "score": {
+        "total": 50.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.7,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 26
+    },
+    {
+      "id": "beijing-lingji-os-v1-open-source-agent-operating-system",
+      "title": "Beijing-backed centre releases Lingji OS V1.0, billed as China's first open-source agent operating system",
+      "original_title": "国内首个开源智能体操作系统“灵玑OS”V1.0版在京发布",
+      "summary": "The Beijing Tongming Lake Information Technology Application Innovation Center, guided by the Beijing Municipal Bureau of Economy and Information Technology, released Lingji OS V1.0 at the 2026 Agent Operating System Conference in Beijing, along with an Agent OS white paper (V1.0) and ecosystem partnerships. Lingji runs on top of Windows, Android or HarmonyOS and below agent frameworks. It schedules compute downward and gives agents access, memory, security and coordination services. V1.0 offers five capabilities: calling existing software functions, cross-device knowledge sharing, task-execution security, compute-scheduling optimisation and on-demand extension.",
+      "why_it_matters": "It is a state-backed attempt to set a common domestic middleware layer for agents, which could shape which agent standards Chinese government and enterprise buyers adopt.",
+      "key_numbers": [
+        "V1.0",
+        "5 core capabilities"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "Beijing Tongming Lake Information Technology Application Innovation Center"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-01T16:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/01/content_622686.html",
+          "outlet": "科技日报",
+          "lang": "zh",
+          "tier": "press",
+          "title": "国内首个开源智能体操作系统灵玑OS V1.0正式发布"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261202/c682471781.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "通明湖中心发布灵玑智能体操作系统V1.0"
+        },
+        {
+          "url": "https://k.sina.cn/article_5953189932_162d6782c067055krh.html",
+          "outlet": "新京报贝壳财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "从单点应用走向规模化协同，北京发布国内首个开源智能体操作系统灵玑OS V1.0"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The conference was held on Dec 1 Beijing time. The Science and Technology Daily item is dated Dec 1, while the Beijing government portal and the harvest first saw it at 2026-12-02T01:54Z, so it may predate the window by up to ~6h; published_at is an estimate. I did not verify the open-source licence or code repository. 'First in China' is the organiser's claim.",
+      "score": {
+        "total": 50.0,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 27
+    },
+    {
+      "id": "mistral-output-marking-watermark-c2pa-verify-tool",
+      "title": "Mistral adds text watermarks, C2PA credentials and a public verify tool; on by default in Vibe",
+      "summary": "Mistral launched output marking: C2PA-signed credentials for supported file types plus a statistical text watermark applied during sampling, with a public checker at mistral.ai/verify and a free /v1/watermarking/detect API. Marking is on by default in Vibe for hosted Mistral and third-party models (except OCR and transcription). API and Studio users must opt in, and Vibe CLI output and files the agent writes locally are not marked. Mistral ties the release to EU AI Act transparency rules, and it lands on the Dec 2 marking deadline for older generative systems.",
+      "why_it_matters": "Europe's main frontier lab is shipping provenance tooling as AI Act marking duties bite. Opt-in for the API leaves the compliance work with the developers building on it.",
+      "key_numbers": [
+        "2 marking layers (C2PA + text watermark)",
+        "free detection API",
+        "default-on in Vibe, opt-in on API"
+      ],
+      "topic": "products",
+      "region": "eu",
+      "entities": [
+        "Mistral AI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-02T09:00:00Z",
+      "sources": [
+        {
+          "url": "https://docs.mistral.ai/vibe/work/web/content-credentials",
+          "outlet": "Mistral AI (docs)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Content Credentials in Vibe"
+        },
+        {
+          "url": "https://runtimewire.com/article/mistral-ai-content-marking-c2pa-watermark-eu-deadline",
+          "outlet": "RuntimeWire",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Mistral turns on AI content marking in Vibe, leaves API optional"
+        },
+        {
+          "url": "https://dataphoenix.info/news/mistral-vibe-output-marking-rollout",
+          "outlet": "Data Phoenix",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Mistral turns on output marking by default in Vibe"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The date (Dec 2) comes from secondary coverage; the hour is estimated. Reports disagree on whether Vibe users can switch marking off: RuntimeWire says default-on, ByteBrief says mandatory. Mistral's docs say text-watermark detection on the public page applies only to PDFs. The Mistral pages were not fetched (search summaries only).",
+      "score": {
+        "total": 48.3,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.775,
+          "breadth": 0.565,
+          "momentum": 0.583
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 28
+    },
+    {
+      "id": "anthropic-claude-apple-watch-app-all-plans",
+      "title": "Anthropic launches a Claude app for Apple Watch, available on all plans including free",
+      "summary": "Anthropic released a dedicated Claude app for Apple Watch, so users can talk to Claude from the wrist, resume earlier conversations and approve some actions without taking out the iPhone. It requires watchOS 26 and a paired iPhone running the latest Claude app, and it is open to every plan including the free tier. TechCrunch reports Claude can use the watch's reminders, location and calendar, with permissions set in the watch settings.",
+      "why_it_matters": "Claude now reaches another consumer surface where OpenAI and Google already compete for always-available voice access. It is a small step on its own, but it widens Anthropic's consumer footprint.",
+      "key_numbers": [
+        "watchOS 26 required",
+        "all plans incl. free tier"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Apple"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-01T23:25:00Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "You can now use Claude by talking to your Apple Watch"
+        },
+        {
+          "url": "https://www.cultofmac.com/news/anthropic-claude-apple-watch-app",
+          "outlet": "Cult of Mac",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Claude comes to Apple Watch as voice-powered AI assistant"
+        },
+        {
+          "url": "https://thepeninsulaqatar.com/article/02/12/2026/anthropic-launches-claude-app-for-apple-watch",
+          "outlet": "The Peninsula",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic launches Claude App for Apple Watch"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The publish time comes from TechCrunch's byline (6:25 PM ET Dec 1). No Anthropic primary post was found in search. A dev.ua write-up says the watch works standalone over Wi-Fi or cellular for about two weeks between iPhone re-authorisations, but MeteoraWeb contradicts it, so that detail is left out.",
+      "score": {
+        "total": 45.1,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.383
+        },
+        "coverage": 4,
+        "mentions": 2,
+        "baseline": 3.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 29
+    },
+    {
+      "id": "servicenow-eva-bench-multilingual-voice-agents",
+      "title": "ServiceNow's EVA-Bench goes multilingual: voice agents score 17 points lower outside English on average",
+      "summary": "ServiceNow extended its open EVA-Bench voice-agent benchmark to all 213 enterprise scenarios in nine languages (English plus eight others). Averaged across systems and languages, task accuracy (EVA-A pass@1) is 17 points below English and conversational experience (EVA-X pass@1) is 11 points below. Japanese and Korean drop most, with EVA-A down 35 and 26 points. German comes closest to English, and rankings shift by language: one system's Korean EVA-X fell about 4 points while another's fell about 61.",
+      "why_it_matters": "Technical takeaway: English-only voice-agent leaderboards don't predict quality in other languages. Teams deploying voice agents in Asian markets in particular need to evaluate in each language.",
+      "key_numbers": [
+        "9 languages, 213 scenarios",
+        "-17 pts EVA-A avg vs English",
+        "-11 pts EVA-X avg",
+        "-35 pts Japanese, -26 pts Korean (EVA-A)"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "ServiceNow"
+      ],
+      "tickers": [
+        "NOW"
+      ],
+      "published_at": "2026-12-02T15:06:47Z",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "outlet": "Hugging Face Blog (ServiceNow)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+        },
+        {
+          "url": "https://runtimewire.com/article/servicenow-s-eva-multilingual-shows-english-voice-agent-rankings-do-not-travel",
+          "outlet": "RuntimeWire",
+          "lang": "en",
+          "tier": "trade",
+          "title": "ServiceNow's multilingual benchmark finds voice-agent rankings shift across languages"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The numbers come from search summaries of the HF blog, which could not be fetched. The eight non-English languages and the system names were not seen. NOW is tagged because ServiceNow is the publisher; the editor may drop the ticker for a research release.",
+      "score": {
+        "total": 42.6,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.7,
+          "breadth": 0.283,
+          "momentum": 0.583
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 30
+    },
+    {
+      "id": "anthropic-ant-dec2-snaps-four-day-rally-falls-2pct",
+      "title": "Anthropic shares snap a four-session rally, falling about 2% intraday in the chip selloff",
+      "summary": "Anthropic (ANT) fell on Dec 2 after a four-session rebound, trading about 2.2% lower at $108.28 around midday ET versus Tuesday's close of $110.76, as AI and chip stocks sold off. Reports put the decline down to profit-taking and the semiconductor weakness, and the stock remained below its $115.10 post-IPO high.",
+      "why_it_matters": "ANT has recently moved with AI and chip sentiment. With the Dec 15 lock-up expiry and an expected Nasdaq-100 entry ahead, its volatility is likely to stay high.",
+      "key_numbers": [
+        "~-2.2% intraday to $108.28",
+        "Prior close $110.76",
+        "Post-IPO high $115.10"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-02T17:13:00Z",
+      "sources": [
+        {
+          "url": "https://invezz.com/news/2026/12/02/why-anthropic-stock-is-down-over-2-on-wednesday/",
+          "outlet": "Invezz",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Why Anthropic stock is down over 2% on Wednesday?"
+        },
+        {
+          "url": "https://www.tradingview.com/news/invezz:89dfe8562094b:0-nasdaq-falls-as-nvidia-leads-ai-stock-selloff-ahead-of-fed-s-rate-decision/",
+          "outlet": "TradingView (Invezz)",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nasdaq falls as Nvidia leads AI stock selloff ahead of Fed's rate decision"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.3,
+      "novelty": 0.3,
+      "follow_up_of": "anthropic-ant-dec1-nears-115-post-ipo-high-options-bets",
+      "confidence_note": "Only an intraday figure (12:13 ET) was seen; no Dec 2 closing price could be verified. One report has ANT down only ~1% at a different time. Tuesday's close is given as $110.76 (Investing.com/Motley Fool) and $110.81 (TradingView).",
+      "score": {
+        "total": 35.0,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.3,
+          "credibility": 0.438,
+          "breadth": 0.393,
+          "momentum": 0.383
+        },
+        "coverage": 3,
+        "mentions": 2,
+        "baseline": 3.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 31
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-14",
+      "title": "Deadline for Nvidia to answer Warren/Wyden letter on Singapore-billed sales accounting",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "EU Commission consultation closes on draft AI Act guidelines for nudification/CSAM-generation bans",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "BIS comment deadline on interim final rule restricting remote access to advanced AI chips",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://www.mayerbrown.com/en/insights/publications/2026/11/bis-extends-chip-controls-to-remote-access-and-tightens-license-requirements"
+    },
+    {
+      "date": "2027-12",
+      "title": "Vistra/Diamondback/Helix West Texas AI campus targets commercial operation (late 2027)",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://www.dallasnews.com/business/energy/article/vistra-diamondback-texas-data-center-22560698.php"
+    }
+  ],
+  "notes": "The nightly harvest ended at 2026-12-02T16:21Z, so the US afternoon (16:21Z to 21:48Z) was researched with WebSearch. WebFetch was blocked for most news sites, so many facts rest on cross-checked search snippets, as each confidence_note says. Dropped as before the window, already covered or unverified: Mistral Voxtral Transcribe 3 (October), Hetzner Inference API (August), AWS Claude on-premises (covered Dec 1), commentary on the Anthropic lattice paper, the Trump/Nvidia equity stake (nothing new), the '4.95 million agents' story, MiniMax's Shanghai partnership filing, Xiaomi DriveFoundry (Dec 1), an unverified Nvidia insider sale, and funding-round roundups with conflicting figures. HPE's results were on Nov 23, not Dec 2.",
+  "learn": [
+    {
+      "id": "paired-bootstrap-harness-comparison",
+      "gap": "public-output",
+      "title": "Report a harness or model comparison with a paired bootstrap CI",
+      "item_ids": [
+        "microsoft-freehand-minimal-agent-harness-paper"
+      ],
+      "why_today": "The Freehand paper claims a single-bash-tool harness beats first-party harnesses by 5.1 points on average at 49% lower cost. That is the kind of headline delta a public write-up should report with an interval.",
+      "explanation": "When two systems run on the same task set, the per-task differences d_i are what carry the signal. Task difficulty is shared between the two, so pairing removes most of the variance an unpaired test would see. Resample tasks with replacement, keep each task's pair together, and take percentiles of the mean difference to get a CI that makes no normality assumption. With binary outcomes only the discordant tasks (solved by exactly one system) are informative, which is McNemar's insight: a 1.5-point gap on 200 tasks may rest on a dozen or so tasks. The method fails when tasks are clustered (many variants of one repo) or when runs are stochastic: then resample clusters, and average or resample seeds too. Data in the snippet is simulated.",
+      "math": "\\bar d = \\tfrac1n\\sum_i (y_i^{B}-y_i^{A}),\\quad \\text{CI}_{95} = [\\bar d^{*}_{(2.5\\%)},\\ \\bar d^{*}_{(97.5\\%)}]",
+      "python": "import random\nrandom.seed(0)\n# Illustrative per-task scores (0/1 solved) for two harnesses on the SAME 200 tasks.\nn = 200\nbase = [random.random() < 0.55 for _ in range(n)]\nalt = [b if random.random() < 0.85 else (random.random() < 0.62) for b in base]\nd = [int(a) - int(b) for a, b in zip(alt, base)]\nmean = sum(d) / n\n# Paired bootstrap: resample tasks, keep each task's pair together.\nboots = []\nfor _ in range(5000):\n    s = [d[random.randrange(n)] for _ in range(n)]\n    boots.append(sum(s) / n)\nboots.sort()\nlo, hi = boots[124], boots[4874]\n# McNemar counts: only discordant tasks carry information.\nb01 = sum(1 for x in d if x == 1); b10 = sum(1 for x in d if x == -1)\nprint(f\"delta = {100*mean:+.1f} pts, 95% CI [{100*lo:+.1f}, {100*hi:+.1f}]\")\nprint(f\"discordant tasks: alt-only {b01}, base-only {b10}, concordant {n-b01-b10}\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses (arXiv 2612.02442)",
+          "url": "https://arxiv.org/pdf/2612.02442"
+        }
+      ]
+    },
+    {
+      "id": "serving-unit-economics-per-card-hour",
+      "gap": "domain-ai",
+      "title": "Turn per-card throughput into $/M tokens and revenue per card-hour",
+      "item_ids": [
+        "deepseek-deepinfer-ascend-950-production-code-cost-table-huawei-stocks"
+      ],
+      "why_today": "DeepSeek's table reportedly puts Ascend 950 revenue at $17.6 per card-hour against $47.5 for a rival, with decode throughput of 7.409K versus 17.84K tokens/s per card.",
+      "explanation": "At a fixed token price, revenue per card-hour is price times utilisation times throughput, so a revenue ratio mostly restates the throughput ratio. Here 7.4K/17.8K is about 0.42, close to the reported 37%. What decides whether the slower chip is a good buy is cost per token: hourly card cost divided by tokens per hour. A card with 42% of the throughput breaks even if its all-in hourly cost (capex amortisation, power, networking) is also below 42% of the rival's. That is why domestic-chip economics depend on price and availability, not only on speed. Utilisation, prefill/decode mix and batch size all move throughput, so compare at matched load. The card-hour costs in the snippet are illustrative, not reported figures.",
+      "math": "\\text{\\$/M tok} = \\frac{C_{hr}}{3600\\,\\tau/10^{6}},\\quad R_{hr} = p\\,u\\,\\tau\\,\\tfrac{3600}{10^6}",
+      "python": "# Serving unit economics: $/M output tokens from card-hour cost and per-card throughput.\n# Throughputs are the decode figures reported for DeepSeek's table; card-hour costs are ILLUSTRATIVE.\ncards = {\n    \"Ascend 950 (reported decode)\": {\"tok_s\": 7409, \"cost_hr\": 1.50},\n    \"Competitor (reported decode)\": {\"tok_s\": 17840, \"cost_hr\": 4.00},\n}\nfor name, c in cards.items():\n    m_tok_per_hr = c[\"tok_s\"] * 3600 / 1e6\n    print(f\"{name}: {m_tok_per_hr:.1f} M tok/card-hr, cost ${c['cost_hr']/m_tok_per_hr:.3f}/M tok\")\n# Revenue per card-hour at a fixed price p ($/M tok) and utilisation u:\np, u = 0.80, 0.8\nfor name, c in cards.items():\n    rev = p * u * c[\"tok_s\"] * 3600 / 1e6\n    print(f\"{name}: revenue ${rev:.2f}/card-hr at ${p}/M, u={u}, margin ${rev - c['cost_hr']:.2f}\")\n# Break-even card price ratio: the slower card wins on margin only if its hourly cost ratio < throughput ratio.\nprint(f\"throughput ratio = {7409/17840:.2f}\")\n",
+      "minutes": 12
+    }
+  ]
+}
