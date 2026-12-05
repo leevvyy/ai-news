@@ -1,0 +1,1423 @@
+{
+  "date": "2026-12-05",
+  "window": {
+    "start": "2026-12-04T21:48:00Z",
+    "end": "2026-12-05T21:48:00Z"
+  },
+  "tldr": [
+    "OpenAI posted six AI-written manuscripts, led by a 177-page preprint, plus a Lean proof to GitHub. They claim exotic four-spheres exist, which would disprove the smooth 4D Poincaré conjecture; topologists have not yet checked it. Separately, researchers say OpenAI's Nov 24 matrix-multiplication paper contains an unflagged superlinear circuit lower bound.",
+    "Nvidia filed an NT 10-Q delaying its fiscal Q3 report, citing material weaknesses in internal controls and a board probe of Jensen Huang and ex-sales chief Jay Puri. The House released a 253-page transcript in which Huang says 'I do not recall' 138 times, and he faces a classified House Intelligence hearing on Dec 10.",
+    "OpenAI and Anthropic jointly confirmed that unreleased models found cryptography weaknesses, said they pose no immediate threat, and pledged to move to post-quantum cryptography by mid-2027. Samsung is reportedly near a ~$15B cash deal for data-centre cooler Modexus, its biggest ever. China: Tencent apologised to staff and lifted caps on their use of rival AI models from Dec 7."
+  ],
+  "items": [
+    {
+      "id": "openai-math-exotic-four-spheres-smooth-4d-poincare-disproof",
+      "title": "OpenAI posts AI-written papers claiming to disprove the smooth 4D Poincaré conjecture",
+      "summary": "OpenAI added six manuscripts and a Lean formalization to its public openai/math GitHub repository claiming that exotic four-spheres exist, which would make the smooth four-dimensional Poincaré conjecture false. The lead 177-page preprint, 'Exotic four-spheres detected by Khovanov homology', is credited only to 'OpenAI'. It builds 'knot-bar' spheres from pairs of knots and distinguishes them from the standard 4-sphere with the gl_2 skein lasagna module, a Khovanov-homology invariant. The Lean proof covers only the headline existence claim, not the full manuscripts. Nature quotes Stanford topologist Ciprian Manolescu as 'excited' and reports that Anthropic mathematician Levent Alpöge obtained similar results but chose not to post them.",
+      "why_it_matters": "The smooth 4D case is the last open low-dimensional case of the Poincaré conjecture, so a confirmed disproof would be the most significant AI-generated mathematics result to date. Formal Lean verification is becoming the labs' standard way to make such claims credible. Topologists have not checked it yet, and OpenAI withdrew three of its AI maths papers within a day in October.",
+      "key_numbers": [
+        "6 manuscripts",
+        "177-page lead preprint",
+        "2,669 files added in the repo commit"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-05T00:30:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/openai/math/commit/231fff3",
+          "outlet": "OpenAI (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Merge pull request #7 from openai/codex/update-12-04: Add six manuscripts on exotic four-spheres and the accompanying Lean formalization"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "outlet": "Nature",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI"
+        },
+        {
+          "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/",
+          "outlet": "OfficeChai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Says It Has Disproved The Smooth 4D Poincaré Conjecture, The Last Open Piece Of Math's Most Famous Shape Problem"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50769342",
+          "outlet": "Hacker News",
+          "lang": "en",
+          "tier": "social",
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.8,
+      "novelty": 0.9,
+      "follow_up_of": null,
+      "confidence_note": "GitHub shows the commit on Dec 5, 2026 with no time; the branch is named update-12-04. published_at is estimated from the commit date and the HN item id, which falls between Dec 4 22:00Z and Dec 5 mid-day posts. The 177-page count, the Manolescu quote and the Alpöge detail come from search snippets of Nature and secondary outlets; I could not fetch Nature directly. The claim is unverified and has not been peer-reviewed.",
+      "score": {
+        "total": 81.2,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.9,
+          "credibility": 0.835,
+          "breadth": 0.689,
+          "momentum": 0.817
+        },
+        "coverage": 7,
+        "mentions": 8,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "nvidia-nt-10q-material-weaknesses-board-probe-huang-puri",
+      "title": "Nvidia delays its Q3 10-Q, citing material weaknesses and a board probe of Huang and ex-sales chief Puri",
+      "summary": "Nvidia filed an NT 10-Q on Friday saying it cannot file its fiscal Q3 report (quarter ended Oct 25, 2026) on time because of material weaknesses in internal controls and an ongoing board investigation, begun Nov 8 with outside counsel. The probe covers alleged policy violations by CEO Jensen Huang involving relationships with employees, and by former EVP of worldwide field operations Ajay 'Jay' Puri involving a former Super Micro sales leader, plus whether export-control rules were broken. Nvidia said Speak Up Hotline reports about Puri were not escalated and faulted senior management's approach to internal controls; Super Micro said the sales leader did not manage its Nvidia relationship or GPU allocations. Bloomberg reported Saturday that plaintiffs' lawyers are using Huang's Senate testimony to build investor suits.",
+      "why_it_matters": "A control-weakness finding at the world's most valuable chipmaker moves the Huang affair from politics into audit and securities-law territory, raising the odds of restatement-style scrutiny, SEC interest and more shareholder litigation.",
+      "key_numbers": [
+        "Quarter ended Oct 25, 2026",
+        "Board probe opened Nov 8, 2026",
+        "Prior 10-K and two 10-Qs' disclosure-control conclusions no longer to be relied on"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Ajay Puri",
+        "Super Micro"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-04T21:50:39Z",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
+          "outlet": "SEC EDGAR (Nvidia NT 10-Q)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "NVIDIA CORP - Form NT 10-Q"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
+          "outlet": "CBS News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia delays SEC quarterly report as it investigates \"material weaknesses\" in its internal controls"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
+          "outlet": "NBC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia says 'senior management failed' to report relationships, internal probe is ongoing"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia Faces Investor Lawsuits Over Huang's Admission of Chip Smuggling to China"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.8,
+      "novelty": 0.6,
+      "follow_up_of": "nvidia-set-to-miss-q3-10q-deadline-semafor",
+      "confidence_note": "The SEC filing URL appeared in search results but sec.gov could not be fetched from the sandbox; filing details are from search summaries of the filing plus CBS/NBC/CNBC coverage. The 'prior 10-K and two 10-Qs no longer relied on' detail comes from an Investing.com/search summary and should be checked against the filing text. One summary called this the 'second' delay (likely counting the earlier deadline miss); not used. Bloomberg investor-lawsuit piece seen only as a headline/snippet.",
+      "score": {
+        "total": 73.7,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.777,
+          "momentum": 0.451
+        },
+        "coverage": 9,
+        "mentions": 3,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "openai-anthropic-joint-statement-ai-found-cryptography-weaknesses",
+      "title": "OpenAI and Anthropic confirm unreleased models found cryptography weaknesses, say no immediate threat",
+      "summary": "In a joint statement on Saturday, Anthropic and OpenAI said researchers at each company separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. They said the flaws lie in the underlying mathematics and have always existed. The companies say the findings do not affect NIST's post-quantum standards and are not an immediate threat to the public. They reported the findings to the US government, which referred to them in its Dec 2 announcement. Both labs will move their own systems to NIST post-quantum standards in the first half of 2027, critical systems sooner. They have restricted access to the findings, will not publish their methods or exact timelines, and are adding safeguards so their models cannot help develop attacks on widely used cryptography. Axios reports that the White House amplified the statement and that US agencies said the advances do not pose an immediate and widespread threat.",
+      "why_it_matters": "This is the first on-record confirmation that frontier models found real cryptographic weaknesses, after days of leaks about an NSA request to pause the work. It turns AI cryptanalysis into a reason to migrate to post-quantum cryptography on a deadline, and it sets a precedent for labs withholding dual-use research results.",
+      "key_numbers": [
+        "PQC migration of the labs' own systems by end of H1 2027",
+        "2 labs found the weaknesses independently"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "NSA",
+        "NIST",
+        "Office of the Director of National Intelligence"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-05T16:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "outlet": "OpenAI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "outlet": "Axios",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump admin, OpenAI, Anthropic issue statements to quell encryption fears"
+        },
+        {
+          "url": "https://abcnews.com/Technology/wireStory/ai-models-anthropic-openai-found-weaknesses-ways-data-138694656",
+          "outlet": "ABC News (AP)",
+          "lang": "en",
+          "tier": "press",
+          "title": "AI models from Anthropic, OpenAI find weaknesses in some ways data is protected"
+        },
+        {
+          "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+          "outlet": "Engadget",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption"
+        },
+        {
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic, OpenAI Set June 2027 Target for Post-Quantum Cryptography Shift"
+        },
+        {
+          "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
+          "outlet": "Gizmodo",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI and Anthropic Are Vagueposting About Cryptography Again"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": "nyt-nsa-asked-openai-anthropic-pause-cryptography-research",
+      "confidence_note": "I fetched Anthropic's post, which is dated Dec 5, 2026; the time is estimated. An HN tracker showed it climbing to #1 by 19:00Z. The government-response details (White House amplification, agencies' 'not immediate and widespread' wording, ODNI's Jay Clayton) come from search snippets only. Also covered by The Hacker News, Gizmodo and mlq.ai. Bloomberg headline frames the target as June 2027; the DNI (Jay Clayton) statement is reported by Axios in search snippets.",
+      "score": {
+        "total": 72.5,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.912,
+          "breadth": 0.777,
+          "momentum": 0.612
+        },
+        "coverage": 9,
+        "mentions": 5,
+        "baseline": 4.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "samsung-nears-15b-modexus-data-center-cooling-acquisition",
+      "title": "Samsung nears $15B all-cash deal for US data-centre cooling maker Modexus, its biggest ever",
+      "summary": "Samsung Electronics is in advanced talks to buy Modexus Solutions, the former Modine Manufacturing, for about $15B in cash, with an announcement possible as soon as next week, Bloomberg reported Friday citing people familiar. Racine, Wisconsin-based Modexus mainly sells cooling systems to hyperscale data-centre operators. It would be Samsung's largest acquisition, topping the $8B Harman deal of 2017, and the largest overseas acquisition by a South Korean company; Modexus shares jumped about 62-65% after hours.",
+      "why_it_matters": "Samsung would move beyond memory into AI data-centre thermal infrastructure, a bottleneck as rack power climbs, and use its chip-boom cash for a rare large M&A bet.",
+      "key_numbers": [
+        "~$15B all-cash",
+        "Modexus +62-65% after hours",
+        "Previous Samsung record: $8B Harman (2017)"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "Samsung Electronics",
+        "Modexus Solutions"
+      ],
+      "tickers": [
+        "005930.KS",
+        "MOD"
+      ],
+      "published_at": "2026-12-04T21:40:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Samsung Nears $15 Billion Acquisition of Modexus Solutions"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-rumored-15b-215158770.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Modexus shares surge on rumored $15b takeover by Samsung"
+        },
+        {
+          "url": "https://en.sedaily.com/world/2026/12/05/samsung-in-talks-for-15-billion-us-data-center-cooling-deal",
+          "outlet": "Seoul Economic Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Samsung Nears Deal to Buy U.S. Data Center Cooling Firm"
+        },
+        {
+          "url": "https://chipdispatch.com/articles/samsung-nears-15-billion-deal-for-data-center-cooling-firm-modexus",
+          "outlet": "Chip Dispatch",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Samsung Nears $15B Modexus Deal for AI Data Center Cooling"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.7,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "published_at estimated: after the US close on Dec 4 (Yahoo follow-up slug ~21:51Z), so roughly at the window start. Neither company has confirmed talks. MOD is Modexus's unchanged NYSE ticker (per its Nov 16 rename release).",
+      "score": {
+        "total": 68.8,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.7,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.416
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "openai-matrix-multiplication-paper-hides-element-distinctness-circuit-lower-bound",
+      "title": "Researchers say OpenAI's AI-written matrix paper hides an unflagged superlinear circuit lower bound",
+      "summary": "Or Zamir (Tel Aviv University) and Ryan Williams (MIT) say OpenAI's Nov 24 preprint 'The matrix multiplication exponent is nine fourths', produced with an unreleased model, first proves a superlinear Boolean-circuit lower bound for element distinctness and then uses it as a lemma. Superlinear Boolean-circuit lower bounds for explicit problems have been open since the 1970s, and all previously known bounds are linear. New Scientist reported that OpenAI did not flag the result. OpenAI researcher Dan Roberts disputed on X that the team had missed it. The matrix-multiplication result is partly checked in Lean; the circuit bound is not. Experts think it is probably sound but have not fully reconstructed it.",
+      "why_it_matters": "If it holds, the side result could matter more to complexity theory than the headline claim. It also shows that AI-generated proofs can contain results their own authors fail to surface, which raises the bar for reviewing them.",
+      "key_numbers": [
+        "Exponent 9/4 claimed for square matrix multiplication",
+        "first superlinear Boolean-circuit lower bound (claimed)"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "MIT",
+        "Tel Aviv University"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-04T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "outlet": "New Scientist",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI solved a huge problem in computer science and didn't even notice"
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+          "outlet": "Scientific American",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI made another stunning math breakthrough last week—and you probably missed it"
+        },
+        {
+          "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md",
+          "outlet": "OpenAI (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "The matrix multiplication exponent is nine fourths (README)"
+        },
+        {
+          "url": "https://aiweekly.co/alerts/zamir-and-williams-find-openai-proof-hides-1970s-circuit-bound",
+          "outlet": "AI Weekly",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Zamir and Williams Find OpenAI Proof Hides 1970s Circuit Bound"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.8,
+      "follow_up_of": null,
+      "confidence_note": "published_at is estimated. HN first saw the New Scientist article at 2026-12-04T22:01Z, and it may have been published a few hours earlier on Dec 4, possibly near the edge of the 6 h grace. I could not fetch New Scientist; the details come from search snippets. The circuit lower bound has not been formally verified.",
+      "score": {
+        "total": 68.7,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.8,
+          "credibility": 0.879,
+          "breadth": 0.632,
+          "momentum": 0.817
+        },
+        "coverage": 6,
+        "mentions": 8,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "ft-openai-anthropic-rand-sl3-vulnerable-state-hackers",
+      "title": "FT: security reviews rate OpenAI and Anthropic at or below RAND level 3, short of stopping state hackers",
+      "summary": "The Financial Times reported, citing two people familiar with the matter, that security reviews place OpenAI and Anthropic at or just below level 3 of RAND's five model-weight security levels. That falls short of the levels RAND says are needed to withstand state-backed attackers such as Chinese government hackers. Reuters and others carried the report. It describes assessed vulnerability, not a confirmed theft of model weights. No company response was included in the coverage I found.",
+      "why_it_matters": "SL3 is meant to stop cybercriminals and insiders, not nation-states. The report lands as Washington and Brussels step up scrutiny of the two labs, and it strengthens the case for mandatory weight-security standards.",
+      "key_numbers": [
+        "RAND SL3 of 5 (at or just below)"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "RAND"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-04T20:11:00Z",
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/news/articles/anthropic-openai-systems-vulnerable-chinese-201135153.html",
+          "outlet": "Reuters (via Yahoo News)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports"
+        },
+        {
+          "url": "https://www.dailysabah.com/business/tech/openai-anthropic-models-vulnerable-to-state-backed-hackers-report",
+          "outlet": "Daily Sabah",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI, Anthropic models vulnerable to state-backed hackers: Report"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4679707-anthropic-and-openai-systems-remain-vulnerable-to-chinese-hackers-report",
+          "outlet": "Seeking Alpha",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic and OpenAI systems remain vulnerable to Chinese hackers: report"
+        },
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports",
+          "outlet": "The Star (Malaysia)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "This is about 1.6 h before the window opens (inside the 6 h grace). The time comes from the Yahoo/Reuters URL slug (20:11:35); the harvest saw Google News at 20:30-20:53Z. I did not see the original FT article. The SL3 detail comes from search snippets of the Reuters write-up.",
+      "score": {
+        "total": 65.3,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.817
+        },
+        "coverage": 6,
+        "mentions": 8,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "fbi-warns-artex-ai-framework-automating-intrusions-us-targets",
+      "title": "FBI warns hackers are using the ARTEX AI framework to automate intrusions against US agencies and firms",
+      "summary": "The FBI issued a public warning that attackers are using AI tools, notably the ARTEX penetration-testing framework, to automate intrusions against US government agencies, companies and critical infrastructure since at least October 2026. ARTEX plugs into external LLMs including Claude, GPT, DeepSeek, GLM, Grok and Kimi, and some intrusions went from initial targeting to privileged access in under three hours. Reports link the alert to recent breaches of unclassified CIA, FBI and Agriculture Department systems that officials suspect were China-linked, though attribution is unconfirmed.",
+      "why_it_matters": "An FBI alert naming commercial frontier models as engines of live intrusion campaigns raises pressure on labs' abuse monitoring and feeds the case for tighter controls on agentic cyber capabilities.",
+      "key_numbers": [
+        "<3 hours to privileged access in some intrusions",
+        "Campaigns since at least Oct 2026"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "FBI",
+        "ARTEX",
+        "Anthropic",
+        "OpenAI",
+        "DeepSeek"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-05T14:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "FBI Warns Hackers Are Using AI to Automate Attacks on US Agencies, Companies"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+          "outlet": "BleepingComputer",
+          "lang": "en",
+          "tier": "trade",
+          "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks"
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/ai-powered-cyberattacks/fbi-warns-ai-helping-hackers-automate-attacks-on-us-targets-after-series-of-breaches",
+          "outlet": "The Tribune",
+          "lang": "en",
+          "tier": "press",
+          "title": "FBI warns AI helping hackers automate attacks on US targets, after series of breaches"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.6,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "published_at estimated (Saturday Dec 5); the FBI advisory text itself (likely on ic3.gov) was not found or fetched. LLM list and timing details from secondary coverage via search summaries. Breach attribution to China is unofficial.",
+      "score": {
+        "total": 64.8,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.7,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.583
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "second-circuit-revives-raw-story-alternet-openai-dmca-suit",
+      "title": "Appeals court revives Raw Story and AlterNet's lawsuit claiming OpenAI stripped bylines to train ChatGPT",
+      "summary": "A split 2-1 Second Circuit panel on Friday revived Raw Story and AlterNet's DMCA suit accusing OpenAI of removing copyright-management information (author, title, terms) from articles used to train ChatGPT. The ruling overturns Judge Colleen McMahon's November 2024 dismissal for lack of standing and sends the case back to Manhattan federal court, where the publishers can amend their complaint. It does not decide liability or fair use.",
+      "why_it_matters": "Finding standing for 'stripped metadata' claims without proof of dissemination lowers the bar for publishers' DMCA suits against AI trainers across the circuit that hears most US media cases.",
+      "key_numbers": [
+        "2-1 panel decision",
+        "Reverses Nov 2024 dismissal",
+        "Docket No. 25-1756"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Raw Story",
+        "AlterNet",
+        "US Court of Appeals for the Second Circuit"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-04T18:43:28Z",
+      "sources": [
+        {
+          "url": "https://law.com/nationallawjournal/2026/12/04/2nd-circuit-revives-news-outlets-copyright-info-removal-suit-against-openai",
+          "outlet": "National Law Journal (Law.com)",
+          "lang": "en",
+          "tier": "trade",
+          "title": "2nd Circuit Revives News Outlets' Copyright Info Removal Suit Against OpenAI"
+        },
+        {
+          "url": "https://rawstory.com/open-ai-raw-story",
+          "outlet": "Raw Story",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Raw Story scores major legal victory in copyright battle with OpenAI"
+        },
+        {
+          "url": "https://businessupturn.com/usa/business/openai-loses-appeals-court-victory-copyright-lawsuit-by-news-publishers-is-revived/",
+          "outlet": "Business Upturn",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI loses appeals court victory: Copyright lawsuit by news publishers is revived"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "First reported by Reuters at ~18:43Z Dec 4 (harvest, Google News link only), about 3 h before the window opens. Docket number from a pre-ruling search result. Opinion text not fetched; no OpenAI comment seen.",
+      "score": {
+        "total": 62.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.775,
+          "breadth": 0.632,
+          "momentum": 0.817
+        },
+        "coverage": 6,
+        "mentions": 8,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "mi6-chief-metreweli-doha-ai-crisis-hotlines-china",
+      "title": "MI6 chief calls for AI crisis hotlines with China, warns of 'potentially catastrophic risks'",
+      "summary": "MI6 chief Blaise Metreweli told the Doha Forum on Saturday that AI poses 'potentially catastrophic risks', including faster access to chemical, biological or autonomous weapons and attacks on critical infrastructure and the cryptography underpinning the economy. She urged the West and China to agree on crisis hotlines, incident reporting, and testing and evaluation even without broader agreement, asked AI developers to open models to independent testing and keep a human at the decision point, and said recursive self-improvement of AI models is 'imminent'.",
+      "why_it_matters": "A serving Western spy chief publicly backing AI hotlines with Beijing, and flagging cryptography risk the same day as the OpenAI/Anthropic statement, signals that frontier-AI safety is becoming a state-to-state security issue.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "MI6",
+        "Blaise Metreweli"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-05T10:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "MI6 Chief Urges AI Crisis Hotlines for 'Unprecedented Danger'"
+        },
+        {
+          "url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
+          "outlet": "Fox News",
+          "lang": "en",
+          "tier": "press",
+          "title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China"
+        },
+        {
+          "url": "https://www.business-standard.com/world-news/uk-mi6-chief-urges-crisis-hotlines-to-address-unprecedented-ai-danger-126120500428_1.html",
+          "outlet": "Business Standard",
+          "lang": "en",
+          "tier": "press",
+          "title": "UK MI6 chief urges crisis hotlines to address 'unprecedented' AI danger"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "published_at estimated from the Doha Forum speech on Saturday morning (Doha time); exact time not seen. Quotes from Reuters-based coverage via search summaries. No Chinese response seen.",
+      "score": {
+        "total": 62.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "huang-dec1-transcript-released-do-not-recall-138-times",
+      "title": "House releases Huang's 253-page closed-door transcript; Nvidia CEO said 'I do not recall' 138 times",
+      "summary": "The House Foreign Affairs Committee on Friday evening released a lightly redacted, 253-page transcript of Jensen Huang's Dec 1 sworn interview with it and the China Select Committee. Huang said 'I do not recall' 138 times and 'I don't know' 122 times, according to NPR's count, and CNBC said the transcript shows him unaware of key company details and unsure why Megaspeed was put on Nvidia's do-not-sell list. Coverage also noted Huang testified that ex-sales chief Jay Puri left to retire, days before Nvidia's filing named Puri in its board probe.",
+      "why_it_matters": "The transcript gives lawmakers, prosecutors and plaintiffs' lawyers a sworn record to test against Nvidia's own filing, and it lands days before Huang's classified House Intelligence session.",
+      "key_numbers": [
+        "253 pages",
+        "'I do not recall' x138",
+        "'I don't know' x122"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "House Foreign Affairs Committee",
+        "House Select Committee on the CCP",
+        "Megaspeed"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-05T00:44:15Z",
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+          "outlet": "NPR",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House"
+        },
+        {
+          "url": "https://cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted"
+        },
+        {
+          "url": "https://www.newsnationnow.com/politics/read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/",
+          "outlet": "NewsNation",
+          "lang": "en",
+          "tier": "press",
+          "title": "Read: Huang's over 250-page testimony from his closed-door House hearing"
+        },
+        {
+          "url": "https://mlq.ai/news/huang-said-ex-sales-chief-left-to-retire-days-before-nvidia-named-him-in-probe/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Huang said ex-sales chief left to retire, days before Nvidia named him in probe"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": "huang-house-testimony-dec1-denies-leak-alice-huang-not-spy",
+      "confidence_note": "published_at is the harvest timestamp of the first wire headline (Friday evening ET). Page count and recall tallies are from NPR/search summaries; transcript itself not fetched. Resolves the calendar entry 'House committees may release the transcript of Huang's Dec 1 interview'.",
+      "score": {
+        "total": 61.7,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.451
+        },
+        "coverage": 6,
+        "mentions": 3,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "openai-brockman-memo-revenue-north-star-public-company-pressures",
+      "title": "OpenAI tells staff revenue is its 'North Star' and to 'lean into the pressures' of a public company",
+      "summary": "In a memo reported Friday, OpenAI president Greg Brockman told employees to lean into pressures that come with running a disciplined business while resisting those that get in the way of the mission. Bloomberg reported the memo makes revenue the 'North Star', asks teams to weigh projects' revenue impact first and calls weekly active users 'proxy metrics'. It follows the WSJ report that OpenAI's annualized revenue stalled near $50B in November, below internal targets, as the company eyes a 2027 IPO.",
+      "why_it_matters": "A pivot from user growth to monetisation (ads, subscription funnels) signals how OpenAI plans to answer investor doubts that hit AI stocks on Friday, ahead of a possible listing.",
+      "key_numbers": [
+        "~$50B annualized revenue (WSJ)",
+        "Possible 2027 IPO"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Greg Brockman"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-04T19:08:00Z",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html",
+          "outlet": "Bloomberg via Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Tells Staff to Target Revenue as 'North Star' Before IPO"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI tells employees it must 'lean into the pressures' of being public company"
+        },
+        {
+          "url": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290",
+          "outlet": "Gizmodo",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Has a New North Star, and It's Not More Users"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": "wsj-openai-annualized-revenue-stalls-50b-20pct-below-target",
+      "confidence_note": "published_at estimated from the Yahoo/Bloomberg URL slug (~19:08Z), about 2.7 h before the window; CNBC at 20:04Z. CNBC says the memo was sent Thursday Dec 3. Ads/subscription-funnel detail from a single outlet in search summaries. TechCrunch's 'annualized revenue hovers at $50B' (Dec 5 00:14Z) is a rewrite of the WSJ item and is not a separate story.",
+      "score": {
+        "total": 59.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.817
+        },
+        "coverage": 6,
+        "mentions": 8,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "apollo-research-says-openai-restricting-embedded-evaluators",
+      "title": "Apollo Research says OpenAI is giving its embedded safety evaluators less access than promised",
+      "summary": "Apollo Research's head of research, Alex Meinke, said OpenAI has read the scope of Apollo's embedded assessment as 'one part of one model's training'. He says that is less than OpenAI promised when it announced the pilot in November, and that Apollo may be unable to reach a conclusion. OpenAI research chief Mark Chen called this a 'mischaracterization'. He said evaluators have access to OpenAI's 'highest-compute RL run to date', checkpoints, all training transcripts, monitors and staff, and can request more. METR, Goodfire and Transluce are the other evaluators embedded under the pilot, and OpenAI can redact confidential material from Apollo's final report.",
+      "why_it_matters": "OpenAI presented the pilot as the first 'employee-like' third-party access at a frontier lab. A public dispute in its first weeks raises doubt about how independent the assessment can be, as regulators in the US, EU and UK press for verifiable audits.",
+      "key_numbers": [
+        "6 Apollo evaluators embedded",
+        "4 evaluator orgs in the pilot"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Apollo Research"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-04T21:02:42Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
+        },
+        {
+          "url": "https://dailyaibrief.com/news/apollo-research-says-openai-limiting-embedded-safety-evaluators-YNX4Y9IM",
+          "outlet": "AI Brief",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Apollo Research says OpenAI is limiting its embedded safety evaluators; OpenAI calls it a mischaracterization"
+        },
+        {
+          "url": "https://www.newsbytesapp.com/news/science/openai-accused-of-limiting-access-to-evaluators-during-safety-tests/story",
+          "outlet": "NewsBytes",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Is OpenAI limiting access to independent evaluators?"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "This is 46 min before the window opens (inside the grace); the time comes from the harvest's TechCrunch feed. The quotes come from search snippets of secondary write-ups of TechCrunch, which I could not fetch. The six-evaluator count comes from the Nov 16 pilot coverage.",
+      "score": {
+        "total": 58.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.817
+        },
+        "coverage": 5,
+        "mentions": 8,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "tencent-apologises-scraps-external-model-token-quota-limits-dec7",
+      "title": "Tencent apologises to staff and scraps limits on external AI models' token quotas from Dec 7",
+      "original_title": "腾讯就“员工Token额度试点”道歉：不够尊重员工选择权，取消对外部模型额度的限制",
+      "summary": "Tencent posted an internal apology for a 'Token quota pilot' that had restricted which AI models employees could use by role, and said it will lift limits on quotas for external models from Dec 7, The Paper reported on Dec 5 citing people familiar. The pilot had reportedly cut non-technical staff's external-model quota to 10% and set subsidiary staff to zero by default, with Tencent's own Hunyuan Hy4 as the default. From January 2027 departments will allocate employees' token quotas themselves within a total budget, without restricting model types, though the company still encourages use of Hunyuan.",
+      "why_it_matters": "A rare public reversal of a Chinese big-tech push to force staff onto an in-house model, it shows the internal cost of 'dogfooding' mandates when employees prefer rival models for daily work. It also signals that Hunyuan adoption inside Tencent will now be voluntary.",
+      "key_numbers": [
+        "External quotas unrestricted from Dec 7",
+        "Pilot had set non-tech staff external quota to 10%",
+        "Department-level token budgets from Jan 2027"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Tencent",
+        "Hunyuan"
+      ],
+      "tickers": [
+        "0700.HK"
+      ],
+      "published_at": "2026-12-05T03:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34632767",
+          "outlet": "澎湃新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯就“员工Token额度试点”道歉：不够尊重员工选择权，取消对外部模型额度的限制"
+        },
+        {
+          "url": "https://news.qq.com/rain/a/20261205A05BJA00",
+          "outlet": "腾讯新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯向员工致歉！取消对外部模型额度比例限制"
+        },
+        {
+          "url": "https://www.sohu.com/a/1110836317_122553930",
+          "outlet": "搜狐",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯向员工致歉：叫停Token试点，取消外部模型比例限制"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Based on media accounts of an internal notice, not a public Tencent statement; pages not fetched (search snippets only). published_at estimated from The Paper's '12月5日' dateline; an ifeng piece (tech.ifeng.com/c/8yaa9TSz0vG) on the same apology may predate the window (possibly Dec 4 Beijing evening), so this may need a pre-window warning. The 10% figure refers to earlier reports on the pilot.",
+      "score": {
+        "total": 54.3,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.416
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "stepfun-ex-employees-sue-over-option-buyback-caixin",
+      "title": "StepFun faces lawsuits from at least 10 ex-employees over its stock-option buyback, Caixin reports",
+      "original_title": "消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷",
+      "summary": "Buyback talks between Chinese model maker StepFun and departed staff have broken down, and at least 10 former employees have sued in Beijing and Shanghai over options granted to them, Caixin reported (relayed by IT之家 and others on Dec 5). Most argue that since StepFun dismantled its offshore (red-chip) structure, their options should move to the domestic company and be valued at its current equity, or held until IPO; two want more than the US$10 per share StepFun offered. StepFun was valued at US$10bn after its May 2026 round, 10x the US$1bn valuation when the options were granted. Three Shanghai cases have been heard (one withdrawn, one dismissed at first instance); three Beijing cases heard on Oct 14 at the Haidian court await judgment.",
+      "why_it_matters": "Option disputes at a US$10bn lab that, per Reuters on Dec 4, has paused its Hong Kong IPO plans add another overhang to StepFun's listing path. They are also a test case for how Chinese AI start-ups that unwind offshore structures treat early employees' equity.",
+      "key_numbers": [
+        "≥10 former employees suing",
+        "US$10/share buyback offer",
+        "US$10bn valuation (May 2026) vs US$1bn at grant",
+        "3 Beijing cases pending"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "StepFun"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-05T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/037/537.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261205/c682579324.shtml",
+          "outlet": "同花顺",
+          "lang": "zh",
+          "tier": "press",
+          "title": "消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8ycBTXiIu45",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Original Caixin article not found or fetched; facts come from search snippets of reposts. The 10jqka URL is dated 20261205; the exact time is estimated. A ¥100M buyback reserve appears only in one aggregator (24TopNews) and is left out. The IPO pause is from Reuters' Dec 4 exclusive (StepFun and Infinigence), which was not separately covered here.",
+      "score": {
+        "total": 53.3,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.541
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "huang-house-intelligence-classified-hearing-dec-10",
+      "title": "Huang to testify at a classified House Intelligence Committee hearing on Dec 10",
+      "summary": "Nvidia CEO Jensen Huang has agreed to appear at a classified hearing of the House Permanent Select Committee on Intelligence on Dec 10, the panel's chairman said, after Bloomberg first reported he would brief the committee next week. The session is expected to cover Nvidia's protections against foreign espionage; one report said Huang had asked to hold it on Dec 9.",
+      "why_it_matters": "It will be Huang's third congressional appearance in under two weeks, this time on counter-intelligence, keeping the Alice Huang and smuggling questions live as Nvidia works through its delayed 10-Q.",
+      "key_numbers": [
+        "Dec 10 classified session"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "House Intelligence Committee"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-04T22:41:26Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia's Huang to Brief House Intelligence Committee Next Week"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says"
+        },
+        {
+          "url": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
+          "outlet": "The Hill",
+          "lang": "en",
+          "tier": "press",
+          "title": "Jensen Huang set to appear before House Intelligence Committee"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": "himes-khanna-preview-huang-testimony-alice-huang-chip-route",
+      "confidence_note": "Dec 9 request detail is from a search summary of one report. Could be merged into the transcript item by the editor if space is tight; the date update matters mainly for the calendar.",
+      "score": {
+        "total": 50.5,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.487,
+          "momentum": 0.451
+        },
+        "coverage": 4,
+        "mentions": 3,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "kling-ai-danjia-fengyun-105-minute-ai-animated-feature-release",
+      "title": "105-minute animated feature made with Kuaishou's Kling AI goes live on China's four main video platforms",
+      "original_title": "AI短剧月月出爆款，百分钟AI长片却磨了19个月 可灵押注的“慢生意”算得过来账吗？",
+      "summary": "《疍家风云》 (Danjia Fengyun), a 105-minute animated feature led by traditional animators with Kuaishou's Kling AI as exclusive technology partner, was released on Dec 5 on Tencent Video, Youku, iQiyi and Bilibili. Production took 19 months and used Kling 3.0 and 4.0 models to generate more than 100,000 shots, with a team of about 100. Producers estimate the same result by traditional means would need a team of about a thousand. The Dongguan-produced film, which previewed at Annecy in June, spans the Qin, Song and late-Qing eras of Guangdong's boat-dwelling Tanka people.",
+      "why_it_matters": "Reports call it the first AI-assisted animated feature to reach the 100-minute class, a test of whether video models can carry long-form narrative rather than short clips. It is a showcase for Kling ahead of its expected Hong Kong IPO filing.",
+      "key_numbers": [
+        "105 minutes",
+        "19 months of production",
+        ">100,000 generated shots",
+        "~100-person team"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "Kuaishou",
+        "Kling AI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-05T02:00:00Z",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-05/doc-inkcathq7987562.shtml",
+          "outlet": "新浪财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "AI短剧月月出爆款，百分钟AI长片却磨了19个月 可灵押注的“慢生意”算得过来账吗？"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LDB6KPI9051180F7.html",
+          "outlet": "智东西 (网易)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "《姜子牙》导演新作首映！19个月拍出海战大片，用快手可灵AI做了超10万个镜头"
+        },
+        {
+          "url": "https://weibo.com/2/detail/5372374883238895",
+          "outlet": "Weibo",
+          "lang": "zh",
+          "tier": "social",
+          "title": "东莞出品AI动画电影《疍家风云》 12月5日多平台上线"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.3,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Release date of Dec 5 is consistent across sources. published_at is an estimate (Beijing morning release). Headcount and 'thousand-person' comparison are producers' claims via search snippets. The 'first 100-minute' framing is from media (Weibo/Sina headline), not verified. Kuaishou ticker (1024.HK) deliberately not tagged: Kling is a technology partner, not the announcer.",
+      "score": {
+        "total": 48.7,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.6,
+          "credibility": 0.629,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "anthropic-refuses-commons-unredacted-metr-report-byrne-dec-11",
+      "title": "Anthropic refuses to give UK MPs an unredacted METR report; Byrne asks for it in confidence by Dec 11",
+      "summary": "Anthropic declined the Commons Business and Trade Committee's demand for an unredacted copy of METR's report on how AI is speeding up Anthropic's own research. It said the redacted material contains trade secrets that could help competitors. Anthropic acknowledged that the redactions make METR's work hard to verify independently and called this a trade-off it keeps assessing. It does not dispute the report's central conclusion. Committee chair Liam Byrne has asked again for the report on a confidential basis by Dec 11 and says the dispute shows the need for new AI safety law. Written evidence is open until Jan 10, 2027.",
+      "why_it_matters": "This is an early test of whether a national parliament can compel a frontier lab to share third-party safety evaluations. The outcome could shape the UK's planned AI legislation.",
+      "key_numbers": [
+        "Dec 11 deadline for a confidential copy",
+        "evidence open until Jan 10, 2027"
+      ],
+      "topic": "policy",
+      "region": "other",
+      "entities": [
+        "Anthropic",
+        "METR",
+        "UK House of Commons"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-05T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report"
+        },
+        {
+          "url": "https://www.unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal/",
+          "outlet": "Unite.AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Liam Byrne Seeks Confidential METR Report After Anthropic Refusal"
+        },
+        {
+          "url": "https://cryptobriefing.com/anthropic-refuses-uk-parliament-unredacted-metr-report/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic refuses to give UK Parliament an unredacted METR safety report"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": "uk-commons-byrne-demands-unredacted-metr-anthropic-report",
+      "confidence_note": "published_at is estimated: The Decoder dated it Dec 5, and Byrne's follow-up letter is reportedly dated Dec 4. I did not see the committee's published letters. All sources are trade outlets, with no primary source. Region set to eu for the UK, which the schema has no separate value for. The Policy desk may also carry this.",
+      "score": {
+        "total": 48.2,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.578,
+          "breadth": 0.565,
+          "momentum": 0.612
+        },
+        "coverage": 5,
+        "mentions": 5,
+        "baseline": 4.286,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "zhipu-glm-5-4-artificial-analysis-index-42-hallucination-12pct",
+      "title": "Artificial Analysis scores Zhipu's GLM-5.4 at 42, up 10 points on GLM-5.3, with 12% hallucination rate",
+      "original_title": "阿里开源Qwen4-35B-A3B，智谱GLM-5.4评测分数升至42分",
+      "summary": "Independent evaluator Artificial Analysis scored Zhipu AI's looped-transformer flagship GLM-5.4 at 42 on its Intelligence Index at max reasoning effort, up from 32 for GLM-5.3 at nearly the same cost per task; its model page puts that just below the 43 median for its price tier. On AA-Omniscience GLM-5.4 scored 17, with 26% accuracy and a 12% hallucination rate (down from 39%), but its answer rate fell from 60% to 36%, so much of the gain comes from abstaining. Chinese outlets picked up the results on Dec 5.",
+      "why_it_matters": "It is the first third-party read on whether Zhipu's 'run the same layers twice' approach pays off, since Zhipu published no flagship benchmarks. It puts GLM-5.4 above StepFun's Step 5 (40) but behind MiniMax M4 (47, per Chinese press) on the same index.",
+      "key_numbers": [
+        "AA Intelligence Index 42 (GLM-5.3: 32)",
+        "AA-Omniscience 17",
+        "12% hallucination rate (from 39%)",
+        "Answer rate 36% (from 60%)"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Zhipu AI",
+        "Artificial Analysis"
+      ],
+      "tickers": [
+        "2513.HK"
+      ],
+      "published_at": "2026-12-04T18:52:00Z",
+      "sources": [
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2128925339179221033",
+          "outlet": "Artificial Analysis (X)",
+          "lang": "en",
+          "tier": "social",
+          "title": "GLM-5.4 scores 42 on the Artificial Analysis Intelligence Index, up 10 points from GLM-5.3 at nearly the same cost per task"
+        },
+        {
+          "url": "https://artificialanalysis.ai/models/glm-5-4",
+          "outlet": "Artificial Analysis",
+          "lang": "en",
+          "tier": "primary",
+          "title": "GLM-5.4 - Intelligence, Performance & Price Analysis"
+        },
+        {
+          "url": "https://news.aibase.com/zh/news/711399830786167502",
+          "outlet": "AIbase",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "阿里开源Qwen4-35B-A3B，智谱GLM-5.4评测分数升至42分"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": "zhipu-glm-5-4-api-live-pricing-unchanged",
+      "confidence_note": "published_at derived from the X post's snowflake ID (2026-12-04T18:52Z), ~3h before window start (pre-window warning); Chinese pickup (AIbase) dated Dec 5. Pages not fetched; figures from search snippets of AA's posts. M4's 47 is from Chinese press reports; Step 5's 40 from the Dec 1 item.",
+      "score": {
+        "total": 46.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.73,
+          "breadth": 0.393,
+          "momentum": 0.393
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "ccai-2026-china-ai-conference-opens-chengdu",
+      "title": "China's main AI society opens its 2026 national AI conference in Chengdu, stressing basic research and talent",
+      "original_title": "2026中国人工智能大会在成都开幕 聚焦前沿技术与人才培养",
+      "summary": "The Chinese Association for Artificial Intelligence (CAAI) opened the 2026 China AI Conference (CCAI 2026), held jointly with the annual meeting of national AI college deans, in Chengdu on Dec 5. The two-day event is hosted by the University of Electronic Science and Technology of China and drew more than a thousand academics and industry figures. CAAI president Dai Qionghai said AI competition hinges on basic research and talent. Embodied AI, large models and NLP, AI for Science and multimodal interaction are the core themes, across 10+ keynotes and 30+ forums.",
+      "why_it_matters": "The annual meeting sets the academic agenda and talent-pipeline priorities of China's AI establishment. This year's emphasis on AI-college training comes as labs compete for embodied-AI and research talent.",
+      "key_numbers": [
+        "Dec 5-6",
+        "1,000+ attendees",
+        "10+ keynotes, 30+ forums"
+      ],
+      "topic": "research",
+      "region": "cn",
+      "entities": [
+        "Chinese Association for Artificial Intelligence",
+        "University of Electronic Science and Technology of China"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-05T04:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743321.shtml",
+          "outlet": "中国新闻网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "2026中国人工智能大会在成都开幕 聚焦前沿技术与人才培养"
+        },
+        {
+          "url": "https://ccai.caai.cn/",
+          "outlet": "CCAI 2026 (CAAI)",
+          "lang": "zh",
+          "tier": "primary",
+          "title": "2026中国人工智能大会暨2026全国人工智能学院院长（系主任）年会"
+        },
+        {
+          "url": "https://k.sina.cn/article_5952915705_162d248f906703ul2s.html",
+          "outlet": "新浪新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "2026中国人工智能大会暨全国人工智能学院院长（系主任）年会在成都开幕"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.2,
+      "novelty": 0.2,
+      "follow_up_of": null,
+      "confidence_note": "Low-stakes conference item; no concrete announcements found. published_at is an estimate (morning opening, Beijing time). Figures come from search snippets.",
+      "score": {
+        "total": 42.2,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.2,
+          "credibility": 0.879,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-11",
+      "title": "Deadline for Anthropic to give UK MPs the unredacted METR report in confidence",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://www.unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal/"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "Commons Business and Trade Committee closes written evidence in its AI inquiry (Anthropic/METR dispute)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Jensen Huang at classified House Intelligence Committee hearing (date now set)",
+      "kind": "policy",
+      "confidence": "confirmed",
+      "url": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/"
+    },
+    {
+      "date": "2026-12",
+      "title": "Samsung could announce ~$15B Modexus acquisition (as soon as the week of Dec 7)",
+      "kind": "other",
+      "confidence": "rumored",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+    },
+    {
+      "date": "2027-06",
+      "title": "OpenAI and Anthropic target finishing post-quantum cryptography migration (end of H1 2027)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Huawei Ascend 2026 open-source software conference in Beijing (Zhongguancun International Innovation Center)",
+      "kind": "conference",
+      "confidence": "confirmed",
+      "url": "https://www.sina.cn/weibo/detail/5371794777186839.html"
+    },
+    {
+      "date": "2027-02",
+      "title": "MiniMax M4.1 expected before the Spring Festival (company target: AA index 50-55)",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://www.sina.cn/weibo/detail/5372753365435881.html"
+    }
+  ],
+  "notes": "The nightly harvest was stale (it ended 2026-12-05T02:37Z), so the rest of the Saturday window was researched with WebSearch. WebFetch reached only anthropic.com and github.com; sec.gov, openai.com, techcrunch.com, nature.com and most Chinese sites were unreachable, so most facts rest on cross-checked search snippets, as each confidence_note says. Dropped as outside the window, already covered or unverified: Multiverse's Ash VLA and Google's commitment-tuning post (Dec 4, >6 h early), IEEE Spectrum's Claude jailbreak piece, the 'AI rediscovered an NSA attack' blog post, TechCrunch's OpenAI 0B rewrite, Kioxia's buyback, Doubao 'AI colleague', Tencent Apexio-1.0, Reuters on StepFun/Infinigence pausing HK IPOs (Dec 4), and HarmonyOS passing 100M devices. Calendar: the House released the transcript of Huang's Dec 1 interview on Dec 4, and his House Intelligence session is now set for Dec 10.",
+  "learn": [
+    {
+      "id": "abstention-aware-scoring",
+      "gap": "llm-eval",
+      "title": "Score abstaining models: accuracy, answer rate and a penalty for wrong answers",
+      "item_ids": [
+        "zhipu-glm-5-4-artificial-analysis-index-42-hallucination-12pct"
+      ],
+      "why_today": "Artificial Analysis says GLM-5.4 cut its hallucination rate from 39% to 12%, while its answer rate fell from 60% to 36%. Most of the gain comes from the model declining to answer, not from knowing more.",
+      "explanation": "Every question in a selective-QA eval ends in one of three outcomes: correct, wrong, or abstain. Plain accuracy (correct over all questions) treats a wrong answer and an abstention the same, so under that grading a model maximises its score by always guessing. A hallucination rate defined as wrong over (wrong + abstain) moves the other way: it drops whenever the model abstains more, even if it knows nothing new. Report accuracy, answer rate and precision on answered questions together, or give one net score that charges a penalty p for each wrong answer. Abstaining only pays when the model's chance of being right is below p/(1+p), so the ranking between two models can flip as p changes. Before comparing scores across leaderboards, check how each one defines its hallucination rate.",
+      "math": "S_p = \\frac{C - p\\,W}{N},\\quad \\text{answer iff } P(\\text{correct}) > \\frac{p}{1+p}",
+      "python": "# Illustrative numbers only, not any real model's eval results.\n# Selective QA: each question is answered correctly, answered wrongly, or abstained on.\ndef metrics(correct, wrong, abstain, penalty=1.0):\n    n = correct + wrong + abstain\n    answered = correct + wrong\n    return {\n        \"accuracy\": correct / n,                    # over all questions\n        \"answer_rate\": answered / n,                # coverage\n        \"precision\": correct / answered,            # accuracy on the answered ones\n        \"halluc_rate\": wrong / (wrong + abstain),   # of the questions it didn't get right, how often it guessed\n        \"net_score\": (correct - penalty * wrong) / n,  # wrong answers cost points\n    }\nbefore = metrics(correct=27, wrong=33, abstain=40)   # answers often\nafter  = metrics(correct=26, wrong=10, abstain=64)   # abstains more\nfor k in before:\n    print(f\"{k:12s} before {before[k]:6.3f}  after {after[k]:6.3f}\")\n# How the ranking flips with the penalty for a wrong answer\nfor p in (0.0, 0.25, 0.5, 1.0):\n    b, a = metrics(27, 33, 40, p)[\"net_score\"], metrics(26, 10, 64, p)[\"net_score\"]\n    print(f\"penalty {p:4.2f}: before {b:+.3f} after {a:+.3f} -> {'after' if a > b else 'before'} wins\")\n",
+      "minutes": 12,
+      "refs": [
+        {
+          "title": "Why Language Models Hallucinate (Kalai et al., 2025)",
+          "url": "https://arxiv.org/abs/2509.04664"
+        }
+      ]
+    },
+    {
+      "id": "strassen-matmul-exponent",
+      "gap": "math-stats",
+      "title": "Derive a matrix-multiplication exponent from a recursion: Strassen's log2 7",
+      "item_ids": [
+        "openai-matrix-multiplication-paper-hides-element-distinctness-circuit-lower-bound"
+      ],
+      "why_today": "OpenAI's AI-written preprint claims the matrix-multiplication exponent is 9/4. Researchers now say the same paper also hides a superlinear circuit lower bound.",
+      "explanation": "The exponent ω is the smallest number such that n×n matrices can be multiplied in O(n^{ω+ε}) arithmetic operations for every ε>0. Strassen showed that a 2×2 block product needs only 7 block multiplications instead of 8. Applied recursively, that gives T(n)=7T(n/2)+O(n^2), so T(n)=O(n^{log2 7})≈O(n^{2.807}). Every later improvement uses the same logic: find a bilinear scheme for a fixed-size product that uses fewer multiplications (low tensor rank), then recurse. Since the 1980s, laser-method analyses of the Coppersmith–Winograd tensor have pushed the bound to about 2.371 by 2024. The bounds are asymptotic and hide huge constants, so the record-holding algorithms are never run in practice. Only Strassen-like schemes are used, and only at large n.",
+      "math": "T(n) = 7\\,T(n/2) + O(n^2) \\Rightarrow T(n) = O(n^{\\log_2 7}),\\quad \\omega \\le \\log_2 7 \\approx 2.807",
+      "python": "import math, random\ndef matmul(A, B):\n    n = len(A); return [[sum(A[i][k]*B[k][j] for k in range(n)) for j in range(n)] for i in range(n)]\ndef add(A, B, s=1): return [[a + s*b for a, b in zip(r, q)] for r, q in zip(A, B)]\ndef split(M):\n    h = len(M)//2\n    return [r[:h] for r in M[:h]], [r[h:] for r in M[:h]], [r[:h] for r in M[h:]], [r[h:] for r in M[h:]]\ncount = 0\ndef strassen(A, B):\n    global count\n    n = len(A)\n    if n == 1: count += 1; return [[A[0][0]*B[0][0]]]\n    a, b, c, d = split(A); e, f, g, h = split(B)\n    p1 = strassen(a, add(f, h, -1)); p2 = strassen(add(a, b), h)\n    p3 = strassen(add(c, d), e);     p4 = strassen(d, add(g, e, -1))\n    p5 = strassen(add(a, d), add(e, h)); p6 = strassen(add(b, d, -1), add(g, h))\n    p7 = strassen(add(a, c, -1), add(e, f))\n    top = [r1 + r2 for r1, r2 in zip(add(add(p5, p4), add(p6, p2, -1)), add(p1, p2))]\n    bot = [r1 + r2 for r1, r2 in zip(add(p3, p4), add(add(p1, p5), add(p3, p7), -1))]\n    return top + bot\nn = 16\nA = [[random.randint(-5, 5) for _ in range(n)] for _ in range(n)]\nB = [[random.randint(-5, 5) for _ in range(n)] for _ in range(n)]\nassert strassen(A, B) == matmul(A, B)\nprint(f\"n={n}: Strassen used {count} scalar mults vs {n**3} naive (7^4 = {7**4})\")\nprint(f\"exponent log2(7) = {math.log2(7):.4f}\")\nfor w in (3, math.log2(7), 2.371339, 2.25):   # naive, Strassen, a 2024 bound, the claimed 9/4\n    print(f\"omega={w:.4f}: n=10^6 needs ~{(1e6)**w:.2e} mults (constants ignored)\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "More Asymmetry Yields Faster Matrix Multiplication (Alman, Duan, Vassilevska Williams, Xu, Xu, Zhou, 2024)",
+          "url": "https://arxiv.org/abs/2404.16349"
+        }
+      ]
+    }
+  ]
+}
