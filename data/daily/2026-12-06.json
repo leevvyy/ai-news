@@ -1,0 +1,704 @@
+{
+  "date": "2026-12-06",
+  "window": {
+    "start": "2026-12-05T21:48:00Z",
+    "end": "2026-12-06T21:48:00Z"
+  },
+  "tldr": [
+    "Asus and Compal used Sunday exchange filings to deny a report that Nvidia had told them to halt AI-server shipments; the report said cleared orders face an 8+ week compliance re-review, and Fubon put $3-4B of Taiwan server revenue at risk. On ABC, Attorney General Blanche said the DOJ has 'absolutely' no evidence that Nvidia or Huang committed a crime, though probes into chip buyers continue.",
+    "China's Ministry of Public Security says over 60% of AI model firms it inspected had training-data problems and 200+ AI services skipped mandatory cybersecurity grading. Moore Threads delivered 20,000 MTT S5000 GPUs to a single training cluster, its largest yet, and MiniMax's CEO rated M4 50/100 and plans to raise RL's share of compute from ~20% to 50%.",
+    "Apple is weighing an App Store for AI agents that would install alongside iPhone apps, Bloomberg's Gurman reports, with agent review reportedly starting in spring 2027."
+  ],
+  "items": [
+    {
+      "id": "asus-compal-deny-nvidia-ai-server-shipment-halt-report",
+      "title": "Asus and Compal issue Sunday exchange filings denying that Nvidia told them to halt AI server shipments",
+      "original_title": "輝達加強出口審查 仁寶華碩否認暫停出貨",
+      "summary": "In material-information filings on Sunday Dec 6, Taiwan's Compal and Asus rejected a foreign media report (attributed to Nikkei Asia) that Nvidia had asked them to suspend shipments of servers carrying its chips. Compal said it had checked internally and the report 'is not fact', with the filing signed by vice president Wang Cheng-chiang. Asus said its server business is operating normally and follows export-control rules. The reports had said Nvidia ordered previously cleared orders back through an eight-week-plus Global Trade Compliance review, after its NT 10-Q said it is reviewing controlled-product shipments in Taiwan.",
+      "why_it_matters": "The denials come ahead of Monday's Taiwan open, after a Fubon Research estimate that $3-4B of Taiwan AI-server revenue could slip out of the quarter if a halt were real. The gap between the denials and Nvidia's own filing language leaves supply-chain exposure unresolved until Nvidia's 10-Q.",
+      "key_numbers": [
+        "8+ weeks: reported re-review period for cleared orders",
+        "$3-4B: Fubon estimate of Taiwan AI-server revenue at risk this quarter (reported)"
+      ],
+      "topic": "compute",
+      "region": "other",
+      "entities": [
+        "Compal Electronics",
+        "Asus",
+        "Nvidia"
+      ],
+      "tickers": [
+        "2324.TW",
+        "2357.TW",
+        "NVDA"
+      ],
+      "published_at": "2026-12-06T04:40:00Z",
+      "sources": [
+        {
+          "url": "https://udn.com/news/story/7240/9923151",
+          "outlet": "United Daily News",
+          "lang": "zh",
+          "tier": "press",
+          "title": "輝達加強出口審查 仁寶華碩否認暫停出貨"
+        },
+        {
+          "url": "https://www.ctee.com.tw/news/20261206700408-430502",
+          "outlet": "Commercial Times (CTEE)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "仁寶、華碩否認輝達暫停出貨！外媒遭打臉 專家提醒投資人一件事"
+        },
+        {
+          "url": "https://news.cts.com.tw/cna/money/202612/202612063108995.html",
+          "outlet": "CTS / Central News Agency",
+          "lang": "zh",
+          "tier": "press",
+          "title": "輝達加強出口審查 仁寶華碩否認暫停出貨"
+        },
+        {
+          "url": "https://tw.stock.yahoo.com/news/%E5%82%B3%E8%BC%9D%E9%81%94%E8%A6%81%E6%B1%82%E6%9A%AB%E5%81%9Cai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%87%BA%E8%B2%A8%EF%BC%81%E8%8F%AF%E7%A2%A9%E3%80%81%E4%BB%81%E5%AF%B6%E9%87%8D%E8%A8%8A%E6%BE%84%E6%B8%85%EF%BC%9A%E7%87%9F%E9%81%8B%E6%AD%A3%E5%B8%B8-072914542.html",
+          "outlet": "Yahoo Finance Taiwan",
+          "lang": "zh",
+          "tier": "press",
+          "title": "傳輝達要求暫停AI伺服器出貨！華碩、仁寶重訊澄清：營運正常"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/tech/26/12/63827684/nvidia-ai-server-shipments-supply-chain",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Pages could not be opened (WebFetch blocked); facts are from search snippets that agree across UDN, CTEE and CNA. published_at is estimated from the CNA wire timing on Yahoo TW (early Dec 6 Taiwan time). I could not read the original Nikkei Asia report. Its scope is disputed (Taiwan, Southeast Asia or worldwide), and its date is unknown (probably Dec 4-5). The Fubon $3-4B figure comes from secondary coverage. An earlier FT report (date unverified, probably late Nov or early Dec) said Nvidia paused server shipments to Malaysia, Singapore, Thailand and Indonesia; that may already have been covered more than 7 days ago.",
+      "score": {
+        "total": 67.0,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "mps-cybersecurity-bureau-ai-model-inspection-60pct-training-data",
+      "title": "China's police cyber bureau says over 60% of inspected AI model firms had training-data problems",
+      "original_title": "公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题",
+      "summary": "The Ministry of Public Security's cybersecurity bureau said on its WeChat account on Sunday (Dec 6) that its 2026 inspection of registered large AI models found more than 60% of inspected companies had problems in how training data was sourced, labelled or used. It also said more than 200 AI services had not implemented China's multi-level cybersecurity protection scheme (no grading, filing or assessment). The bureau cited one leading model maker that outsourced data annotators to a vendor without knowing their qualifications or training. It added that firms calling a registered base model become service providers themselves once they serve the public, and must do their own registration and security assessment.",
+      "why_it_matters": "This is a rare quantified audit of China's registered generative-AI services by the police rather than the CAC. It signals tougher data-provenance and security-compliance enforcement for labs and the many app makers that build on their models.",
+      "key_numbers": [
+        ">60% of inspected firms had training-data issues",
+        "200+ AI services without cybersecurity level protection"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Ministry of Public Security"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-06T02:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/037/692.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题"
+        },
+        {
+          "url": "https://www.zaochenbao.com/news/china/202612/0686832.html",
+          "outlet": "联合早报",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中国公安部网安局说，超过六成受检企业在人工智能（AI）训练数据的来源、标注或使用方面存在问题"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcerym7623050.shtml",
+          "outlet": "新浪科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The bureau's original WeChat post was not opened; the facts come from search snippets of IT之家, Zaobao, Sina and 17173, which agree. Zaobao dates the post Sunday Dec 6; the exact hour is estimated. An AI-news digest says Bloomberg also reported the >60% figure, but I did not find that Bloomberg article.",
+      "score": {
+        "total": 60.7,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "blanche-abc-this-week-no-evidence-nvidia-huang-crime-probes-continue",
+      "title": "AG Blanche says DOJ has 'absolutely' no evidence Nvidia or Huang committed a crime, but probes continue",
+      "original_title": null,
+      "summary": "On ABC's 'This Week' on Sunday, Attorney General Todd Blanche said the Justice Department has no evidence that Nvidia or CEO Jensen Huang committed any crime. He said 'multiple investigations' into companies that buy Nvidia products and send servers to China are continuing, that Nvidia is cooperating, and that anyone at Nvidia found to have broken the law would be charged. He said he does not know whether Alice Huang is a Chinese asset. On CNN's 'State of the Union', Sen. John Kennedy, asked whether Huang lied about a suspected spy's access to his devices, said 'We're going to find out'.",
+      "why_it_matters": "This is the clearest legal comfort yet for Nvidia shareholders after the 10-Q delay. Congressional pressure is not easing, though, before Huang's classified House Intelligence hearing on Dec 10, and the DOJ's Megaspeed probe and subpoenas remain open.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US Department of Justice",
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-06T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
+        },
+        {
+          "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
+          "outlet": "ABC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime"
+        },
+        {
+          "url": "https://keyt.com/politics/cnn-us-politics/2026/12/06/blanche-says-there-is-no-evidence-huang-or-nvidia-broke-laws-as-lawmakers-continue-to-cast-doubts-over-the-company/",
+          "outlet": "CNN (via KEYT)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company"
+        },
+        {
+          "url": "https://bytewire.news/sen-kennedy-says-he-doesnt-know-if-nvidia-ceo-jensen-huang-lied-about-device-access/",
+          "outlet": "ByteWire News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Sen. Kennedy Says He Doesn't Know If Nvidia CEO Jensen Huang Lied About Device Access"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.6,
+      "novelty": 0.3,
+      "follow_up_of": "doj-subpoenas-nvidia-witness-blanche-not-target-teter-house-interview",
+      "confidence_note": "published_at is estimated from the This Week airtime (9am ET). The facts come from search snippets of CNBC, ABC and CNN/KEYT; I did not open the pages. The CNN item says the DOJ has accelerated its Megaspeed probe and subpoenaed Nvidia and some employees. Search results also mentioned Sen. Mark Warner on 'Face the Nation' and Rep. McCaul on 'This Week', but I could not verify their Dec 6 quotes, so they are left out.",
+      "score": {
+        "total": 59.8,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.583
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "moore-threads-mtt-s5000-20000-gpu-single-cluster-delivery",
+      "title": "Moore Threads delivers 20,000 MTT S5000 GPUs for one AI cluster, its largest single deployment",
+      "original_title": "摩尔线程MTT S5000完成2万卡级单体智算集群交付，将服务大模型训练",
+      "summary": "STAR-listed GPU maker Moore Threads said in a filing on the evening of Dec 6 that it has fully delivered 20,000 of its MTT S5000 full-function GPUs for one large AI computing cluster built by an unnamed end customer. The customer reports that the cluster is racked and powered on, and it will mainly be used to train large models and run inference. The company called this the largest batch delivery of its AI GPUs to a single cluster so far; the order came through an OEM channel.",
+      "why_it_matters": "A 20,000-card cluster of one domestic non-Huawei GPU is a meaningful scale-up for China's push to train large models on homegrown chips while US export controls tighten.",
+      "key_numbers": [
+        "20,000 MTT S5000 GPUs",
+        "single cluster, fully delivered and powered on"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Moore Threads"
+      ],
+      "tickers": [
+        "688795.SS"
+      ],
+      "published_at": "2026-12-06T11:00:00Z",
+      "sources": [
+        {
+          "url": "https://tech.ifeng.com/c/8ydfQ5C1iDl",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "摩尔线程2万卡全功能GPU刷新单体纪录，集群点亮用于大模型训练"
+        },
+        {
+          "url": "https://news.aibase.com/zh/news/19575786445905268",
+          "outlet": "AIBase",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "摩尔线程MTT S5000完成2万卡级单体智算集群交付，将服务大模型训练"
+        },
+        {
+          "url": "https://www.sina.cn/weibo/detail/5373243184652906.html",
+          "outlet": "新浪新闻 (每日经济新闻)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "2 万张芯片同时点亮，摩尔线程这次交付规模刷新纪录"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "I did not see the exchange filing itself; the facts come from search snippets of several reposts that agree. The time is estimated from 'evening of Dec 6' (Beijing time). The customer and order value were not disclosed. AIBase's claim of up to 60% MFU on a 10,000-card cluster could not be verified and is left out.",
+      "score": {
+        "total": 57.2,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "gurman-apple-weighs-app-store-for-ai-agents-siri",
+      "title": "Apple weighs an App Store for AI agents that would install alongside iPhone apps, Gurman reports",
+      "original_title": null,
+      "summary": "Bloomberg's Mark Gurman reported in his Dec 6 Power On newsletter that Apple has discussed internally building an App Store for AI agents. In one scenario, downloading an iPhone app would also install that app's agent, which Siri could then call, a model Gurman compares to iMessage extensions. Coverage says Apple plans to accept agent integrations for App Store review in spring 2027 and that Apple's own agent is not expected before late 2027. Apple has announced nothing.",
+      "why_it_matters": "Agents that complete tasks themselves threaten the App Store, which brings in more than $20B a year, and Google's roughly $20B default-search payments. This is Apple's clearest reported plan to keep agents inside its distribution channel.",
+      "key_numbers": [
+        ">$20B/yr App Store revenue at stake (per coverage)",
+        "~$20B/yr Google default-search payments",
+        "Spring 2027: agent integrations reviewed for App Store (reported)",
+        "Late 2027: Apple's own agent (reported)"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Apple"
+      ],
+      "tickers": [
+        "AAPL"
+      ],
+      "published_at": "2026-12-06T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.iphoneincanada.ca/2026/12/06/apple-weighing-app-store-for-ai-agents/",
+          "outlet": "iPhone in Canada",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Apple Is Considering an App Store for iPhone AI Agents"
+        },
+        {
+          "url": "https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388",
+          "outlet": "PhoneArena",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Apple discusses an App Store for AI agents as the safest path past Siri on iPhone 18 Pro"
+        },
+        {
+          "url": "https://businessupturn.com/technology/ai/apple-has-reportedly-discussed-an-app-store-for-ai-agents-says-bloombergs-mark-gurman/",
+          "outlet": "Business Upturn",
+          "lang": "en",
+          "tier": "press",
+          "title": "Apple has reportedly discussed an App Store for AI agents, says Bloomberg's Mark Gurman"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Based on internal discussions reported by Bloomberg (Gurman), relayed through secondary outlets; the Bloomberg original was not opened. The spring-2027 review and late-2027 own-agent timings come from search summaries of the coverage. published_at is estimated (Power On publishes Sunday; The Verge's write-up was timestamped 19:11 UTC Dec 6, per an aggregator). Overlaps the Products/Business beat, so check for duplicates with other desks.",
+      "score": {
+        "total": 56.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.503
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "minimax-partner-day-yan-junjie-m4-scores-50-rl-compute-50pct",
+      "title": "MiniMax CEO Yan Junjie says M4 scores only 50/100 internally; next model gets 50% of compute for RL",
+      "original_title": "MiniMax 伙伴日：闫俊杰复盘M3得失，M4内部仅打50分",
+      "summary": "At MiniMax's first Partner Day in two years, held Dec 6, CEO Yan Junjie said M4 (2.74T total and 66B active parameters, 1M context) is probably China's best model but rated it only 50 out of 100 internally, calling it a starting point. He looked back on why the earlier M3 fell short. He said reinforcement learning used about 20% of company compute for M4 and that the next version will raise this to 50%. He also described working around China's HBM shortage with MSA sparse attention, moving part of the KV cache to SSD, and running on mixed (heterogeneous) chips.",
+      "why_it_matters": "A top Chinese lab is openly moving its compute towards RL post-training, the approach US labs credit for recent gains. Coming days after M4's launch and stock rally, the talk also sets expectations for M4.1.",
+      "key_numbers": [
+        "M4 internal score 50/100",
+        "RL share of compute: ~20% now, 50% next version",
+        "M4: 2.74T total / 66B active params"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "MiniMax"
+      ],
+      "tickers": [
+        "0100.HK"
+      ],
+      "published_at": "2026-12-06T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.163.com/dy/article/LDG65FH70550WHYR.html",
+          "outlet": "网易订阅",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax 伙伴日：闫俊杰复盘M3得失，M4内部仅打50分"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LDGDL3HG0531SC48.html",
+          "outlet": "网易订阅",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax创始人闫俊杰：M4目前内部评分50分，下一版强化学习算力占比将提至50%"
+        },
+        {
+          "url": "https://www.sohu.com/a/1111127662_122014422",
+          "outlet": "搜狐",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax闫俊杰复盘：内部给M4打分不及格，模型RL仅用两成算力"
+        },
+        {
+          "url": "https://finance.biggo.com/news/5c360af1-4d51-4b5a-8e41-94811424604b",
+          "outlet": "BigGo Finance",
+          "lang": "en",
+          "tier": "trade",
+          "title": "MiniMax M4 Scores Only 50 Out of 100 in Internal Review, Yan Junjie: China's Best Model Is Just a Starting Point"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": "minimax-m4-2-74t-moe-ascend-950dt-launch",
+      "confidence_note": "Facts come from search snippets because the pages could not be fetched. The 50/100 score is in every source. The RL compute share (20% to 50%) is in several Chinese reports (NetEase, Sohu). The time of the event on Dec 6 is estimated. The ticker 0100.HK is from MiniMax's HK listing; check it against the repo's ticker map.",
+      "score": {
+        "total": 54.2,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.393
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "google-antigravity-5m-weekly-users-gemini-quota-reset",
+      "title": "Google's Antigravity coding tool reaches 5M weekly users; Google resets Gemini quotas for all users again",
+      "original_title": null,
+      "summary": "Varun Mohan, who leads Antigravity at Google DeepMind, posted on X on Saturday Dec 5 that the agentic coding tool had reached 5 million weekly active users and that Google was resetting Gemini quota for everyone. Coverage says this is the second global reset in five days, after Nov 26 and Dec 1. Paying Ultra subscribers say a Dec 1 change cut their weekly allowances by about 40%. Google's earlier milestones were more than 1.5M weekly users on Feb 4 and more than 2.4M on Jul 22.",
+      "why_it_matters": "It is a rare usage figure for an agentic IDE, roughly doubling since July, but repeated one-off resets point to strained capacity and unresolved complaints about quotas.",
+      "key_numbers": [
+        "5M weekly active users",
+        "~2.4M (Jul 22) and ~1.5M (Feb 4) earlier",
+        "Reset count: per coverage, the 2nd global reset in 5 days",
+        "~40% weekly-allowance cut reported by Ultra users (Dec 1 change)"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Google"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-05T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://startupfortune.com/google-says-antigravity-has-5-million-weekly-users-and-resets-gemini-quotas/",
+          "outlet": "Startup Fortune",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google says Antigravity has 5 million weekly users and resets Gemini quotas"
+        },
+        {
+          "url": "https://runtimewire.com/article/google-antigravity-hits-5m-weekly-users-and-gives-remote-agents-a-terminal",
+          "outlet": "Runtimewire",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google resets Gemini quota after Antigravity reaches 5 million weekly users"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-googles-antigravity-hits-5m-weekly-users-resets-limits/",
+          "outlet": "FourWeekMBA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google's Antigravity Hits 5M Weekly Users, Resets Limits"
+        },
+        {
+          "url": "https://x.com/Saboo_Shubham_/status/2129350415456313633",
+          "outlet": "X (Shubham Saboo)",
+          "lang": "en",
+          "tier": "social",
+          "title": "5 million weekly active users on Antigravity 🚀 And another Gemini quota reset for all. Happy Saturday."
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "published_at is estimated: posted Saturday Dec 5, exact time unknown, possibly before the window start (21:48Z). Mohan's original X post was not opened; the wording is quoted from secondary coverage. Google has not defined weekly active users. The reset count and the ~40% Ultra-cut figure are single-outlet claims from secondary sites. Not in recent.txt (the Nov 30 Google account-ban item is separate).",
+      "score": {
+        "total": 42.7,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.578,
+          "breadth": 0.632,
+          "momentum": 0.338
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 1.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "deepseek-risk-policy-still-offline-transparency-page-dec6",
+      "title": "DeepSeek's withdrawn AI-risk policy is still offline days later, with no explanation from the company",
+      "original_title": "DeepSeek风险治理文件从官网消失，撤下缘由仍无官方说明",
+      "summary": "DeepSeek's 'AI Systemic Risk Management Policy Summary', published Dec 3, could limit open-weight releases of frontier-level models. Observers found it removed from the website on Dec 4, and the original PDF link now returns an error. As of Dec 6 it had not come back: DeepSeek's transparency-centre page lists only the DeepSeek-V4 and V3.2 model cards. The company has not explained the removal or said whether the policy still applies. Unverified community claims say a legal employee drafted it with AI and published it without authorisation.",
+      "why_it_matters": "It is unclear whether China's most influential open-weight lab has a formal rule for withholding its strongest models. That matters for everyone building on DeepSeek weights and for the global debate on open-weight safety.",
+      "key_numbers": [
+        "Published Dec 3, pulled Dec 4",
+        "Transparency page now lists 2 model cards (V4, V3.2)"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "DeepSeek"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-06T05:43:00Z",
+      "sources": [
+        {
+          "url": "https://news.aibase.com/zh/news/933633519778233985",
+          "outlet": "AIBase",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "DeepSeek风险管理办法悄然下线 传为法务用AI撰写且未获授权"
+        },
+        {
+          "url": "https://news.aibase.com/zh/news/741035633383679764",
+          "outlet": "AIBase",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "DeepSeek风险治理文件从官网消失，撤下缘由仍无官方说明"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/",
+          "outlet": "FourWeekMBA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepSeek Pulls Its New AI Risk Policy From Its Website"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "deepseek-systemic-risk-policy-three-tier-open-weight-gate",
+      "confidence_note": "The removal was first reported on Dec 4 (Guancha, per snippets), before the window; the new item in the window is the Dec 6 confirmation that the policy is still offline and that DeepSeek remains silent. The AIBase time is 2026-12-06 13:43, assumed to be Beijing time. The claim that a legal employee drafted it with AI is unverified.",
+      "score": {
+        "total": 38.2,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.438,
+          "breadth": 0.393,
+          "momentum": 0.354
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-08",
+      "title": "NeurIPS 2026 Test of Time award session in Sydney (winner not yet announced)",
+      "kind": "conference",
+      "confidence": "confirmed",
+      "url": "https://neurips.cc/virtual/2026/test-of-time/180658"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "NeurIPS 2026 Sejnowski-Hinton Award session (Sydney)",
+      "kind": "conference",
+      "confidence": "confirmed",
+      "url": "https://neurips.cc/virtual/2026/award/180677"
+    },
+    {
+      "date": "2027-04",
+      "title": "Apple reportedly to start App Store review of third-party AI agent integrations (spring 2027, per Gurman)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://www.iphoneincanada.ca/2026/12/06/apple-weighing-app-store-for-ai-agents/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Nvidia expected to file its delayed fiscal Q3 10-Q (per NT 10-Q coverage)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://theinference.org/article/nvidia-names-ceo-huang-and-ex-sales-chief-puri-as-subjects-of-board-probe"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Micron's expanded ~$35B buyback can start as CHIPS Act repurchase limits ease",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://www.mitrade.com/insights/news/live-news/article-8-2290061-20261202"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Adobe fiscal Q4 earnings, first under CEO Anil Chakravarthy (AI feature adoption in focus)",
+      "kind": "earnings",
+      "confidence": "expected",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Fed's final 2026 rate decision, a test for AI stocks",
+      "kind": "other",
+      "confidence": "confirmed",
+      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-decision-cpi-and-broadcom-test-stock-market-rebound-1650084"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "USTR public hearing on proposed tariffs on firms without US factories (Trump's 100-300% threat)",
+      "kind": "policy",
+      "confidence": "rumored",
+      "url": "https://wisevoter.com/world/us/2026/12/06/trump-300-percent-tariffs-us-factories-chips"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Tencent Cloud changes credit tiers for Hunyuan 3D 3.6 and Texture APIs (standard/HD/8K pricing tiers)",
+      "kind": "other",
+      "confidence": "confirmed",
+      "url": "https://www.huxiu.com/moment/1303010.html"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "China Telecom's free 1B-token trial of Xing4.1-Preview on the Tianyi AI open platform ends",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://www.huxiu.com/moment/1303074.html"
+    },
+    {
+      "date": "2026-12",
+      "title": "Alibaba Wan 4.0 video model release (rumoured to be the anonymous 'Black Falcon' on Higgsfield Arena)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://www.testingcatalog.com/alibaba-is-testing-wan-4-0-video-model-under-black-falcon/"
+    }
+  ],
+  "notes": "The nightly harvest was stale (it ended 2026-12-06T01:51Z, 4 h into the window), so the rest of this Sunday window was researched with WebSearch. WebFetch reached none of the news pages tried, so most facts rest on cross-checked search snippets, as each confidence_note says. A quiet Sunday: no lab releases were found from OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Qwen, Kimi, Zhipu or ByteDance. Dropped as outside the window or too thinly sourced: NBC on Chinese firms renting Nvidia and AMD chips in US data centres (Dec 5, time unknown), an SCMP feature on Chinese cities exporting AI tokens (date uncertain), Tencent Hunyuan's HYM140 open-problems results (repo dated Dec 1), China Telecom's Xing4.1-Preview (Dec 4), Microsoft MAI-Transcribe-2.5 (~Dec 3), YouTube's AI-music payout change (Dec 4), and follow-ups on Trump's Dec 4 tariff threat against chipmakers without US fabs.",
+  "learn": [
+    {
+      "id": "rl-post-training-compute-split",
+      "gap": "llm-internals",
+      "title": "Split RL post-training compute into rollouts, scoring and updates",
+      "item_ids": [
+        "minimax-partner-day-yan-junjie-m4-scores-50-rl-compute-50pct"
+      ],
+      "why_today": "MiniMax's CEO said reinforcement learning used about 20% of the company's compute for M4 and that the next version will raise this to 50%.",
+      "explanation": "In GRPO-style RL the policy samples G answers per prompt and a verifier scores them. Each answer's advantage is its reward minus the group mean, divided by the group standard deviation, so no learned value model is needed. A group in which every answer is right, or every answer is wrong, gives zero gradient; that is why curricula aim for prompts the model solves only some of the time. In FLOPs, each step costs about 2N_act per generated token for the rollout, the same again to score the tokens under the old or reference policy, and 6N_act for the update. Rollouts are autoregressive decoding, which is memory-bound and runs at a much lower MFU than training, so in GPU-time they can take half or more of the step even though they are only about a fifth of the FLOPs. Raising the share of compute spent on RL therefore mostly buys more sampled tokens, which is why inference efficiency drives the cost of RL.",
+      "math": "A_i = \\frac{r_i - \\bar r}{\\sigma_r + \\epsilon},\\quad C_{step} \\approx (2 + 2 + 6)\\,N_{act}\\,P\\,G\\,T",
+      "python": "# Illustrative numbers only, not MiniMax's (or any real model's) configuration.\nimport random, statistics\nrandom.seed(0)\n# 1) GRPO-style group-relative advantages: sample G answers per prompt, reward 1/0,\n#    advantage = (r - mean) / std within the group (no learned value model).\ndef advantages(rewards, eps=1e-6):\n    mu, sd = statistics.mean(rewards), statistics.pstdev(rewards)\n    return [(r - mu) / (sd + eps) for r in rewards]\ngroup = [1, 0, 0, 1, 1, 0, 0, 0]               # 8 rollouts, 3 correct\nprint(\"advantages:\", [round(a, 2) for a in advantages(group)])\nprint(\"all-correct group:\", advantages([1] * 8), \"-> zero signal\")\n# 2) Where the RL FLOPs go. Forward ~2*N_act FLOPs/token, forward+backward ~6*N_act.\nN_act = 60e9            # active params (illustrative)\nprompts, G, T = 1024, 8, 16_000   # prompts per step, rollouts per prompt, tokens per rollout\ntokens = prompts * G * T\nrollout = 2 * N_act * tokens            # generate the samples\nref_logp = 2 * N_act * tokens           # score them under the reference/old policy\nupdate = 6 * N_act * tokens             # policy-gradient step on the same tokens\ntotal = rollout + ref_logp + update\nfor name, f in [(\"rollout\", rollout), (\"ref/old logprobs\", ref_logp), (\"update\", update)]:\n    print(f\"{name:17s} {f:.2e} FLOPs  {f / total:5.1%}\")\n# FLOPs understate rollout cost: decode runs at low MFU (memory-bound), training at high MFU.\nmfu_decode, mfu_train = 0.10, 0.40\nt = {\"rollout\": rollout / mfu_decode, \"ref\": ref_logp / mfu_train, \"update\": update / mfu_train}\nprint(\"share of GPU-time spent on rollouts:\", f\"{t['rollout'] / sum(t.values()):.0%}\")",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning (Shao et al., 2024), which introduced GRPO",
+          "url": "https://arxiv.org/abs/2402.03300"
+        }
+      ]
+    },
+    {
+      "id": "block-sparse-topk-attention",
+      "gap": "ai-off-fluency",
+      "title": "Write block-sparse top-k attention and measure what it drops",
+      "item_ids": [
+        "minimax-partner-day-yan-junjie-m4-scores-50-rl-compute-50pct"
+      ],
+      "why_today": "MiniMax's CEO said the company works around China's HBM shortage with its MSA sparse attention, among other techniques.",
+      "explanation": "Dense causal attention scores every earlier key, so compute grows as T^2 and every query has to read the whole KV cache. Block-sparse attention splits the keys into blocks of B tokens and gives each block a cheap summary, such as its mean key. Each query then attends only to its own block plus the k past blocks whose summaries score highest. Cost per query falls from O(T) to O((k+1)B), and only the selected blocks need to be in fast memory. The approximation holds when attention is concentrated in a few blocks and the summary ranks those blocks correctly. It breaks when the attention mass is spread across many blocks, or when one important token sits inside a block whose mean looks unremarkable. Measure two things: the dense attention mass the kept keys cover, and the error in the output, not just the speed-up. The snippet uses synthetic, illustrative data, not MiniMax's design.",
+      "math": "\\mathcal{S}(q) = \\{b_q\\} \\cup \\operatorname{top}_k\\{\\,q\\cdot\\bar k_b : b < b_q\\},\\quad \\text{cost} \\propto (k+1)B \\text{ vs } T",
+      "python": "# Block-sparse top-k attention from scratch (illustrative; not any lab's exact design).\nimport numpy as np\nrng = np.random.default_rng(0)\nT, d, B, k = 1024, 64, 64, 4            # tokens, head dim, block size, key blocks kept per query\nnb = T // B\ncentroid = rng.standard_normal((nb, d))  # each key block has a \"topic\"\nkmat = np.repeat(centroid, B, 0) + 0.5 * rng.standard_normal((T, d))\nv = rng.standard_normal((T, d))\nqb = np.arange(T) // B                   # each query's own block\ntarget = np.array([rng.integers(0, b + 1) for b in qb])   # a random earlier block it \"cares about\"\nq = 0.4 * centroid[target] + 0.5 * rng.standard_normal((T, d))\ndef softmax(x):\n    x = x - x.max(-1, keepdims=True); e = np.exp(x); return e / e.sum(-1, keepdims=True)\ncausal = np.tril(np.ones((T, T), bool))\nlogits = q @ kmat.T / np.sqrt(d)\nP = softmax(np.where(causal, logits, -np.inf)); dense = P @ v\n# Cheap block scores: query . mean key of each block; keep own block + top-k past blocks.\nbs = q @ kmat.reshape(nb, B, d).mean(1).T\nbs[np.arange(nb)[None, :] > qb[:, None]] = -np.inf       # no future blocks\nbs[np.arange(T), qb] = np.inf                            # always keep the local block\nkeep = np.argsort(-bs, 1)[:, :k]\nbmask = np.zeros((T, nb), bool); np.put_along_axis(bmask, keep, True, 1)\nbmask &= np.isfinite(bs) | (np.arange(nb)[None] == qb[:, None])\nmask = np.repeat(bmask, B, 1) & causal\nsparse = softmax(np.where(mask, logits, -np.inf)) @ v\nlate = qb >= 8                           # queries with many past blocks to choose from\nmass = (P * mask).sum(1)                 # dense attention mass the kept keys cover\nerr = np.linalg.norm(sparse - dense, axis=1) / np.linalg.norm(dense, axis=1)\nprint(f\"keys scored: {mask.sum() / causal.sum():.1%} of dense\")\nprint(f\"late queries: mass covered {mass[late].mean():.2f}, relative error {np.median(err[late]):.3f}\")\nprint(f\"target block kept: {np.mean(bmask[np.arange(T), target]):.1%}\")",
+      "minutes": 20,
+      "refs": [
+        {
+          "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention (Yuan et al., 2025)",
+          "url": "https://arxiv.org/abs/2502.11089"
+        }
+      ]
+    },
+    {
+      "id": "ring-allreduce-scaling-efficiency",
+      "gap": "dl-training",
+      "title": "Estimate data-parallel scaling efficiency from ring all-reduce costs",
+      "item_ids": [
+        "moore-threads-mtt-s5000-20000-gpu-single-cluster-delivery"
+      ],
+      "why_today": "Moore Threads says it has delivered 20,000 MTT S5000 GPUs to a single cluster that will mainly train large models.",
+      "explanation": "In data-parallel training every GPU computes gradients on its own micro-batch, then all GPUs average them. Ring all-reduce does this in 2(n-1) steps, and each GPU sends and receives 2(n-1)/n times the gradient size S. The bandwidth cost per GPU is therefore almost independent of n, which is why the algorithm scales. What grows with n is the latency term, 2(n-1) times the per-hop latency alpha. Real clusters avoid it with hierarchical or tree reductions, and they overlap communication with the backward pass. Scaling efficiency is compute time over compute plus exposed communication. It falls when per-GPU batches shrink, links are slow or overlap is poor, which is why the interconnect matters as much as the chip count for a domestic cluster at this scale. The snippet's numbers are illustrative, not S5000 specifications.",
+      "math": "t_{AR} = 2\\tfrac{n-1}{n}\\tfrac{S}{\\beta} + 2(n-1)\\alpha,\\quad \\eta = \\frac{t_c}{t_c + (1-o)\\,t_{AR}}",
+      "python": "# Illustrative numbers only; not the specs of the MTT S5000 or any real cluster.\n# Data-parallel step: compute, then all-reduce the gradients. Ring all-reduce sends\n# 2*(n-1)/n * S bytes per GPU, so its time barely grows with n -- until latency terms bite.\ndef step(n_gpus, params=30e9, bytes_per_grad=2, tokens_per_gpu=16_384,\n         peak=500e12, mfu=0.4, bw=50e9, alpha=10e-6, overlap=0.0):\n    t_compute = 6 * params * tokens_per_gpu / (peak * mfu)\n    S = params * bytes_per_grad\n    t_bw = 2 * (n_gpus - 1) / n_gpus * S / bw          # bandwidth term\n    t_lat = 2 * (n_gpus - 1) * alpha                    # latency term: 2(n-1) hops\n    t_comm = (t_bw + t_lat) * (1 - overlap)\n    return t_compute, t_comm, t_compute / (t_compute + t_comm)\nfor n in (8, 1_000, 20_000):\n    c, m, eff = step(n)\n    print(f\"n={n:>6}: compute {c:5.1f}s  all-reduce {m:5.2f}s  efficiency {eff:.0%}\")\nc, m, eff = step(20_000, overlap=0.8)\nprint(f\"n= 20000 with 80% overlap: efficiency {eff:.0%}\")",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Bringing HPC Techniques to Deep Learning (Gibiansky, Baidu Research, 2017)",
+          "url": "https://andrew.gibiansky.com/blog/machine-learning/baidu-allreduce/"
+        }
+      ]
+    }
+  ]
+}

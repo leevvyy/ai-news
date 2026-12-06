@@ -1,0 +1,47 @@
+{
+  "week": "2026-W49",
+  "headline": "AI-found cryptography weaknesses set off a post-quantum scramble, Nvidia's Huang faced Congress as its 10-Q slipped, and reports of OpenAI's stalled revenue sank AI stocks, while Chinese labs shipped huge open models.",
+  "themes": [
+    {
+      "title": "AI cryptanalysis triggers a post-quantum rush",
+      "summary": "Anthropic published four Claude-found lattice papers it says pose no practical threat to ML-KEM, then the NSA, CISA and eight tech giants urged a faster move to NIST post-quantum standards. The New York Times reported that the NSA had asked OpenAI and Anthropic to pause AI cryptography research, and on Saturday the two labs confirmed that unreleased models had found cryptographic weaknesses that they say are not an immediate threat.",
+      "item_ids": [
+        "anthropic-lattice-papers-published-no-practical-threat",
+        "tech-giants-back-nsa-cisa-post-quantum-call-cyber-stocks-surge-bitcoin-low",
+        "nyt-nsa-asked-openai-anthropic-pause-cryptography-research",
+        "openai-anthropic-joint-statement-ai-found-cryptography-weaknesses"
+      ]
+    },
+    {
+      "title": "Huang on Capitol Hill, Nvidia's filing slips",
+      "summary": "After a 12-hour closed-door House interview, lawmakers said Huang admitted some Nvidia chips had been diverted to China, and he told the Senate Banking Committee that chips are being smuggled. On Friday Nvidia filed an NT 10-Q citing material weaknesses and a board probe of Huang and its former sales chief; on Sunday Attorney General Blanche said the DOJ has no evidence that Nvidia or Huang committed a crime, though its probes continue.",
+      "item_ids": [
+        "house-lawmakers-huang-willful-blindness-admitted-chips-diverted",
+        "huang-senate-banking-hearing-admits-smuggling-megaspeed-board-subpoenas",
+        "nvidia-nt-10q-material-weaknesses-board-probe-huang-puri",
+        "blanche-abc-this-week-no-evidence-nvidia-huang-crime-probes-continue"
+      ]
+    },
+    {
+      "title": "OpenAI's numbers spook the AI trade",
+      "summary": "The Information reported that OpenAI expects to burn about $45B of cash in 2026, roughly 80% above plan, and the WSJ said its annualized revenue stalled at about $50B in November, nearly 20% below target. On Friday the Nasdaq fell about 2.4%, with Nvidia down about 8%, Oracle about 9.5% and CoreWeave about 12%.",
+      "item_ids": [
+        "openai-cash-burn-45b-2026-80pct-above-plan",
+        "wsj-openai-annualized-revenue-stalls-50b-20pct-below-target",
+        "us-ai-stocks-dec4-nasdaq-2-4pct-nvidia-8pct-oracle-coreweave-openai"
+      ]
+    },
+    {
+      "title": "Big open models, and China leans on Ascend",
+      "summary": "Amazon released Ergo, a 1.1T-parameter open-weight MoE, at re:Invent. MiniMax launched the 2.74T-parameter M4 built to serve on Huawei's Ascend 950DT, StepFun shipped its 600B Step 5 flagship and Alibaba opened the Qwen4 family with Qwen4-35B-A3B. DeepSeek open-sourced production Ascend 950 inference code, and Reuters reported that Tencent, Alibaba and ByteDance are shifting part of their 2027 Nvidia budgets to domestic chips.",
+      "item_ids": [
+        "amazon-ergo-open-weight-1-1t-moe-reinvent",
+        "minimax-m4-2-74t-moe-ascend-950dt-launch",
+        "alibaba-qwen4-35b-a3b-first-open-weight-qwen4",
+        "reuters-tencent-alibaba-bytedance-shift-2027-nvidia-budgets-domestic-chips"
+      ]
+    }
+  ],
+  "upcoming": [],
+  "notes": "Covers the Nov 30-Dec 6 daily issues."
+}
