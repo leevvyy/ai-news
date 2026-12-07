@@ -1,0 +1,1528 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06T21:48:00Z",
+    "end": "2026-12-07T21:48:00Z"
+  },
+  "tldr": [
+    "Reuters reports the NSA is weighing security clearances, limits on commercial models and a first look at AI code-breaking findings; Google, OpenAI and Anthropic have already paused such work, and Altman said the US government will oversee it. Amodei said the US should pause only in a verifiable global deal that includes China; Anthropic stock fell 7.6%.",
+    "CBS says Nvidia's 2020 Mellanox approval included a confidential pledge to Beijing, ahead of Huang's Dec 10 hearing. Nvidia fell about 6.5% to ~$130, and the Taiex dropped 5.1% and TSMC 5.3% after Nvidia flagged a review of Taiwan shipments.",
+    "Nvidia, Microsoft, OpenAI and Notion formed an 'Interoperable Context' group to make agent skills and data portable across 4 standards, including MCP. Tesla and SpaceX ended merger talks over valuation (TSLA -10%), and Alibaba's HappyWan generates 45-second videos in one pass."
+  ],
+  "items": [
+    {
+      "id": "reuters-nsa-weighs-clearances-first-look-ai-cryptography-google-openai-anthropic-pause",
+      "title": "NSA weighs security clearances and a first look at AI code-breaking findings; Google, OpenAI and Anthropic have paused work",
+      "summary": "Reuters, citing two sources, reported that the NSA is weighing sweeping restrictions on AI-powered cryptography research. The measures include security-clearance requirements for staff doing sensitive cryptography work, limits on commercial AI tools' ability to find weaknesses in algorithms, and a requirement that the agency get a first look at significant AI-backed code-breaking findings. According to the sources, Google, OpenAI and Anthropic have already paused such research at the NSA's request, and Anthropic has been in a holding pattern since October. One source said the rules could bar some non-American cryptographers from reading work classified under them.",
+      "why_it_matters": "This would be the first formal US government control on what frontier labs may research, and it extends the pause beyond OpenAI and Anthropic to Google.",
+      "key_numbers": [
+        "3 labs paused (Google, OpenAI, Anthropic)",
+        "Anthropic paused since October"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "NSA",
+        "Google",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT",
+        "GOOGL"
+      ],
+      "published_at": "2026-12-06T20:02:00Z",
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/exclusive-us-nsa-weighing-restrictions-200234818.html",
+          "outlet": "Reuters (via Yahoo)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "NSA is weighing restrictions on AI-powered cryptography work: Reuters"
+        },
+        {
+          "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+          "outlet": "The Japan Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "NSA weighing restrictions on AI-powered cryptography work"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+          "outlet": "The Block",
+          "lang": "en",
+          "tier": "trade",
+          "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": "nyt-nsa-asked-openai-anthropic-pause-cryptography-research",
+      "confidence_note": "First published about 2 h before the window opened (~20:02-20:29Z Dec 6); kept because it moved the story on and drew Altman's response inside the window. No official NSA statement; the report rests on two anonymous sources. Details from search snippets.",
+      "score": {
+        "total": 72.4,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.777,
+          "momentum": 0.753
+        },
+        "coverage": 9,
+        "mentions": 2,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "cbs-nvidia-2020-secret-mellanox-agreement-beijing",
+      "title": "CBS: Nvidia's 2020 Mellanox approval included a confidential pledge to Beijing not to onshore the tech in the US",
+      "summary": "CBS News reported on Dec 7 that, to win Chinese approval of its $6.9B Mellanox acquisition in 2020, Nvidia signed a legally binding pact with China's market regulator, SAMR, that committed it to keep supplying GPU accelerators to the Chinese market. SAMR approved the deal on April 16, 2020 with seven conditions, two of which appear in the public record only as '[confidential information]'. House China Committee chair John Moolenaar says Nvidia general counsel Tim Teter told Congress last week that one hidden clause was a promise never to bring Mellanox's 'critical technology' to the US. Huang has called it a 'non-public' regulatory requirement rather than a secret deal.",
+      "why_it_matters": "It adds a national-security and disclosure dimension to the chip-smuggling scandal three days before Huang's classified House Intelligence hearing on Dec 10, and it helped push Nvidia shares toward a one-year low.",
+      "key_numbers": [
+        "$6.9B Mellanox deal",
+        "7 SAMR conditions, 2 confidential",
+        "approved Apr 16, 2020"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "SAMR",
+        "House Select Committee on China"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-07T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/inside-nvidias-secret-agreement-beijing-162219448.html",
+          "outlet": "CBS News (via Yahoo)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Inside Nvidia's \"secret agreement\" with Beijing"
+        },
+        {
+          "url": "https://qz.com/how-nvidia-mellanox-deal-tied-it-to-beijing",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia's $6.9 billion Mellanox deal tied the chipmaker to Beijing"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4680075-nvidia-made-secret-agreement-with-beijing-back-in-2020-report",
+          "outlet": "Seeking Alpha",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia made 'secret agreement' with Beijing back in 2020: report"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63932685/nvidia-secret-china-mellanox-deal",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia's Secret China Deal Promised to Keep Tech out of US: CBS"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.7,
+      "novelty": 0.7,
+      "confidence_note": "Seen only in search snippets; published_at is an estimate (US daytime Dec 7). The clause wording comes from CBS and Moolenaar; Teter's testimony has not been released. Nvidia did not respond to CBS.",
+      "follow_up_of": null,
+      "score": {
+        "total": 70.2,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.7,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.679
+        },
+        "coverage": 6,
+        "mentions": 6,
+        "baseline": 4.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "nvidia-microsoft-openai-notion-interoperable-context-agent-data-group",
+      "title": "Nvidia, Microsoft, OpenAI and Notion form 'Interoperable Context' group to let agents share skills and data",
+      "summary": "Notion, Microsoft, OpenAI and Nvidia published a joint open letter on Dec 7 setting up an 'Interoperable Context' working group, first reported by Bloomberg. It aims to let users move what agents produce and depend on between vendors: reusable skills, instructions, shared knowledge bases and agent-made documents. Members commit to wider support for existing standards (MCP, AGENTS.md, Agent Skills, Agent Plugins) and to write new ones where gaps exist. Notion started the effort, and the group is open to other labs, clouds and software vendors.",
+      "why_it_matters": "Agent lock-in is shifting from chat history to accumulated skills and context, and three of the largest AI platforms now back portability. Chatbot memories and conversation history are out of scope, and there is no spec or timeline yet.",
+      "key_numbers": [
+        "4 founding companies",
+        "4 existing standards backed: MCP, AGENTS.md, Agent Skills, Agent Plugins"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Notion",
+        "OpenAI",
+        "Microsoft",
+        "Nvidia"
+      ],
+      "tickers": [
+        "MSFT",
+        "NVDA"
+      ],
+      "published_at": "2026-12-07T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-openai-microsoft-reportedly-form-183649823.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia, OpenAI, Microsoft Reportedly Form New Consortium To Make AI Agents Work Better"
+        },
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/",
+          "outlet": "PYMNTS",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Tech Giants Team Up to Make AI Data Portable"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.7,
+      "confidence_note": "From search snippets of secondary coverage of Bloomberg's report; the open letter itself was not found. published_at is an estimate (US daytime Dec 7).",
+      "follow_up_of": null,
+      "score": {
+        "total": 67.8,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.7,
+          "credibility": 0.773,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "tesla-spacex-end-merger-talks-valuation-xai",
+      "title": "Tesla and SpaceX end merger talks over valuation, leaving xAI inside SpaceX; Tesla falls about 10%",
+      "summary": "Tesla and SpaceX told the SEC on Dec 7 that they had stopped negotiating a merger and dissolved their special committees, which were 'unable to reach agreement on the terms, including... valuation'. SpaceX absorbed Grok maker xAI in February, so the deal would have combined Musk's AI and EV businesses; sources said a 10-30% premium for Tesla holders was discussed. Tesla fell 10.37% in regular trading.",
+      "why_it_matters": "Its collapse leaves xAI and Grok inside SpaceX and removes the catalyst behind a two-week Tesla rally.",
+      "key_numbers": [
+        "TSLA -10.37%",
+        "10-30% premium discussed"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Tesla",
+        "SpaceX",
+        "xAI"
+      ],
+      "tickers": [
+        "TSLA"
+      ],
+      "published_at": "2026-12-07T12:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+          "outlet": "NPR",
+          "lang": "en",
+          "tier": "press",
+          "title": "Tesla and SpaceX call off a merger — at least for now"
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock",
+          "outlet": "Al Jazeera",
+          "lang": "en",
+          "tier": "press",
+          "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.55,
+      "novelty": 0.5,
+      "confidence_note": "published_at is an estimate (premarket Dec 7). SEC filings not seen directly. SpaceX's ticker was not confirmed, so it is not tagged; conflicting combined-value figures are omitted.",
+      "follow_up_of": null,
+      "score": {
+        "total": 63.3,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "amodei-backs-global-verifiable-ai-pause-only-with-china",
+      "title": "Amodei says the US should not pause AI alone, but backs a verifiable global pause that includes China",
+      "summary": "In an X post, Anthropic CEO Dario Amodei wrote that 'Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause', but that if there were a 'truly global, verifiable pause that included China, then yes, we should do it.' He called the odds of such a deal very low 'but we should try'. As a fallback he favours a 'global slowdown' built from chip export controls, crackdowns on distillation and faster gains in lab security. Anthropic shares fell 7.64% to $116.37 late Monday, ending a seven-session rally amid the chip selloff.",
+      "why_it_matters": "It is the first time a frontier-lab CEO has publicly conditioned a US pause on China joining, which narrows Anthropic's 'pacing' agenda days after Chinese experts rejected it.",
+      "key_numbers": [
+        "ANT -7.64% to $116.37 (3:45pm ET)",
+        "day range $113.73-$120.15"
+      ],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "Anthropic",
+        "Dario Amodei"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-07T03:31:00Z",
+      "sources": [
+        {
+          "url": "https://x.com/DarioAmodei/status/2129780817027379486",
+          "outlet": "X (Dario Amodei)",
+          "lang": "en",
+          "tier": "social",
+          "title": "To reiterate my views across both pacing letters: Anthropic should not unilaterally pause..."
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic CEO Says US Shouldn't Pause AI Unless China Joins"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/anthropic-ceo-amodei-calls-global-044046312.html",
+          "outlet": "Reuters (via Yahoo)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic CEO Amodei calls for global, verifiable AI pause, including China"
+        },
+        {
+          "url": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html",
+          "outlet": "Tech Xplore (AFP)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic boss backs global AI pause if China included"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today/",
+          "outlet": "The Motley Fool",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Why Anthropic Stock Was Falling Today"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": "anthropic-amodei-pace-frontier-part-2-pretraining-delay-january",
+      "confidence_note": "Post time from a snippet ('7:31 PM · Dec 6') assumed to be US Pacific (03:31Z Dec 7). The ANT price is a 3:45pm ET quote, not the close; 24/7 Wall St put the drop at about 8%. Quotes from search snippets.",
+      "score": {
+        "total": 61.9,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.315
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 4.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "deepmind-formal-papers-lean-4-formalizations-28000-papers",
+      "title": "Google DeepMind posts Lean 4 formalizations of ~28,000 papers, mostly generated by Gemini 4",
+      "summary": "Google DeepMind published Formal Papers, a set of GitHub repositories with AI-generated, machine-checked Lean 4 formalizations of maths and CS papers under Apache 2.0. Coverage counts 27,939 papers (about 13,700 maths and 5,300 CS) and says metadata names Gemini 4 for most entries, with about 1,109 carrying a 'refuted key results' section. The README warns that definitions and statements may be wrong and that its notes 'are not claims of errors in the source papers'.",
+      "why_it_matters": "It is the largest public corpus of AI-autoformalized research so far: useful training and evaluation data for AI provers, and easy to misread as proof that papers are wrong.",
+      "key_numbers": [
+        "27,939 papers",
+        "~1,109 flagged 'refuted key results'",
+        "Apache 2.0"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Google"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-07T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "outlet": "GitHub (Google DeepMind)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
+        },
+        {
+          "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+          "outlet": "i10x",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepMind Formal Papers: Gemini 4 Put 27,939 Papers in Lean, 1,109 With Refutations"
+        },
+        {
+          "url": "https://eu.36kr.com/en/p/4101488137012224",
+          "outlet": "36Kr",
+          "lang": "en",
+          "tier": "press",
+          "title": "Google AI Defies Conventional Norms: Analyzes 28000 Human Academic Papers to Re-Verify 2300 Years of Recorded Human Mathematical History"
+        },
+        {
+          "url": "https://www.theneuron.ai/newsletter/deepmind-turned-28-000-papers-into-code/",
+          "outlet": "The Neuron",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepMind turned 28,000 papers into code"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.45,
+      "novelty": 0.7,
+      "confidence_note": "No launch post; repos show 'updated Dec 7, 2026' and the release may be a day or two earlier, so published_at is an estimate. The README (fetched) names no model and gives no counts: 27,939, 1,109 and the Gemini 4 attribution come from secondary coverage.",
+      "follow_up_of": null,
+      "score": {
+        "total": 61.5,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.7,
+          "credibility": 0.835,
+          "breadth": 0.632,
+          "momentum": 0.561
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 1.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "asia-chip-stocks-dec7-taiex-5pct-tsmc-nvidia-taiwan-shipment-review",
+      "title": "Taiex plunges 5.1% and TSMC 5.3% after Nvidia flags a review of Taiwan shipments; KOSPI and Nikkei dip",
+      "summary": "In the first Taipei session since Nvidia's late-filing notice said it is 're-evaluating certain shipments of controlled products in Taiwan', the Taiex fell 5.07% to 38,886.28, below 40,000. TSMC lost about 5.3% to NT$2,140, Hon Hai 4% and MediaTek about 3.3%. The KOSPI slipped 0.34% to 5,223.94, with Samsung Electronics down 1.75% and SK hynix down 1.52% as foreigners sold a net 775.7B won. The Nikkei fell 0.54% to 59,623.36 and Tokyo Electron 2.35%, but Kioxia rose 4.07% to ¥10,140 on its buyback and planned US listing.",
+      "why_it_matters": "Nvidia's export-control review now hits Taiwan's server and foundry supply chain directly, despite Sunday's denials by Asus and Compal that shipments had been halted.",
+      "key_numbers": [
+        "Taiex -5.07% to 38,886.28",
+        "TSMC -5.3% to NT$2,140",
+        "KOSPI -0.34% to 5,223.94",
+        "Nikkei -0.54% to 59,623.36",
+        "Kioxia +4.07%"
+      ],
+      "topic": "compute",
+      "region": "global",
+      "entities": [
+        "TSMC",
+        "Nvidia",
+        "Hon Hai",
+        "Samsung Electronics",
+        "SK hynix",
+        "Kioxia"
+      ],
+      "tickers": [
+        "2330.TW",
+        "2317.TW",
+        "005930.KS",
+        "000660.KS",
+        "285A.T"
+      ],
+      "published_at": "2026-12-07T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.malaymail.com/news/money/2026/12/07/taiwan-stocks-plunge-more-than-5pc-in-chipmaker-selloff/246327",
+          "outlet": "Malay Mail (AFP)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Taiwan stocks plunge more than 5pc in chipmaker selloff"
+        },
+        {
+          "url": "https://mlq.ai/news/taiwans-taiex-falls-4-as-tsmc-drops-in-first-session-since-nvidia-filing/",
+          "outlet": "MLQ",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Taiex closes down 5.1% and TSMC 5.3% in first session since Nvidia filing"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/economy/20261207/seoul-stocks-close-tad-lower-amid-ai-volatility",
+          "outlet": "The Korea Times (Yonhap)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Seoul stocks close tad lower amid AI volatility"
+        },
+        {
+          "url": "https://en.sedaily.com/news/2026/12/07/kospi-fails-to-retake-5300-as-ai-jitters-drag-chip-giants",
+          "outlet": "Seoul Economic Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI Fails to Retake 5,300 as AI Jitters Drag Chip Giants Down 1%"
+        },
+        {
+          "url": "https://www.ibtimes.com.au/japanese-shares-fall-ai-investment-concerns-1879956",
+          "outlet": "IBTimes Australia",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nikkei 225 Today: Japanese Stocks Slip as AI Fears Hit SoftBank While Kioxia Jumps on Massive Buyback Plan"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.6,
+      "novelty": 0.4,
+      "follow_up_of": "asia-chip-stocks-dec4-kospi-5pct-sidecar-sk-hynix-samsung-nikkei-taiex",
+      "confidence_note": "From search snippets. The 38,886.28 Taiex close is attributed to Focus Taiwan; one outlet first printed 39,032.41 and then corrected it. Nvidia's 'Taiwan shipments' wording is relayed by press, not read in the filing.",
+      "score": {
+        "total": 60.4,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.442
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "altman-a16z-government-oversee-ai-cryptography-shared-rsi-limits",
+      "title": "Altman says the US government will oversee AI cryptography research and calls for shared limits on self-improvement",
+      "summary": "On The a16z Show, Sam Altman said the US government will probably set the rules for AI cryptography work, calling it a major national-security issue covering algorithm verification, access controls and how new capabilities are released. In the same episode he said the world is on the 'eve of the singularity' and called for common limits across labs on recursive self-improvement, saying he is 'reasonably optimistic' labs can agree on capability limits.",
+      "why_it_matters": "OpenAI's CEO is publicly backing government control over a research area the labs just showed AI can advance, which makes binding NSA rules more likely.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Sam Altman",
+        "NSA"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-07T00:24:00Z",
+      "sources": [
+        {
+          "url": "https://podcasts.apple.com/us/podcast/sam-altman-were-on-the-eve-of-the-singularity/id842818711?i=1000805992589",
+          "outlet": "The a16z Show (Apple Podcasts)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Sam Altman: “We’re on the Eve …"
+        },
+        {
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/07/openai-ceo-sam-altman-backs-government-oversight-of-encryption-research-as-nsa-reportedly-eyes-restrictions/",
+          "outlet": "Forbes",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI CEO Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions"
+        },
+        {
+          "url": "https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "press",
+          "title": "Sam Altman says the singularity is near and AI labs need shared limits"
+        },
+        {
+          "url": "https://cryptobriefing.com/us-government-ai-cryptography-oversight-altman/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "US government wants oversight of AI cryptography work, Altman says"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.5,
+      "novelty": 0.45,
+      "follow_up_of": "openai-anthropic-joint-statement-ai-found-cryptography-weaknesses",
+      "confidence_note": "The episode was released Dec 6 (US); the time is when the harvest first saw Barron's, France 24 and Straits Times headlines. Quotes from search snippets; the episode was not heard.",
+      "score": {
+        "total": 59.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.45,
+          "credibility": 0.879,
+          "breadth": 0.689,
+          "momentum": 0.521
+        },
+        "coverage": 7,
+        "mentions": 4,
+        "baseline": 4.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "alibaba-happywan-wan-4-45-second-video-model",
+      "title": "Alibaba launches HappyWan (Wan 4.0), a video model that makes 45-second clips with sound in one pass",
+      "summary": "Alibaba introduced HappyWan, also called Wan 4.0, which it says is the first video model to generate 45-second clips in a single pass, up from 30 seconds. It accepts up to 70 references (up to 50 images, 10 video clips and 10 audio clips) and supports frame-accurate editing, video extension and native multilingual audio. It launched on fal first, then on Runway, Higgsfield and Alibaba Cloud Model Studio, where a 45-second 1080p clip is listed at $9.00.",
+      "why_it_matters": "Single-pass length is the main limit in AI video, and day-one distribution on Western creative platforms widens Alibaba's reach against US video models.",
+      "key_numbers": [
+        "45-second clips (up from 30)",
+        "up to 70 references",
+        "$9.00 per 45s 1080p clip (Model Studio Intl)"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Alibaba",
+        "fal",
+        "Runway"
+      ],
+      "tickers": [
+        "BABA",
+        "9988.HK"
+      ],
+      "published_at": "2026-12-07T16:00:00Z",
+      "sources": [
+        {
+          "url": "https://x.com/AlibabaGroup/status/2129976124898005053",
+          "outlet": "X (Alibaba Group)",
+          "lang": "en",
+          "tier": "social",
+          "title": "Introducing HappyWan, the world's first video model capable of generating 45-second clips in a single pass!"
+        },
+        {
+          "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "press",
+          "title": "Alibaba's Wan 4.0 makes 45-second AI videos, up from 30 seconds"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
+          "outlet": "Yahoo Finance (PR Newswire)",
+          "lang": "en",
+          "tier": "press",
+          "title": "fal Launches Alibaba's HappyWan AI Video Model"
+        },
+        {
+          "url": "https://alphasignal.ai/news/alibaba-s-happywan-hits-runway-generating-45-second-videos-in-one-pass",
+          "outlet": "AlphaSignal",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Alibaba's HappyWan Hits Runway, Generating 45-Second Videos in One Pass"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.65,
+      "confidence_note": "Launch time (midnight Dec 8 Beijing, 16:00Z Dec 7) from one source. Maximum resolution is disputed (fal says 720p, others 1080p). Capability claims are vendor-reported. Snippets only.",
+      "follow_up_of": null,
+      "score": {
+        "total": 59.4,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.65,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.393
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "meta-muse-personal-agent-eu-launch",
+      "title": "Meta launches its Muse personal AI agent across the EU on iOS, Android, web and WhatsApp",
+      "summary": "Meta opened Muse, its personal AI agent powered by Muse Spark, to adults across the European Union via its mobile apps, muse.ai and WhatsApp, about two weeks after the UK launch. Basic use is free with paid plans for heavier use. Meta says Muse data is not shared with its ad systems and that users can opt out of AI-training use; coverage notes no EU commerce partners were named, versus 15 at the UK launch.",
+      "why_it_matters": "It is one of the first large consumer agent launches across the EU under the AI Act, leaving merchants to decide whether to admit agent traffic.",
+      "key_numbers": [
+        "adults 18+ across the EU",
+        "~2 weeks after UK launch",
+        "0 named EU partners vs 15 in UK"
+      ],
+      "topic": "products",
+      "region": "eu",
+      "entities": [
+        "Meta"
+      ],
+      "tickers": [
+        "META"
+      ],
+      "published_at": "2026-12-07T08:00:00Z",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "outlet": "Meta",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Meet Muse: Your Personal AI Agent, Now in the EU"
+        },
+        {
+          "url": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "press",
+          "title": "Meta's Muse AI agent launches across the EU, two weeks after the UK"
+        },
+        {
+          "url": "https://ppc.land/metas-muse-reaches-the-eu-with-no-named-partners-after-15-in-the-uk/",
+          "outlet": "PPC Land",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Meta's Muse reaches the EU with no named partners, after 15 in the UK"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.4,
+      "novelty": 0.45,
+      "confidence_note": "Dec 7 date confirmed by several outlets; the hour is an estimate. Meta's post was not opened; details from snippets.",
+      "follow_up_of": null,
+      "score": {
+        "total": 57.1,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.45,
+          "credibility": 0.835,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "nvidia-shareholder-sues-board-delaware-huang-reinstatement",
+      "title": "Nvidia shareholder sues Huang and 10 directors in Delaware over his reinstatement",
+      "summary": "A derivative suit filed in Delaware's Court of Chancery, reported by Reuters on Dec 7, alleges Nvidia's board breached its fiduciary duties by reinstating Jensen Huang as CEO 11 days after he resigned, before its own investigation into his concealed relationship with an ex-Megaspeed executive had finished. The complaint argues at least half of the 11 directors cannot act independently of Huang and ties damages to the $290B buyback the board approved.",
+      "why_it_matters": "It is the first shareholder litigation over the board's handling of Huang, and it puts director independence on trial as senators move to call Nvidia board members to testify.",
+      "key_numbers": [
+        "10 directors + Huang named",
+        "$290B buyback",
+        "reinstated 11 days after resigning"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-07T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.jpost.com/business-and-innovation/article-917445",
+          "outlet": "The Jerusalem Post (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia shareholder sues board over rehiring CEO Jensen Huang amid affair, China chip probe"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-nvidia-shareholder-sues-10-directors-over-huangs-return/",
+          "outlet": "FourWeekMBA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia Shareholder Sues 10 Directors Over Huang's Return"
+        },
+        {
+          "url": "https://aistockwire.com/blog/nvidia-nvda-shareholder-sues-board-huang-reinstatement-delaware-december-2026",
+          "outlet": "AI Stock Wire",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia (NVDA) shareholder sues board over Huang's return"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.45,
+      "novelty": 0.6,
+      "confidence_note": "Reuters 'WILMINGTON, Delaware, Dec 7' dateline seen in a snippet; smaller outlets name the plaintiff as Rob Jennis (The Jennis Trust) and date the complaint Dec 4. Allegations are unproven. published_at is an estimate.",
+      "follow_up_of": null,
+      "score": {
+        "total": 56.8,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.6,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.679
+        },
+        "coverage": 5,
+        "mentions": 6,
+        "baseline": 4.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "ant-group-ling-3-2-flash-open-weights-mit-560b",
+      "title": "Ant Group open-sources Ling-3.2-flash, a 560B multimodal MoE model, after launching it API-only",
+      "original_title": "蚂蚁百灵 Ling-3.2-flash 开源",
+      "summary": "Ant Group's inclusionAI lab published the weights of Ling-3.2-flash on Hugging Face on Dec 7. It is a native multimodal mixture-of-experts model with 560B total and about 25B active parameters and a 1M-token context, taking text, image and video input. The FP8 weights total about 575 GB. Ant reports 72.1% on the DeepSWE software-engineering benchmark, up from 59.7% for Ling-3.1-flash. The model launched in early November as API-only.",
+      "why_it_matters": "Another frontier-scale Chinese open-weight multimodal model joins the Qwen4 and MiniMax M4 wave under what reports say is an MIT licence, one of the most permissive at this size.",
+      "key_numbers": [
+        "560B total / ~25B active",
+        "1M-token context",
+        "~575 GB FP8 weights",
+        "72.1% DeepSWE (vendor-reported)"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Ant Group",
+        "inclusionAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-07T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://pasqualepillitteri.it/en/news/40476/ant-group-releases-ling-3-2-flash-weights",
+          "outlet": "Pasquale Pillitteri",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Ant Group releases Ling 3.2 Flash weights, a Flash model that takes 575 GB"
+        },
+        {
+          "url": "https://dailyaibrief.com/news/inclusionai-releases-ling-3-2-flash-open-multimodal-model-UN7zhYED",
+          "outlet": "AI Brief",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Ant Group's inclusionAI releases Ling-3.2-flash, a 560B open multimodal model"
+        },
+        {
+          "url": "https://i10x.ai/news/ant-ling-ling-3-2-flash-visual-reasoning",
+          "outlet": "i10x",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Ant Ling Ships Ling-3.2-Flash: 560B MoE for Visual Reasoning"
+        },
+        {
+          "url": "https://explainx.ai/blog/ling-3-2-flash-open-weights-mit-560b-deepswe-72-terminal-bench-science-december-2026",
+          "outlet": "explainx.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Ling-3.2-Flash: 560B Open Model, 72.1% DeepSWE, MIT"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8xpCRzyq65n",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "百灵大模型Ling 3.2 Flash发布:蚂蚁自测超越Claude Opus 5,前两周限时免费"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.45,
+      "novelty": 0.55,
+      "confidence_note": "Snippet-only from trade outlets; the Hugging Face card was not opened. One source says the repo had no LICENSE file on Dec 7, so 'MIT' rests on repository metadata; one tracker dated the weights Dec 5. published_at is an estimate. The ifeng link covers the November API launch (background). original_title is a descriptive Chinese label, not a single outlet's headline.",
+      "follow_up_of": null,
+      "score": {
+        "total": 55.4,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.55,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "reuters-lawmakers-question-lutnick-oversight-kennedy-move-export-authority",
+      "title": "Senators of both parties question Lutnick's export oversight; Kennedy floats moving chip controls to Treasury or State",
+      "summary": "Republican and Democratic senators called for closer scrutiny of Nvidia's China business and of Commerce Secretary Howard Lutnick's enforcement of chip export controls, Reuters reported. Sen. John Kennedy said 'Lutnick has some explaining to do' and floated moving export-control authority to Treasury or State. Sen. Chris Van Hollen said Commerce ignored warning signs about Megaspeed before it was blacklisted, and Banking chair Tim Scott said he will ask Nvidia board members to testify. Lutnick faces Senate Banking on Dec 17.",
+      "why_it_matters": "The scandal is turning into a fight over who runs US chip export controls, which could reshape licensing for Nvidia, AMD and Asian buyers.",
+      "key_numbers": [
+        "Lutnick hearing Dec 17"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US Department of Commerce",
+        "Howard Lutnick",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-06T22:26:00Z",
+      "sources": [
+        {
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/us-lawmakers-question-lutnick-s-oversight-amid-nvidia-scandal",
+          "outlet": "Free Malaysia Today (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal"
+        },
+        {
+          "url": "https://forbes.com/sites/zacharyfolk/2026/12/06/sen-john-kennedy-says-congress-could-axe-lutnicks-authority-over-export-controls-after-nvidia-scandal",
+          "outlet": "Forbes",
+          "lang": "en",
+          "tier": "press",
+          "title": "Senators Blast Lutnick Over Restricted Nvidia Chips Reaching China"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4679808-lawmakers-press-lutnick-on-nvidia-exports-weigh-tighter-chip-controls",
+          "outlet": "Seeking Alpha",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls (NVDA:NASDAQ)"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.45,
+      "novelty": 0.4,
+      "follow_up_of": "lutnick-pulls-out-senate-banking-chip-export-hearing-kennedy",
+      "confidence_note": "Reuters time from the harvest (Dec 6 22:26Z). Comments were made on Sunday TV, so some quotes may predate the window. Snippets only.",
+      "score": {
+        "total": 54.5,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.583
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "micron-bernstein-downgrade-market-perform-760-target-dram-peak",
+      "title": "Bernstein cuts Micron to market-perform and its target to $760 from $1,300, seeing a memory-price peak",
+      "summary": "Bernstein analyst Mark Li downgraded Micron from Outperform to Market Perform and cut the price target to $760 from $1,300. He expects memory prices to peak within 6-12 months and says Micron's heavier exposure to conventional DRAM will turn into a headwind in 2027 as HBM outperforms; Bernstein kept Samsung and SK hynix at Outperform. Micron shares fell roughly 8-10% intraday.",
+      "why_it_matters": "It is the first major sell-side call that the memory supercycle is peaking, 10 days before Micron's Dec 17 earnings.",
+      "key_numbers": [
+        "PT $760 from $1,300",
+        "MU ~-8 to -10% intraday",
+        "29 of 46 analysts still buy (LSEG)"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Micron",
+        "Bernstein"
+      ],
+      "tickers": [
+        "MU"
+      ],
+      "published_at": "2026-12-07T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Micron downgraded by Bernstein on expected DRAM chip pricing peak"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-downgrades-micron-stock-rating-on-weaker-dram-outlook-93CH-5070079",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Bernstein SocGen downgrades Micron stock rating on weaker DRAM outlook"
+        },
+        {
+          "url": "https://www.streetinsider.com/General+News/Why+Bernstein+is+downgrading+only+Micron+among+memory+stocks/27442356.html",
+          "outlet": "StreetInsider",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Why Bernstein is downgrading only Micron among memory stocks"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.45,
+      "confidence_note": "published_at is an estimate (premarket Dec 7); one outlet dates the note Dec 6. The size of the drop varies by source. Snippets only.",
+      "follow_up_of": null,
+      "score": {
+        "total": 53.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.45,
+          "credibility": 0.691,
+          "breadth": 0.632,
+          "momentum": 0.753
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "ntt-data-seeks-partners-project-finance-3gw-data-centers",
+      "title": "NTT Data seeks outside equity and debt partners to speed its push to 3 GW of data centres",
+      "summary": "NTT Data CEO Kazuhiko Nakayama told a Bloomberg event in Tokyo that the company is seeking investment partners for data-centre projects in the US, Europe and Asia, and is preparing its first project-financed US data centre, which could be up to about 80% debt funded. It has largely self-funded its 160-plus facilities so far and targets 3 GW by FY2030.",
+      "why_it_matters": "One of the largest non-hyperscale operators is moving to the leveraged, partner-funded model, adding to the debt now funding AI infrastructure.",
+      "key_numbers": [
+        "3 GW target by FY2030",
+        "up to ~80% debt",
+        "160+ facilities in 20 countries"
+      ],
+      "topic": "compute",
+      "region": "global",
+      "entities": [
+        "NTT Data"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-06T23:01:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/ntt-taps-jv-partners-to-speed-up-data-center-push-video",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "NTT Taps JV Partners to Speed Up Data Center Push"
+        },
+        {
+          "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/ntt-data-overseas-data-center-financing/",
+          "outlet": "The Japan Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "NTT eyes partners to chase 3-gigawatt data center growth target"
+        },
+        {
+          "url": "https://qz.com/ntt-data-investors-overseas-data-centers-3-gigawatt-120726",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "NTT Data seeks equity and debt investors for overseas data centers"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.35,
+      "novelty": 0.4,
+      "confidence_note": "From snippets. NTT Data is a private subsidiary of NTT, so no ticker is tagged.",
+      "follow_up_of": null,
+      "score": {
+        "total": 51.7,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "us-chip-stocks-dec7-nvidia-6pct-sox-5pct-micron-amd",
+      "title": "US chip stocks slide again Dec 7: Nvidia falls about 6.5% to ~$130 and the SOX drops about 5%",
+      "summary": "Chip stocks extended Friday's rout on Monday. Nvidia fell 6.46% to $129.84 in afternoon trade, about 13.8% over two sessions, on the CBS report on its 2020 China pact, a shareholder suit over Huang's reinstatement and last week's delayed 10-Q. Reports put the Philadelphia Semiconductor Index down roughly 4.9-5.6%, AMD down about 5% and Micron down 8-10% after a Bernstein downgrade. One closing report has the Nasdaq down 1.49% at 23,826.04.",
+      "why_it_matters": "The Nvidia governance discount is spreading to the wider AI-hardware complex in a Fed week and just before Broadcom reports on Dec 9.",
+      "key_numbers": [
+        "NVDA -6.46% to $129.84",
+        "~-13.8% over two sessions",
+        "SOX ~-5%",
+        "Nasdaq -1.49% to 23,826.04"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "AMD",
+        "Micron"
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "published_at": "2026-12-07T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://piqmarkets.com/story/nvidia-falls-6-46-as-china-deal-details-surface-and-board-is-sued",
+          "outlet": "PiQ",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia falls 6.46% as China deal details surface and board is sued"
+        },
+        {
+          "url": "https://coinpaper.com/40040/ai-chip-stocks-amd-falls-5-as-nvidia-micron-intel-and-broadcom-slide",
+          "outlet": "Coinpaper",
+          "lang": "en",
+          "tier": "trade",
+          "title": "AI Chip Stocks: AMD Falls 5% as Nvidia, Micron, Intel and Broadcom Slide"
+        },
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026",
+          "outlet": "StockTitan",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Stock Market Today Live, December 7, 2026: Tesla and SpaceX End Merger Talks"
+        },
+        {
+          "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
+          "outlet": "Decrypt",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang's Return"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": "us-ai-stocks-dec4-nasdaq-2-4pct-nvidia-8pct-oracle-coreweave-openai",
+      "confidence_note": "$129.84 is an afternoon print, not a verified close. SOX figures vary by source (4.9-5.6%). The Nasdaq close comes from a single live blog. Snippets only.",
+      "score": {
+        "total": 51.3,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.578,
+          "breadth": 0.632,
+          "momentum": 0.679
+        },
+        "coverage": 6,
+        "mentions": 6,
+        "baseline": 4.286,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "china-ai-stocks-dec7-minimax-hscei-debut-up-12pct-zhipu-falls",
+      "title": "China AI stocks Dec 7: MiniMax jumps up to 18% on its Hang Seng China Enterprises debut; Zhipu falls over 5%",
+      "original_title": "港股午评：恒指跌0.03% 科指涨0.51% 黄金股走强 MINIMAX一度涨超18%",
+      "summary": "MiniMax shares rose for a third straight session on Dec 7, the day it and Zhipu joined the Hang Seng China Enterprises Index. MiniMax rose as much as about 18% intraday and closed up nearly 12%, extending its rally since the M4 launch, while Zhipu fell more than 5% despite joining the same index. The Hang Seng Tech index closed up about 0.95%. On the mainland the STAR 50 fell about 2.4% and SMIC's A-shares slipped 1.52% to 127.28 yuan.",
+      "why_it_matters": "Index inclusion brings passive buying into Hong Kong's two listed LLM pure-plays, and the split shows investors now trade them on model momentum.",
+      "key_numbers": [
+        "MiniMax intraday high ~+18%",
+        "MiniMax close ~+12%",
+        "Zhipu close >-5%",
+        "Hang Seng Tech +0.95%",
+        "STAR 50 ~-2.4%"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "MiniMax",
+        "Zhipu",
+        "SMIC"
+      ],
+      "tickers": [
+        "0100.HK",
+        "2513.HK",
+        "688981.SS"
+      ],
+      "published_at": "2026-12-07T08:10:00Z",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-07/doc-inkchqqr3489769.shtml",
+          "outlet": "新浪财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股午评：恒指跌0.03% 科指涨0.51% 黄金股走强 MINIMAX一度涨超18%"
+        },
+        {
+          "url": "https://24topnews.com/news/market/hong-kong-stocks-close-higher-hang-seng-tech-index-up-0-952-5ae7eefe",
+          "outlet": "24TopNews",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "12月7日港股全线收涨，恒生科技指数涨0.952%，腾讯涨超1.4%，美团涨超3%，MINIMAX涨近12%，智谱跌超5%"
+        },
+        {
+          "url": "https://www.fx168news.com/express/fastnews/1480961",
+          "outlet": "FX168",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "港股人工智能股震荡走高，MINIMAX-W(00100.HK)盘中一度涨超18%"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/minimax-surges-over-12-after-being-added-to-hang-seng-china-enterprises-index",
+          "outlet": "KuCoin News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "MiniMax Surges Over 12% After Inclusion in the Hang Seng China Enterprises Index"
+        },
+        {
+          "url": "https://www.21jingji.com/article/20261207/herald/64286b6f83df8604cd2d139fced63503.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "大模型龙头，暴涨超18%！"
+        },
+        {
+          "url": "https://www.sohu.com/a/1111523928_122121789",
+          "outlet": "搜狐",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "中芯国际（688981）披露证券变动月报表，12月7日股价下跌1.52%"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": "china-ai-stocks-dec4-minimax-up-17pct-chinext-down-4-5pct-quantum",
+      "confidence_note": "Snippet-only. Closing moves (MiniMax nearly +12%, Zhipu >-5%) come from 24TopNews; no exact closing prices seen. STAR 50 -2.4% from one report.",
+      "score": {
+        "total": 50.7,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.373
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 1.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "moore-threads-lockup-expiry-39pct-shares-record-turnover",
+      "title": "Moore Threads swings from -8% to +9% as 39.55% of its shares unlock; turnover hits a record ¥9.9B",
+      "original_title": "摩尔线程大震荡，从跌超8%到转涨9%",
+      "summary": "About 186 million pre-IPO shares in Chinese GPU maker Moore Threads, around 39.55% of its total share capital, came off lockup on Dec 7, one year after its STAR Market listing. The stock opened more than 8% lower, then reversed to rise as much as 9%, an intraday range of 17.89%, and closed up 4.58% at 285.05 yuan on record turnover of 9.896 billion yuan. A block trade of 410,000 shares went through at a 2% discount to the close.",
+      "why_it_matters": "Absorbing its largest unlock without a sell-off suggests strong demand for domestic GPU names as the Nvidia scandal deepens.",
+      "key_numbers": [
+        "~186M shares unlocked (39.55% of total)",
+        "close +4.58% at ¥285.05",
+        "intraday range 17.89%",
+        "turnover ¥9.896B (record)"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Moore Threads"
+      ],
+      "tickers": [
+        "688795.SS"
+      ],
+      "published_at": "2026-12-07T07:00:00Z",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-07/doc-inkchqqw3472668.shtml",
+          "outlet": "新浪财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "摩尔线程大震荡，从跌超8%到转涨9%"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612073948798869.html",
+          "outlet": "东方财富网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "千亿GPU龙头，低开高走"
+        },
+        {
+          "url": "https://www.fx168news.com/express/fastnews/1481148",
+          "outlet": "FX168",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "12月7日，摩尔线程大宗交易成交41万股"
+        },
+        {
+          "url": "https://www.toutiao.com/article/7716473599019844130/?wid=1796640645084",
+          "outlet": "今日头条",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "国产GPU厂商迎解禁压力测试，摩尔线程振幅达17.89%"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.35,
+      "novelty": 0.45,
+      "confidence_note": "Snippet-only. The +4.58% close and record turnover come from a search summary of Dec 7 reports; the 186M shares / 39.55% figure comes from September preview articles.",
+      "follow_up_of": null,
+      "score": {
+        "total": 49.8,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.45,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.583
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "openai-motion-dismiss-tumbler-ridge-lawsuits-no-duty-warn",
+      "title": "OpenAI asks court to dismiss Tumbler Ridge shooting lawsuits, saying it had no duty to warn police",
+      "summary": "OpenAI moved to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it is not bound by the 'duty to warn' that applies to psychotherapists, cannot be held liable for users' criminal acts and that plaintiffs quoted the chats selectively. The company says ChatGPT refused the shooter's prompts more than 1,800 times and recommended professional help more than 500 times. The filing came days after a judge allowed only narrow redactions of the shooter's ChatGPT logs.",
+      "why_it_matters": "A ruling would test whether AI chat providers owe any duty to alert authorities about dangerous users, shaping safety-escalation policies across the industry.",
+      "key_numbers": [
+        ">1,800 refusals",
+        ">500 referrals to professional help"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-07T15:47:00Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations"
+        },
+        {
+          "url": "https://mlq.ai/news/openai-says-chatgpt-refused-tumbler-ridge-shooter-over-1800-times/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI says ChatGPT refused Tumbler Ridge shooter over 1,800 times"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.45,
+      "confidence_note": "Filing date disputed (most sources Dec 7; one says the public filing was Dec 6). published_at estimated. Snippets only.",
+      "follow_up_of": null,
+      "score": {
+        "total": 48.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.45,
+          "credibility": 0.587,
+          "breadth": 0.565,
+          "momentum": 0.521
+        },
+        "coverage": 5,
+        "mentions": 4,
+        "baseline": 4.429,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "suno-proposes-label-human-involvement-ai-music",
+      "title": "Suno proposes a label separating fully AI-generated songs from tracks with human involvement",
+      "summary": "Suno is proposing a label that separates fully AI-generated songs from those with human involvement, as streaming platforms tighten rules on AI music, TechCrunch reported. CEO Mikey Shulman said Suno agrees with YouTube's decision to stop paying subscription royalties to fully AI-generated tracks.",
+      "why_it_matters": "The largest AI-music generator is siding with platforms against 'fully AI' tracks, nudging users toward human-in-the-loop workflows to keep payouts.",
+      "key_numbers": [],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Suno",
+        "YouTube"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-07T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.2,
+      "novelty": 0.45,
+      "confidence_note": "Single source, seen only as a search snippet; Suno's blog post not found. published_at is an estimate.",
+      "follow_up_of": null,
+      "score": {
+        "total": 33.6,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.45,
+          "credibility": 0.45,
+          "breadth": 0.154,
+          "momentum": 0.632
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": false
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "deepseek-v4-1-flash-openrouter-seventh-week-top",
+      "title": "DeepSeek V4.1 Flash tops OpenRouter for a seventh week; Chinese models lead US usage for 32 straight weeks",
+      "original_title": "DeepSeek，拿下两项第一",
+      "summary": "Chinese reports on OpenRouter's latest weekly data say DeepSeek's V4.1 Flash has ranked first by token volume for seven consecutive weeks, with weekly volume above the combined total of the models ranked second to tenth. Chinese models as a group have out-consumed US models on the platform for 32 straight weeks, though total platform volume fell in the latest week.",
+      "why_it_matters": "Cheap Chinese models keep winning price-sensitive API traffic, though OpenRouter covers only traffic routed through it.",
+      "key_numbers": [
+        "7 consecutive weeks at #1",
+        "32 straight weeks of Chinese models ahead"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "DeepSeek",
+        "OpenRouter"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-07T02:00:00Z",
+      "sources": [
+        {
+          "url": "https://k.sina.cn/article_5953190046_162d6789e06703yvc9.html",
+          "outlet": "新浪新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "DeepSeek，拿下两项第一"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.25,
+      "novelty": 0.25,
+      "follow_up_of": "deepseek-v4-1-flash-100-trillion-tokens-week-openrouter",
+      "confidence_note": "Single source, snippet only; the OpenRouter rankings were not seen directly. published_at is an estimate.",
+      "score": {
+        "total": 28.6,
+        "components": {
+          "impact": 0.25,
+          "novelty": 0.25,
+          "credibility": 0.45,
+          "breadth": 0.154,
+          "momentum": 0.354
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 1.286,
+        "verified": false
+      },
+      "placement": "noted",
+      "rank": 21
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-09",
+      "title": "QbitAI MEET2027 Intelligent Future conference in Beijing, with its annual top-10 AI trends report",
+      "kind": "conference",
+      "confidence": "expected",
+      "url": "https://www.qbitai.com/2026/12/515731.html"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "fal launch offer for Alibaba's HappyWan (Wan 4.0) video model ends",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal"
+    }
+  ],
+  "notes": "The nightly harvest was stale (it ended 2026-12-07T02:01Z, about 4 h into the window), so the rest of this Monday window was researched with WebSearch. WebFetch reached only github.com, so most facts rest on cross-checked search snippets, as each confidence_note says. The Reuters NSA report (~20:02Z Dec 6) predates the window by about 2 h and is kept as a follow-up because it drew Altman's response inside the window. No model or product launch dated Dec 7 was found from Anthropic, OpenAI, xAI, Mistral, Microsoft, Kimi, ByteDance or Baidu. Dropped as outside the window or already covered: MAI Transcribe 2.5 (Dec 3), OpenAI CFO's '$3B ad run rate' remark (Dec 3), Ai2 DR Tulu 2 (~Dec 1), Beijing's open-source agent OS (covered Dec 2), Tencent's token-quota change taking effect (covered Dec 5), China Telecom Xing4.1-Preview (~Dec 4), NRTA's AI micro-drama crackdown (~Dec 2), and The New Republic on Lutnick's deputies going to the FBI (before the window). Unconfirmed and excluded: DatologyAI funding, a DeepSeek stake in a Shanghai robotics start-up, and DeepSeek V5 / GLM-5.5 timing rumours.",
+  "learn": [
+    {
+      "id": "audit-autoformalization-flags-wilson",
+      "gap": "llm-eval",
+      "title": "Estimate how many AI-flagged refutations are real from a small audit",
+      "item_ids": [
+        "deepmind-formal-papers-lean-4-formalizations-28000-papers"
+      ],
+      "why_today": "DeepMind's Formal Papers corpus reportedly flags about 1,109 of 27,939 papers with 'refuted key results', while its README warns statements may be wrong and the notes are not claims of errors.",
+      "explanation": "Lean checking guarantees the proof matches the formal statement, not that the formal statement matches the paper. A 'refutation' therefore has two causes: a real error in the paper, or a misformalization (a wrong definition or a dropped hypothesis). The only way to separate them is human audit of a random sample of flags, then a confidence interval on the genuine fraction. Use the Wilson interval rather than the normal one, because small samples and proportions near 0 or 1 make the Wald interval too narrow and can push it outside [0,1]. When the sample is a sizeable fraction of a finite pool (here about 1,100 flags), the finite-population correction shrinks the required sample. The estimate breaks if the audit sample is not random, for example if experts check only the flags in their own field.",
+      "math": "\\tilde p = \\frac{\\hat p + \\frac{z^2}{2n} \\pm z\\sqrt{\\frac{\\hat p(1-\\hat p)}{n} + \\frac{z^2}{4n^2}}}{1 + z^2/n},\\quad n = \\frac{n_0}{1 + (n_0 - 1)/N},\\; n_0 = \\frac{z^2 p(1-p)}{e^2}",
+      "python": "# Illustrative audit numbers only, not DeepMind's results.\nimport math\ndef wilson(k, n, z=1.96):\n    p = k / n\n    den = 1 + z * z / n\n    c = (p + z * z / (2 * n)) / den\n    h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den\n    return c - h, c + h\nflagged = 1109            # entries carrying a 'refuted key results' section (reported)\n# Suppose experts audit a random sample of flags and find which are genuine paper errors\n# rather than mis-stated formalizations (wrong definitions, missing hypotheses).\nfor n, k in [(20, 6), (50, 15), (200, 60)]:\n    lo, hi = wilson(k, n)\n    print(f\"audit n={n:3d}: {k}/{n} genuine -> rate in [{lo:.2f}, {hi:.2f}], \"\n          f\"i.e. {lo*flagged:.0f}-{hi*flagged:.0f} real refutations\")\n# Sample size for a +/-5 pt half-width at p~0.3 (normal approx, finite-population corrected)\np, e, z = 0.3, 0.05, 1.96\nn0 = z * z * p * (1 - p) / e**2\nn = n0 / (1 + (n0 - 1) / flagged)\nprint(f\"audits needed for +/-5 pts: {math.ceil(n)}\")\n",
+      "minutes": 12,
+      "refs": [
+        {
+          "title": "Interval Estimation for a Binomial Proportion (Brown, Cai & DasGupta, 2001)",
+          "url": "https://projecteuclid.org/journals/statistical-science/volume-16/issue-2/Interval-Estimation-for-a-Binomial-Proportion/10.1214/ss/1009213286.full"
+        }
+      ]
+    },
+    {
+      "id": "market-model-abnormal-return-beta",
+      "gap": "domain-ai",
+      "title": "Separate a stock's own move from the market's with a market-model event study",
+      "item_ids": [
+        "us-chip-stocks-dec7-nvidia-6pct-sox-5pct-micron-amd"
+      ],
+      "why_today": "Nvidia fell about 6.46% on Dec 7 while the Philadelphia Semiconductor Index fell roughly 5%, so how much of the drop was Nvidia-specific depends on its beta.",
+      "explanation": "An event study estimates a stock's normal return as alpha plus beta times the market return, fitted by OLS over a clean estimation window before the event. The abnormal return is the actual return minus that prediction, and dividing by the residual standard deviation gives a rough t-statistic. On a sector-wide selloff a high-beta stock can fall hard and still show little or no abnormal return, so headline moves overstate company-specific news. The answer is sensitive to beta and to the benchmark: the SOX contains Nvidia itself, which biases beta up and the abnormal return toward zero, so a broad index or a peer basket that excludes the stock is cleaner. Clustered events (several Nvidia stories in one day, as here) cannot be separated by this method at all.",
+      "math": "AR_t = R_{i,t} - (\\hat\\alpha + \\hat\\beta R_{m,t}),\\quad t = AR_t / \\hat\\sigma_\\varepsilon",
+      "python": "# Market-model event study. Estimation-window returns are simulated; the event-day\n# moves are the ones reported for Dec 7 (NVDA -6.46%, SOX about -5%).\nimport random, statistics\nrandom.seed(1)\nT, beta_true, alpha_true = 120, 1.4, 0.0005\nrm = [random.gauss(0.001, 0.02) for _ in range(T)]                 # index daily returns\nri = [alpha_true + beta_true * m + random.gauss(0, 0.015) for m in rm]  # stock returns\nmx, my = statistics.mean(rm), statistics.mean(ri)\nbeta = sum((x - mx) * (y - my) for x, y in zip(rm, ri)) / sum((x - mx) ** 2 for x in rm)\nalpha = my - beta * mx\nresid = [y - alpha - beta * x for x, y in zip(rm, ri)]\nsigma = statistics.stdev(resid)\nr_event, rm_event = -0.0646, -0.05\nexpected = alpha + beta * rm_event\nar = r_event - expected\nprint(f\"beta={beta:.2f} alpha={alpha:.4f} resid sd={sigma:.4f}\")\nprint(f\"expected {expected:+.2%}, actual {r_event:+.2%}, abnormal {ar:+.2%}, t={ar/sigma:.2f}\")\n# With a high beta, most of a -6.5% day is 'market'; the stock-specific part is small.\nfor b in (1.0, 1.4, 1.8):\n    print(f\"if beta={b}: AR = {r_event - (alpha + b * rm_event):+.2%}\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Event Studies in Economics and Finance (MacKinlay, 1997)",
+          "url": "https://www.jstor.org/stable/2729691"
+        }
+      ]
+    }
+  ]
+}
