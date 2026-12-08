@@ -1,0 +1,1544 @@
+{
+  "date": "2026-12-08",
+  "window": {
+    "start": "2026-12-07T21:48:00Z",
+    "end": "2026-12-08T21:48:00Z"
+  },
+  "tldr": [
+    "Anthropic changed its usage policy to bar Claude Opus 5.5, Fable 5.2 and Mythos 5.2 from developing new attacks on widely used cryptography, Cyber Verification Program members included. It expects the change to touch under 0.006% of Opus sessions.",
+    "The Nvidia–China diversion saga widened. DOJ charged Sam Shao with helping Megaspeed ship Nvidia-equipped servers to China alongside Super Micro co-founder Wally Liaw. The House released counsel Tim Teter's 183-page transcript saying Nvidia blocked several Super Micro deals. Semafor reports some directors want more time on the 10-Q due Dec 9.",
+    "China: MiniMax open-sourced MFlashKV (MIT), which serves KV cache from NVMe SSDs on Nvidia Hopper or Huawei Ascend 950. MiniMax claims ~99.4% lower per-GB cache cost and the same 14.2 ms per output token as an all-HBM setup."
+  ],
+  "items": [
+    {
+      "id": "anthropic-usage-policy-bans-claude-cryptanalysis-new-attacks",
+      "title": "Anthropic bars Claude from developing new ways to break widely used cryptography, effective immediately",
+      "summary": "Anthropic updated its Usage Policy on Dec 8 to prohibit using Claude to find new or improved attacks on widely used cryptography (current standard algorithms, their post-quantum replacements and secure-communication protocols) or to solve the maths their security rests on. The new safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including Cyber Verification Program members. Anthropic expects them to touch under 0.006% of Opus sessions and concedes they may block some legitimate work, such as new cryptography design and overlapping number-theory or complexity research; blocked requests appear under a 'cryptanalysis' category. Ordinary work such as integrating encryption, fixing weak cipher suites or non-cryptographic quantum algorithms stays allowed.",
+      "why_it_matters": "This is the first frontier lab to write a ban on AI cryptanalysis into its usage policy. It follows last week's joint OpenAI–Anthropic disclosure that unreleased models found cryptography weaknesses, and the NSA's push for a first look at such findings.",
+      "key_numbers": [
+        "<0.006% of Opus sessions expected to be affected",
+        "3 models: Opus 5.5, Fable 5.2, Mythos 5.2",
+        "Applies to Cyber Verification Program members too"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "NSA",
+        "OpenAI"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-08T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "outlet": "Anthropic (Claude changelog)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Bans Claude AI From Cryptography-Breaking Efforts in New Safeguards"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/",
+          "outlet": "CBS News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic bars Claude from being used to crack encryption"
+        },
+        {
+          "url": "https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography"
+        },
+        {
+          "url": "https://qz.com/anthropic-claude-ban-break-encryption-usage-policy-120826",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic is barring Claude from new encryption-breaking methods"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.7,
+      "novelty": 0.8,
+      "follow_up_of": "reuters-nsa-weighs-clearances-first-look-ai-cryptography-google-openai-anthropic-pause",
+      "confidence_note": "The primary changelog could not be fetched (sandbox DNS). Details (<0.006%, the model list, CVP scope, the 'cryptanalysis' category) are consistent across several search snippets (Bloomberg, CBS, CNBC, Quartz, France24, Seattle Times/AP). The exact publication hour is an estimate; outlets say 'Tuesday'. May overlap with the policy desk.",
+      "score": {
+        "total": 74.8,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.8,
+          "credibility": 0.879,
+          "breadth": 0.736,
+          "momentum": 0.572
+        },
+        "coverage": 8,
+        "mentions": 4,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "doj-superseding-indictment-megaspeed-shao-nvidia-servers-china",
+      "title": "DOJ charges Chinese executive Sam Shao with helping Megaspeed divert Nvidia-equipped servers to China",
+      "summary": "The Justice Department unsealed a superseding indictment charging Shuwei 'Sam' Shao with conspiring with Super Micro co-founder Yih-Shyan 'Wally' Liaw and Ruei-Tsang 'Steven' Chang to divert Nvidia-equipped servers to China. Prosecutors say Shao paid for servers bought for Singapore-based Megaspeed and its customers, arranged their shipment to China, and used his own companies to hide who the orders were really for. Some buyers allegedly had ties to the Chinese military. Each defendant faces three conspiracy counts (export controls, smuggling, defrauding the US). Shao and Chang are fugitives and Liaw is awaiting trial.",
+      "why_it_matters": "These are the first criminal charges that tie Megaspeed, the customer at the centre of the Nvidia/Huang probes, to an alleged diversion scheme. The indictment does not accuse Nvidia or Huang, but it raises the stakes for Huang's Dec 10 classified hearing and Nvidia's delayed 10-Q.",
+      "key_numbers": [
+        "3 defendants",
+        "$2.5B of servers alleged in the wider scheme",
+        "Up to 20 years on the ECRA count",
+        "Compliance hold on Megaspeed from ~late Feb 2025"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US Department of Justice",
+        "Megaspeed",
+        "Nvidia",
+        "Super Micro Computer",
+        "Shuwei Shao",
+        "Wally Liaw"
+      ],
+      "tickers": [
+        "SMCI"
+      ],
+      "published_at": "2026-12-08T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "outlet": "US Department of Justice",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/08/nvidia-megaspeed-doj-jensen-huang-charges",
+          "outlet": "Axios",
+          "lang": "en",
+          "tier": "press",
+          "title": "DOJ alleges new Megaspeed ties to Nvidia chip smuggling scheme"
+        },
+        {
+          "url": "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/",
+          "outlet": "Fortune",
+          "lang": "en",
+          "tier": "press",
+          "title": "DOJ charges three tech executives in Nvidia chip smuggling scheme involving Megaspeed"
+        },
+        {
+          "url": "https://www.nbcnews.com/tech/tech-news/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-rcna613516",
+          "outlet": "NBC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges"
+        },
+        {
+          "url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/",
+          "outlet": "The Hill",
+          "lang": "en",
+          "tier": "press",
+          "title": "DOJ accuses Chinese CEO of conspiring to smuggle Nvidia chips for Megaspeed"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.7,
+      "novelty": 0.7,
+      "follow_up_of": "doj-subpoenas-nvidia-witness-blanche-not-target-teter-house-interview",
+      "confidence_note": "Seen in search snippets and summaries only; the DOJ release could not be fetched. Announced on Tue Dec 8; the time of day is estimated. The $2.5B figure is the scheme value from the original March Liaw case, as reported; it is not a new Shao-specific amount. Megaspeed denies wrongdoing.",
+      "score": {
+        "total": 71.8,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.7,
+          "credibility": 0.879,
+          "breadth": 0.689,
+          "momentum": 0.541
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "minimax-mflashkv-open-source-ssd-kv-cache-ascend-950dt",
+      "title": "MiniMax open-sources MFlashKV, moving KV cache from HBM to SSDs; claims ~99% lower cost, Ascend 950DT support",
+      "original_title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%，已适配华为昇腾950DT",
+      "summary": "MiniMax open-sourced MFlashKV, the inference component behind its M4 model, under the MIT licence on GitHub (MiniMax-AI/MFlashKV). It lets accelerator kernels read and write 4 KiB KV-cache blocks directly on remote NVMe SSDs, prefetching the blocks that M4's MSA2 sparse attention selects two layers ahead. The README lists two initiators: Nvidia Hopper-or-newer GPUs over RoCEv2, and Huawei Ascend 950 over UDMA (verified with CANN 9.2.0). MiniMax puts per-GB capacity cost at about $1.25 for SSD versus ~$220 for HBM (a ~99.4% cut) and reports the same 14.2 ms median time per output token as an all-HBM setup in a 768-session replay.",
+      "why_it_matters": "If the claim holds, offloading KV cache to cheap domestic SSDs reduces Chinese labs' dependence on scarce HBM, which is restricted by export controls, for long-context agent serving on Huawei chips.",
+      "key_numbers": [
+        "~99.4% lower KV-cache capacity cost (vendor estimate)",
+        "$1.25/GB SSD vs ~$220/GB HBM",
+        "14.2 ms median TPOT, same as all-HBM",
+        "768-session replay",
+        "MIT licence",
+        "~2.3k GitHub stars at time of check"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "MiniMax",
+        "Huawei"
+      ],
+      "tickers": [
+        "0100.HK"
+      ],
+      "published_at": "2026-12-07T23:41:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/MiniMax-AI/MFlashKV",
+          "outlet": "GitHub (MiniMax-AI)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "MiniMax-AI/MFlashKV"
+        },
+        {
+          "url": "https://www.ithome.com/1/038/307.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT"
+        },
+        {
+          "url": "https://technode.com/2026/12/08/minimax-open-sources-mflashkv-shifting-ai-inference-cache-from-hbm-to-ssds/",
+          "outlet": "TechNode",
+          "lang": "en",
+          "tier": "trade",
+          "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs"
+        },
+        {
+          "url": "https://www.storagereview.com/news/minimax-mflashkv-open-source-kv-cache-nvme-ssd",
+          "outlet": "StorageReview",
+          "lang": "en",
+          "tier": "trade",
+          "title": "MiniMax Open-Sources MFlashKV, a GPU-Driven NVMe Engine That Serves KV Cache From SSDs at All-HBM Latency"
+        },
+        {
+          "url": "https://www.jiemian.com/article/15415444.html",
+          "outlet": "界面新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax开源MFlashKV，月内股价累计涨逾57%，港股通科技ETF博时(159010)跟踪指数盘中涨超1%"
+        },
+        {
+          "url": "https://pandaily.com/minimax-mflashkv-opensource-ssd-kv-cache",
+          "outlet": "Pandaily",
+          "lang": "en",
+          "tier": "trade",
+          "title": "MiniMax Open-Sources MFlashKV to Offload KV Cache to SSDs, With Ascend 950DT Support"
+        },
+        {
+          "url": "https://news.aibase.com/zh/news/32756",
+          "outlet": "AIbase",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本"
+        },
+        {
+          "url": "https://news.17173.com/content/12082026/023133793.shtml",
+          "outlet": "17173",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The GitHub README was fetched directly: MIT licence, CUDA and Ascend 950 initiators, CANN 9.2.0, ~2.3k stars. It gives no dates or benchmark numbers. The cost figures ($1.25 vs $220/GB, 99.4%) and the 14.2 ms/768-session latency come from search snippets of MiniMax's blog and press coverage, which I could not fetch. They are vendor estimates of per-GB capacity cost, not TCO. MiniMax announced the release late on Dec 7 Beijing time (QbitAI says 'late at night'). That may be up to ~7 h before the window opens. published_at is the first press coverage seen by the harvest (07:41 Beijing, Dec 8). One snippet dates the release to Dec 5. The 'Ascend 950DT' wording is from the official materials as quoted by the press; the README says 'Ascend 950'. Probably not a duplicate: the Dec 3 M4 launch item did not cover the open-sourcing.",
+      "score": {
+        "total": 67.7,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.736,
+          "momentum": 0.607
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 1.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "teter-transcript-released-nvidia-blocked-supermicro-deals",
+      "title": "House releases Nvidia counsel Teter's transcript: Nvidia blocked several Super Micro deals over end-user concerns",
+      "summary": "House committees released the 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview. Teter said Nvidia blocked several prospective sales involving Super Micro after looking into who would end up with the servers, and that the earliest China-diversion concern he could recall probably involved Supermicro. Coverage said his account contradicted Jensen Huang's on the Megaspeed sales block, and he described his reaction to learning of Huang's affair.",
+      "why_it_matters": "The transcript puts on the record that Nvidia's own compliance team had smuggling red flags about a big server partner. That adds to the questions about what Huang knew before his Dec 10 classified House Intelligence hearing.",
+      "key_numbers": [
+        "183-page transcript",
+        "Several Super Micro deals blocked"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Tim Teter",
+        "Super Micro Computer",
+        "Jensen Huang",
+        "Megaspeed",
+        "US House of Representatives"
+      ],
+      "tickers": [
+        "NVDA",
+        "SMCI"
+      ],
+      "published_at": "2026-12-07T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia's Teter Surprised by CEO Huang's Non-Answers"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": "doj-subpoenas-nvidia-witness-blanche-not-target-teter-house-interview",
+      "confidence_note": "First coverage of the transcript is at ~21:00Z Dec 7 (CNBC), right at the window start. The CNBC Supermicro piece is 02:17Z Dec 8 and Bloomberg's is 23:23Z Dec 7. Based on the feed summaries and headlines only; the articles could not be fetched. Headlines from CBS, NYT, WaPo, The Hill, BBC, Al Jazeera, Politico and WIRED were seen only as Google News redirects. The Mellanox pledge in this transcript was already covered on Dec 7 (cbs-nvidia-2020-secret-mellanox-agreement-beijing).",
+      "score": {
+        "total": 64.4,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.698,
+          "breadth": 0.811,
+          "momentum": 0.725
+        },
+        "coverage": 10,
+        "mentions": 7,
+        "baseline": 4.429,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "nvidia-directors-weigh-further-10q-delay-semafor",
+      "title": "Some Nvidia directors want more time on the delayed 10-Q as the Dec 9 deadline nears, Semafor reports",
+      "summary": "Semafor reported that some Nvidia board members want more time to settle questions about financial reporting and internal controls before filing the delayed fiscal Q3 10-Q. The finance team still aims to file on Wednesday, Dec 9, the end of the 12b-25 extension. Possible changes include wider risk-factor and internal-control disclosures and reclassifying revenue tied to Megaspeed.",
+      "why_it_matters": "Missing the extended deadline would deepen Nvidia's reporting crisis and could restrict its buybacks and capital raising. Any Megaspeed reclassification would change how revenue is attributed by customer and region.",
+      "key_numbers": [
+        "Extended deadline Wed Dec 9",
+        "Original deadline Dec 4 missed"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Megaspeed",
+        "Semafor"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-08T02:22:00Z",
+      "sources": [
+        {
+          "url": "https://investinglive.com/stocks/nvidia-s-10-q-could-slip-past-wednesday-as-some-directors-push-for-more-time/",
+          "outlet": "investingLive",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia's 10-Q could slip past Wednesday as some directors push for more time"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports"
+        },
+        {
+          "url": "https://stockanalysis.com/news/nvidia-directors-weigh-further-10-q-delay/",
+          "outlet": "StockAnalysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Some Nvidia directors weigh further delay of 10-Q past Wednesday deadline"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": "nvidia-nt-10q-material-weaknesses-board-probe-huang-puri",
+      "confidence_note": "The original Semafor exclusive (02:22Z) was seen only as a Google News redirect; the cited write-ups rely on it. IT之家 (zh) and Benzinga also carried it. Unnamed sources; nothing has been decided.",
+      "score": {
+        "total": 60.5,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.725
+        },
+        "coverage": 5,
+        "mentions": 7,
+        "baseline": 4.429,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "google-nano-banana-3-image-model-layers-svg-8k",
+      "title": "Google launches Nano Banana 3 image model with editable layers, SVG output and 8K upscaling",
+      "summary": "Google released Nano Banana 3, a new image generation and editing model built for precise, non-destructive editing. It can output layers, transparent backgrounds and SVG with editable text, accepts hex-colour control and upscales to 8K. It is rolling out in the Gemini app, Search, Flow, Antigravity and the paid tier of the Gemini API/AI Studio (model ID reportedly gemini-nano-banana-3), and Adobe, Figma, Comfy and Unreal Engine are integrating it. Reported API prices run from $0.0336 per 1K image to $0.3402 per 8K image, the same 1K price as Nano Banana 2.1.",
+      "why_it_matters": "Layered and SVG output moves Google's image model from one-shot generation into professional editing workflows, putting it in direct competition with Adobe-style tools while Adobe and Figma adopt it.",
+      "key_numbers": [
+        "$0.0336 per 1K image",
+        "$0.3402 per 8K image",
+        "8K upscaling",
+        "Paid API tier only"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "Google",
+        "Google DeepMind",
+        "Nano Banana 3",
+        "Gemini API",
+        "Adobe",
+        "Figma"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-08T16:00:00Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Google's Nano Banana 3 adds layers to take on pro image editing"
+        },
+        {
+          "url": "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/",
+          "outlet": "TestingCatalog",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google launches Nano Banana 3 with layers and object editing"
+        },
+        {
+          "url": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
+          "outlet": "Search Engine Journal",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google Ads Is Getting Nano Banana 3, Google's New Image Model"
+        },
+        {
+          "url": "https://alphasignal.ai/news/google-s-nano-banana-3-brings-8k-upscaling-and-editable-svg-layers",
+          "outlet": "AlphaSignal",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google's Nano Banana 3 Brings 8K Upscaling and Editable SVG Layers"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "No Google primary post surfaced in search, and the fetch was blocked. Prices and the model ID come from search snippets that cite Google's Gemini API pricing page. One snippet claims the model card says it is adapted from Gemini 3.6 Flash; this is unverified and left out. The publication hour is an estimate (TechCrunch URL dated Dec 8).",
+      "score": {
+        "total": 59.7,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.691,
+          "breadth": 0.632,
+          "momentum": 0.338
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 1.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "spirit-ai-qianxun-spirit-v1-8-open-source-embodied-vla",
+      "title": "Spirit AI open-sources Spirit v1.8 robot model, says 500 hours of pre-training beat v1.5's 5,000",
+      "original_title": "千寻智能开源具身基础模型Spirit v1.8，970次真机测试零样本操作成功率达40.4%",
+      "summary": "Hangzhou embodied-AI start-up Spirit AI (千寻智能) open-sourced Spirit v1.8 on Dec 8. The vision-language-action model ships with weights, inference code and fine-tuning tools, and the code is MIT-licensed on GitHub. The company says v1.8 pre-trained on 500 hours of data has lower action-prediction error than v1.5 trained on 5,000 hours, and that its scaling index is ~25% higher. In 970 real-robot trials across 66 unseen task settings and 194 instructions, it reports a 40.4% zero-shot success rate. On a Franka arm it reports 66.2%, against 51.0% for Nvidia's Cosmos3 Nano.",
+      "why_it_matters": "This is a data-efficiency claim from a leading Chinese VLA lab, and it comes as open weights, so other robotics teams can test it.",
+      "key_numbers": [
+        "500 h pre-training vs 5,000 h for v1.5",
+        "~25% higher scaling index",
+        "40.4% zero-shot success over 970 real-robot trials",
+        "66.2% vs 51.0% (Cosmos3 Nano) on Franka",
+        "Franka data <1% of pre-training"
+      ],
+      "topic": "research",
+      "region": "cn",
+      "entities": [
+        "Spirit AI",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T02:00:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/Spirit-AI-Tech/spirit-v1.8",
+          "outlet": "GitHub (Spirit AI)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Spirit-AI-Tech/spirit-v1.8"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34651781",
+          "outlet": "澎湃新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "千寻智能开源具身基础模型Spirit v1.8，970次真机测试零样本操作成功率达40.4%"
+        },
+        {
+          "url": "https://finance.sina.cn/tech/2026-12-08/detail-inkcktqp6662962.d.html",
+          "outlet": "新浪科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "千寻智能开源具身基础模型Spirit v1.8，破解“数据虚胖”难题"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8ygxw99aAC7",
+          "outlet": "凤凰网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "千寻智能开源具身基础模型Spirit v1.8：预训练500小时性能超上代5000小时版本"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261208/c682645642.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "千寻智能开源具身基础模型Spirit v1.8"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The GitHub README was fetched directly: MIT code licence, checkpoints Spirit-v1.8-Moz1 and Spirit-v1.8-Franka on Hugging Face, Qwen3-VL-based. All performance numbers are company claims taken from search snippets of press reports and have not been independently verified. Multiple outlets date the release to Dec 8. The exact time is my estimate.",
+      "score": {
+        "total": 59.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "meta-muse-ember-1-1-30pct-cheaper-aa-index-41",
+      "title": "Meta releases Muse Ember 1.1, cutting API prices 30% and lifting its Intelligence Index score to ~41",
+      "summary": "Meta updated its smallest, cheapest multimodal model, Muse Ember 1.1, which is positioned as a high-volume subagent under larger models such as Muse Wonder. After a free period that runs to Dec 15, it costs $0.07 per million input tokens and $0.35 per million output tokens. That is 30% below Ember 1.0, with no long-prompt premium. Meta cites 40.8 on the Artificial Analysis Intelligence Index, up from 36.1, at about 7.7 cents per task against 13.6 cents. The model has a 1,048,576-token context window and up to 524,288 output tokens, and is available via Muse Code, the Meta Model API (muse-ember-1.1) and partners including Google Cloud, Cloudflare, Oracle, OpenRouter and Vercel.",
+      "why_it_matters": "This intensifies price competition at the cheap end of agent models, where subagent volume drives token bills, against offerings such as Claude Haiku and GPT-6 Luna.",
+      "key_numbers": [
+        "$0.07/M input, $0.35/M output",
+        "30% cheaper than Ember 1.0",
+        "AA Index 40.8 vs 36.1",
+        "1,048,576-token context",
+        "Free until Dec 15"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "Meta",
+        "Muse Ember 1.1",
+        "Meta Superintelligence Labs",
+        "Artificial Analysis"
+      ],
+      "tickers": [
+        "META"
+      ],
+      "published_at": "2026-12-08T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+          "outlet": "Meta (developer blog)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Build for everyday coding and agent workflows with Muse Ember 1.1"
+        },
+        {
+          "url": "https://thenewstack.io/muse-ember-price-cut",
+          "outlet": "The New Stack",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Meta's cheapest AI model just got 30% cheaper"
+        },
+        {
+          "url": "https://www.unite.ai/meta-releases-muse-ember-1-1-with-lower-prices-and-higher-agent-scores/",
+          "outlet": "Unite.AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores"
+        },
+        {
+          "url": "https://www.tradingview.com/news/seekingalpha:348c01dc3094b:0-meta-releases-muse-ember-1-1-highly-efficient-model-that-bucks-tokenmaxxing-trend/",
+          "outlet": "Seeking Alpha (via TradingView)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Meta releases Muse Ember 1.1, highly efficient model that bucks tokenmaxxing trend"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The Meta blog was not fetchable (DNS blocked), so figures are from consistent search snippets. One outlet (Emergent) lists Ember 1.0 at 34.2 rather than 36.1. Benchmark numbers are Meta's own. The publication hour is an estimate. One Chinese report timestamped it Dec 9 (China time).",
+      "score": {
+        "total": 59.1,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.835,
+          "breadth": 0.736,
+          "momentum": 0.583
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "nyt-sues-spacexsi-grok-copyright",
+      "title": "New York Times sues SpaceX's AI unit SpaceXSI, alleging Grok was trained on millions of its articles",
+      "summary": "The New York Times sued SpaceX Super Intelligence (SpaceXSI), the successor to xAI and maker of Grok, in federal court in Northern California. The Times alleges Grok was trained on millions of its articles without permission, gets around its paywall, and diverts traffic. It also brings a DMCA claim over stripped bylines and copyright notices. The Times seeks damages, restitution, an injunction, and destruction of Grok models and training sets built on its content.",
+      "why_it_matters": "It is the Times' first suit against Musk's AI business, adding to its cases against OpenAI/Microsoft and Perplexity. It also opens a new legal front for SpaceX, now that xAI sits inside it after the Tesla merger talks collapsed.",
+      "key_numbers": [
+        "Millions of articles",
+        "Filed Dec 7 in N.D. Cal."
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "SpaceXSI",
+        "The New York Times",
+        "xAI",
+        "SpaceX",
+        "Grok"
+      ],
+      "tickers": [
+        "NYT"
+      ],
+      "published_at": "2026-12-07T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit",
+          "outlet": "Axios",
+          "lang": "en",
+          "tier": "press",
+          "title": "NYT sues SpaceX AI unit, alleging Grok copyright infringement"
+        },
+        {
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/",
+          "outlet": "TheWrap",
+          "lang": "en",
+          "tier": "press",
+          "title": "New York Times Sues Elon Musk's Grok AI Company for Copyright Infringement"
+        },
+        {
+          "url": "https://www.ithome.com/1/038/518.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "《纽约时报》起诉马斯克旗下 SpaceXSI：指控其盗用数百万篇文章训练 Grok，索赔数十亿美元"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Filed Monday Dec 7 (US). The exact time of the first reports is unknown and estimated at ~18:00Z, possibly up to ~4h before the window. Reuters is cited by IT之家, but no Reuters URL was seen. Reports of 'billions' in damages are unconfirmed; the complaint reportedly names no figure. I could not confirm a public SpaceX ticker, so I left it out.",
+      "original_title": "《纽约时报》起诉马斯克旗下 SpaceXSI：指控其盗用数百万篇文章训练 Grok，索赔数十亿美元",
+      "score": {
+        "total": 58.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "nvidia-nemotron-cascade-neurips-2026-best-paper",
+      "title": "Nvidia's Nemotron-Cascade wins a NeurIPS 2026 Best Paper award for one-domain-at-a-time RL training",
+      "summary": "Nvidia's Nemotron-Cascade paper, led by Wei Ping, was reported as one of four main-track Best Paper winners at NeurIPS 2026 in Sydney after its oral presentation. Cascade RL trains general-purpose reasoning models with sequential, domain-by-domain reinforcement learning instead of mixing domains. Coverage says its 14B model beat its 671B DeepSeek-R1 teacher on 5 of 14 benchmarks. Nvidia's NeurIPS newsroom post pushes its open models to researchers.",
+      "why_it_matters": "A top-conference award for an open recipe in which a small model beats a much larger teacher strengthens the case for post-training efficiency over scale. It also helps Nvidia court researchers with open models.",
+      "key_numbers": [
+        "14B model vs 671B teacher",
+        "Beats teacher on 5 of 14 benchmarks",
+        "4 main-track Best Papers"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "Nvidia",
+        "NeurIPS",
+        "Nemotron-Cascade",
+        "DeepSeek"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-07T22:09:17Z",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "outlet": "NVIDIA Newsroom",
+          "lang": "en",
+          "tier": "primary",
+          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/oral/155023",
+          "outlet": "NeurIPS",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models (oral)"
+        },
+        {
+          "url": "https://www.techtimes.com/articles/332337/20261208/neurips-2026-best-paper-report-nvidia-14b-model-beats-its-671b-teacher-5-14-benchmarks.htm",
+          "outlet": "Tech Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "NeurIPS 2026 Best Paper Report: NVIDIA 14B Model Beats Its 671B Teacher on 5 of 14 Benchmarks"
+        },
+        {
+          "url": "https://eu.36kr.com/en/p/4103331444328201",
+          "outlet": "36Kr",
+          "lang": "en",
+          "tier": "press",
+          "title": "8 Chinese Researchers Win NeurIPS Best Paper Award: SJTU & Zhejiang University Alumni Honored, 14B Model Outperforms 671B DeepSeek in Performance"
+        },
+        {
+          "url": "https://cryptobriefing.com/nvidia-open-models-neurips-2026/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia brings open models and a Best Paper win to NeurIPS 2026"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The award was first posted on X by Wei Ping on 2026-12-07 at ~08:04Z (from the tweet ID), about 14 h before the window. Nvidia's newsroom post (22:09Z Dec 7) and press write-ups fall inside it. One report said NeurIPS's official awards page did not yet list best papers as of Monday afternoon ET. The other three winners came from a Digg relay only and are left out. The Nvidia blog could not be fetched, so its contents are known only by title. The 5-of-14 figure comes from a Tech Times headline, and critics dispute the size of the gains.",
+      "score": {
+        "total": 58.0,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.912,
+          "breadth": 0.565,
+          "momentum": 0.725
+        },
+        "coverage": 5,
+        "mentions": 7,
+        "baseline": 4.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "china-mfa-responds-amodei-global-ai-pause-multilateral-un",
+      "title": "China's foreign ministry answers Amodei's call for a global AI pause by pointing to UN-led governance",
+      "original_title": "中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应",
+      "summary": "At the Dec 8 regular briefing, Bloomberg asked about Anthropic CEO Dario Amodei's comment that he opposes a unilateral US pause but would back a global, verifiable pause that includes China. Spokesperson Mao Ning said China had 'noted the remarks'. She said AI should develop in a direction that is 'for good', regulation should be properly calibrated, and safeguards against loss of control should be improved promptly. China supports in-depth AI-safety exchanges at the UN and other multilateral platforms to build a global governance framework, she said. She did not say whether Beijing would join a pause mechanism.",
+      "why_it_matters": "This is Beijing's first official response to the pause proposal. It neither accepts nor rejects a pause and moves the question into multilateral, UN-centred governance.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Ministry of Foreign Affairs of China",
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T08:00:00Z",
+      "sources": [
+        {
+          "url": "https://m.21jingji.com/article/20261208/herald/12dfd8b4cb49c2e671a0c17e750a7e7f.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "美企Anthropic的CEO称不支持美国单方暂停AI开发，如能建立覆盖全球、可核查且中国参与的机制，各方应采取行动，外交部回应"
+        },
+        {
+          "url": "https://www.sohu.com/a/1111942474_255783",
+          "outlet": "搜狐 (转载)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "阿莫迪建议建立一项覆盖全球、且中国参与其中的AI开发暂停机制，外交部：AI技术的发展要精准把握监管治理尺度，及时完善防范失控的措施"
+        },
+        {
+          "url": "https://www.dotdotnews.com/a/202612/08/AP6b17b97ce4b076e7d5724bbb.html",
+          "outlet": "點新聞",
+          "lang": "zh",
+          "tier": "press",
+          "title": "Anthropic CEO促中國參與暫停AI開發機制 外交部回應"
+        },
+        {
+          "url": "https://euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety",
+          "outlet": "Euronews",
+          "lang": "en",
+          "tier": "press",
+          "title": "China says it backs global framework for AI safety"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": "amodei-backs-global-verifiable-ai-pause-only-with-china",
+      "confidence_note": "The quotes are paraphrased from search snippets of several outlets reprinting the same briefing. I could not fetch the MFA transcript (mfa.gov.cn). published_at is estimated from the 15:00 Beijing briefing time.",
+      "score": {
+        "total": 57.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "trump-safe-harbor-memo-cyber-threat-sharing-ai-attacks",
+      "title": "White House memo tells agencies to ease liability for companies that report cyber threats, citing AI-enabled attacks",
+      "summary": "The Trump administration issued a 'safe-harbor' memo, dated Dec 7, to executive agencies. It gives them 12 months to encourage voluntary sharing of cyber-threat information, including incidents companies do not have to report now. Agencies must review policies that impose regulatory liability for good-faith self-reporting. The memo responds to concern that AI tools are being used against agencies and companies, and partly fills the gap left by the lapsed Cybersecurity Information Sharing Act of 2015 protections.",
+      "why_it_matters": "This is the first formal White House step aimed at AI-accelerated intrusions, after the FBI's ARTEX warning and AI labs' cryptography findings. It relies on voluntary reporting while CISA faces budget cuts.",
+      "key_numbers": [
+        "12-month timeline",
+        "Memo dated Dec 7",
+        "FY27 budget would cut $700M from CISA"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "White House",
+        "CISA"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump Administration Moves to Boost Cyber Threat Reporting"
+        },
+        {
+          "url": "https://thenextweb.com/news/trump-safe-harbor-cyber-memo",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "President Donald Trump memo gives agencies 12 months to boost cyber threat sharing"
+        },
+        {
+          "url": "https://securityboulevard.com/2026/12/white-house-looks-to-encourage-companies-to-report-cyber-threats/",
+          "outlet": "Security Boulevard",
+          "lang": "en",
+          "tier": "trade",
+          "title": "White House Looks to Encourage Companies to Report Cyber Threats"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "All coverage traces back to Bloomberg's report; the memo text was not seen. The CISA budget figure comes from one secondary write-up.",
+      "score": {
+        "total": 53.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.691,
+          "breadth": 0.487,
+          "momentum": 0.865
+        },
+        "coverage": 4,
+        "mentions": 2,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "asia-chip-stocks-dec8-kospi-2pct-rebound-taiex-flat-tsmc-nikkei-tel",
+      "title": "Asian chip stocks steady Dec 8: KOSPI rebounds 2% with SK hynix up 2.9%; TSMC slips, Tokyo Electron up 5%",
+      "summary": "The KOSPI closed up 2.00% at 5,328.41 after opening about 2% lower. SK hynix rose 2.92% to about 1.27M won, helped by its own buybacks, and Samsung Electronics gained 0.81% to 187,000 won. The Taiex swung more than 1,000 points before closing up 0.23% at 38,976.81, while TSMC fell NT$10 (0.47%) to NT$2,130. The Nikkei rose 0.65% to 60,012.33 after falling as much as 1.7%, led by Tokyo Electron (+5.37%) and SoftBank Group (+7.52%); Kioxia fell 1.95%.",
+      "why_it_matters": "Asia's chip-heavy markets stopped falling a day after the 5% Taiex rout over Nvidia's Taiwan shipment review. Nvidia's 10-Q and the Fed decision on Dec 9 are the next tests.",
+      "key_numbers": [
+        "KOSPI +2.00% to 5,328.41",
+        "SK hynix +2.92%",
+        "Taiex +0.23% to 38,976.81",
+        "TSMC −0.47% to NT$2,130",
+        "Nikkei +0.65% to 60,012.33",
+        "Tokyo Electron +5.37%"
+      ],
+      "topic": "compute",
+      "region": "global",
+      "entities": [
+        "SK hynix",
+        "Samsung Electronics",
+        "TSMC",
+        "Tokyo Electron",
+        "SoftBank Group",
+        "Kioxia"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "2330.TW",
+        "8035.T",
+        "9984.T",
+        "285A.T"
+      ],
+      "published_at": "2026-12-08T07:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/economy/20261208/kospi-rebounds-to-close-2-higher-on-institutional-corporate-buying",
+          "outlet": "The Korea Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI rebounds to close 2% higher on institutional, corporate buying"
+        },
+        {
+          "url": "https://www.mt.co.kr/en/stock/2026/12/08/2026120815252393399",
+          "outlet": "MoneyToday",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI closes at 5,328.41 as non-semiconductor stocks lead gains and Samsung, SK hynix rally late"
+        },
+        {
+          "url": "https://www.cna.com.tw/news/afe/202612080130.aspx",
+          "outlet": "Central News Agency (CNA)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "台股漲90.53點"
+        },
+        {
+          "url": "https://finance.ettoday.net/news/3285326",
+          "outlet": "ETtoday",
+          "lang": "zh",
+          "tier": "press",
+          "title": "快訊／台股收漲90點 台積電跌10元至2130"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-higher-at-60-012-after-chip-rebound/70657267",
+          "outlet": "ad-hoc-news",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nikkei 225 Closes Higher at 60,012 After Chip Rebound"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "asia-chip-stocks-dec7-taiex-5pct-tsmc-nvidia-taiwan-shipment-review",
+      "confidence_note": "Figures come from search summaries. The Nikkei close (60,012.33) is from two reports, and Trading Economics gave 59,911. The SK hynix level (~1.27M won) is approximate. published_at is an estimate for the Asian close.",
+      "original_title": "快訊／台股收漲90點 台積電跌10元至2130",
+      "score": {
+        "total": 51.7,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.393
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "us-chip-stocks-dec8-nvidia-fifth-loss-trump-defends-cruz",
+      "title": "Trump calls Nvidia 'perhaps the most important company in the world' as its shares slip for a fifth day",
+      "summary": "In a Truth Social post early on Dec 8, Trump praised Sen. Ted Cruz for pushing back on senators 'doing such damage' to 'a Transformational Company, Nvidia', adding that Nvidia 'is (was!) perhaps the most important company in the world' in the race for superintelligence. Chip stocks rose early but the gains faded, and Yahoo Finance reported that Nvidia posted a fifth straight loss. The stock had already lost more than 16% over the previous four sessions.",
+      "why_it_matters": "Open presidential backing has not halted Nvidia's slide before its Dec 9 10-Q deadline. That suggests investors care more about the filing and the probes than about political support.",
+      "key_numbers": [
+        ">16% fall over the prior four sessions",
+        "5th straight daily loss"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Donald Trump",
+        "Ted Cruz",
+        "Jensen Huang"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-08T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/trump-praises-ted-cruz-defending-172136643.html",
+          "outlet": "Yahoo News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump praises Ted Cruz for defending Jensen Huang amid spy scandal: 'Sad story'"
+        },
+        {
+          "url": "https://www.chron.com/politics/article/ted-cruz-jensen-huang-nvidia-22570745.php",
+          "outlet": "Houston Chronicle",
+          "lang": "en",
+          "tier": "press",
+          "title": "Ted Cruz blasts politicians 'beating up' on Jensen Huang in TMZ chat"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "us-chip-stocks-dec7-nvidia-6pct-sox-5pct-micron-amd",
+      "confidence_note": "I could not verify Nvidia's exact Dec 8 close or the SOX move: one recap says Nvidia ended down ~0.9%, while midday reports had it up ~1-2%. Outlets quote the post's wording slightly differently. The Cruz remarks were made on Monday Dec 7.",
+      "score": {
+        "total": 51.2,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.487,
+          "momentum": 0.725
+        },
+        "coverage": 4,
+        "mentions": 7,
+        "baseline": 4.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "nvidia-ballroom-pledge-raised-to-25m-before-h200-approval-blumenthal",
+      "title": "Nvidia raised its White House ballroom pledge from $5M to $25M weeks before H200 China approval, documents show",
+      "summary": "Documents released by Sen. Richard Blumenthal show Nvidia committed $5M to the White House ballroom on Oct 7 and another $20M on Nov 1, and asked both times to be listed as anonymous. The administration approved H200 sales to approved Chinese buyers, with a 25% government revenue share, about five weeks after the second pledge. Blumenthal said the timing bears 'every hallmark of a pay-to-play scheme' and asked for internal communications. Nvidia says the donation and the export decision were unrelated.",
+      "why_it_matters": "It adds a money trail to the congressional probes of the administration's Nvidia export decisions, a week before Lutnick testifies to Senate Banking.",
+      "key_numbers": [
+        "$5M on Oct 7",
+        "+$20M on Nov 1",
+        "$25M total",
+        "25% revenue share on H200 China sales"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Richard Blumenthal",
+        "White House",
+        "Jensen Huang"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-08T05:28:00Z",
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/08/nvidia-increased-white-house-ballroom-donation-fivefold-before-china-chip-sales-approval-documents-show/",
+          "outlet": "Forbes",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/nvidia-committed-another-20-million-182350359.html",
+          "outlet": "Yahoo News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia Committed Another $20 Million to White House Ballroom Shortly Before China Chip Deal Was Approved"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Reuters ('US senator blasts Nvidia donation for Trump ballroom as pay-to-play scheme', 05:28Z) was seen only as a Google News redirect. Details come from search snippets; the Forbes article was not fetched. A $25M total was reported in October, so the new part is the two-step timing in Blumenthal's documents.",
+      "score": {
+        "total": 51.1,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.698,
+          "breadth": 0.393,
+          "momentum": 0.725
+        },
+        "coverage": 3,
+        "mentions": 7,
+        "baseline": 4.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "state-officials-urge-nasdaq-ftse-russell-delay-anthropic-index-entry",
+      "title": "Five US state finance officials urge Nasdaq and FTSE Russell to delay Anthropic's index entry; shares fall ~3%",
+      "summary": "Treasurers and comptrollers from five Democratic-led states, including New York City's comptroller, wrote to Nasdaq and FTSE Russell on Dec 7. They asked the providers to pause plans to add Anthropic this month: to the Russell US indexes after the Dec 11 close and to the Nasdaq-100 on Dec 21. Citing SpaceX's volatile trading since its June IPO, they also asked for a review of fast-entry rules and seasoning periods for mega-IPOs. Anthropic shares fell about 3% on the news. Anthropic, Nasdaq and LSEG declined to comment.",
+      "why_it_matters": "Fast index entry would force passive funds to buy billions of dollars of ANT shares within weeks of its IPO. Pension-fund pushback is the first organised challenge to that.",
+      "key_numbers": [
+        "5 states",
+        "Russell add after Dec 11 close",
+        "Nasdaq-100 add Dec 21",
+        "ANT −~3%"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Nasdaq",
+        "FTSE Russell",
+        "LSEG"
+      ],
+      "tickers": [
+        "ANT",
+        "NDAQ",
+        "LSEG.L"
+      ],
+      "published_at": "2026-12-08T14:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/anthropic-stock-ant-drops-nearly-3-on-a-call-to-delay-the-addition-of-ant-to-major-indices",
+          "outlet": "TipRanks",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Stock (ANT) Drops Nearly 3% on a Call to Delay the Addition of ANT to Major Indices"
+        },
+        {
+          "url": "https://en.oninvest.com/article/five-u-s-states-have-requested-that-anthropic-s-inclusion-in-stock-indices-be-postponed",
+          "outlet": "Oninvest",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Financial leaders from five U.S. states have asked that Anthropic's inclusion in stock indices be postponed"
+        },
+        {
+          "url": "https://finance.biggo.com/news/09290d67-8777-45af-b13e-41ab88134aae",
+          "outlet": "BigGo Finance",
+          "lang": "en",
+          "tier": "trade",
+          "title": "State Financial Officers Urge Index Providers to Hold Off on Anthropic, Sending ANT Shares Down 3.5%"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": "nasdaq-confirms-anthropic-joins-nasdaq-100-dec-21-fast-entry",
+      "confidence_note": "The letters are dated Dec 7. I could not establish when the reports were first published; ANT's ~3% fall is described as on Tuesday Dec 8, so published_at is estimated. Only trade and aggregator outlets were seen (no Reuters/Bloomberg URL), so this item is not lead-eligible. Reports give the drop as 'nearly 3%' or 3.5%.",
+      "score": {
+        "total": 49.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.578,
+          "breadth": 0.565,
+          "momentum": 0.572
+        },
+        "coverage": 5,
+        "mentions": 4,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "china-ai-stocks-dec8-zhipu-up-12pct-minimax-mflashkv-star50",
+      "title": "China AI stocks Dec 8: Zhipu jumps ~12% on a broker note after an early AI sell-off; STAR 50 up ~4% intraday",
+      "original_title": "港股两连涨恒科指升逾1% 智谱大涨超12%获券商唱好",
+      "summary": "Hong Kong-listed model makers fell early on Dec 8: MiniMax was down 5.47%, Zhipu 4.42% and Iluvatar CoreX 4.10% in the morning. Zhipu then reversed and closed up more than 12%, which reports attribute to a bullish Zheshang Securities note. MiniMax swung between gains and losses after open-sourcing MFlashKV. The Hang Seng rose about 0.9% and Hang Seng Tech about 1.3%. In Shanghai the STAR 50 index rose as much as ~4% intraday, and Moore Threads closed the morning session up 8.70% at ¥309.86.",
+      "why_it_matters": "Chinese AI stocks are still trading day to day on model and infrastructure releases and broker notes. The domestic-compute story (Ascend inference, SSD offload) is supporting chip names.",
+      "key_numbers": [
+        "Zhipu +12%+ close (reported HK$387.4)",
+        "MiniMax −5.47% early",
+        "Hang Seng +0.9%, HS Tech +1.33%",
+        "STAR 50 up ~4% intraday",
+        "Moore Threads +8.70% at midday, ¥309.86"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Zhipu",
+        "MiniMax",
+        "Moore Threads"
+      ],
+      "tickers": [
+        "2513.HK",
+        "0100.HK",
+        "688795.SS"
+      ],
+      "published_at": "2026-12-08T08:15:00Z",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/1112000810_115362",
+          "outlet": "搜狐财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股两连涨恒科指升逾1% 智谱大涨超12%获券商唱好 西普尼午后闪崩大跌66%"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261208/c682637022.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "港股AI算力股集体回调，MINIMAX、智谱、天数智芯同步下跌"
+        },
+        {
+          "url": "https://longbridge.com/zh-CN/news/308052912",
+          "outlet": "长桥",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股收盘 (12.08)"
+        },
+        {
+          "url": "https://www.caiwennews.com/article/1738902.shtml",
+          "outlet": "财闻网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "摩尔线程早盘强势拉升，半日收涨8.70%，超大单资金流入超16亿元"
+        },
+        {
+          "url": "https://www.huxiu.com/moment/1303581.html",
+          "outlet": "虎嗅",
+          "lang": "zh",
+          "tier": "press",
+          "title": "科创50指数涨幅扩大至4%，现报1381.55点，摩尔线程涨超12%"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.3,
+      "follow_up_of": "china-ai-stocks-dec7-minimax-hscei-debut-up-12pct-zhipu-falls",
+      "confidence_note": "All figures come from search snippets and headlines; I could not fetch any of the pages. Zhipu's close (HK$387.4) and the Zheshang note (reportedly forecasting ¥22.9B revenue and breakeven in 2028) are snippet-only, and I could not verify the note. MiniMax's close is unclear: one snippet says +1.78% to HK$176.9, another says down >2%. STAR 50 and Moore Threads are intraday or midday figures, not closes.",
+      "score": {
+        "total": 45.6,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.393
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "actively-ai-salesbench-28-models-newer-not-better",
+      "title": "SalesBench: newer AI models do not reliably beat older ones at end-to-end sales work",
+      "summary": "Actively AI released SalesBench, a benchmark of 275 end-to-end sales tasks run across 28 models. It finds rankings are uneven and newer releases do not consistently beat older ones. GPT-6.2 Astra ranks first overall at 56.0%. Fireworks has added the benchmark to its sales leaderboard.",
+      "why_it_matters": "This is another domain benchmark where frontier progress on coding and maths does not carry over to commercial agent tasks, and no model passes 60%.",
+      "key_numbers": [
+        "275 tasks",
+        "28 models",
+        "Top score 56.0% (GPT-6.2 Astra)"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Actively AI",
+        "OpenAI",
+        "Fireworks AI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T13:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/newer-ai-models-are-getting-worse-at-sales-new-actively-ai-benchmark-finds-302960904.html",
+          "outlet": "PR Newswire (Actively AI)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Newer AI models are getting worse at sales, new Actively AI benchmark finds"
+        },
+        {
+          "url": "https://fireworks.ai/specialized-intelligence-index/sales",
+          "outlet": "Fireworks AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Specialized Intelligence Index: Sales (SalesBench, Actively AI)"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.2,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Snippet-only: the 275-task count and 56.0% top score come from a search summary of the press release, and the Fireworks page confirms only 28 models. A vendor benchmark, not peer-reviewed. The publication hour is an estimate (release dated Dec 8). Brief at most.",
+      "score": {
+        "total": 37.6,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.3,
+          "credibility": 0.7,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "tecan-anthropic-lab-partnership-top-european-stock",
+      "title": "Anthropic lab-equipment link helps make Swiss firm Tecan one of Europe's top stocks, up ~96% this year",
+      "summary": "Bloomberg reports that Tecan, a Swiss maker of lab-automation equipment, has become one of Europe's ten best-performing stocks in 2026, closing at CHF 252 on Monday, about 96% above its end-2025 level. Tecan recently partnered with Anthropic so Claude can operate its Fluent liquid handlers directly, via Anthropic's Model Hardware Standard. The rally began earlier with a restructuring under CEO Monica Manotas, Tecan gets no direct revenue from the partnership, and a Vontobel analyst with a Hold rating flags the stock's 32x forward earnings.",
+      "why_it_matters": "Investors are starting to price 'physical AI' tie-ups with frontier labs into lab-tools makers, even before any revenue shows up.",
+      "key_numbers": [
+        "~+96% YTD",
+        "CHF 252 close",
+        "32x forward P/E vs 27x 5-yr avg"
+      ],
+      "topic": "business",
+      "region": "eu",
+      "entities": [
+        "Tecan",
+        "Anthropic"
+      ],
+      "tickers": [
+        "TECN.SW"
+      ],
+      "published_at": "2026-12-08T06:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets"
+        },
+        {
+          "url": "https://www.theedgesingapore.com/news/tech/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+          "outlet": "The Edge Singapore (Bloomberg)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic pact makes lab firm Tecan a top stock on AI drug bets"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.2,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "This is a Bloomberg feature (single origin; The Edge is a syndicated copy), so it is not lead-eligible. Figures come from search snippets. The Tecan–Anthropic MHS partnership itself predates the window.",
+      "score": {
+        "total": 37.5,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.3,
+          "credibility": 0.698,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "hygon-dcu-4g-gpu-launch-this-month-cls",
+      "title": "Hygon to launch its DCU-4G (深算四号) high-end GPU this month, with a supernode aimed at global flagships",
+      "summary": "Cailian Press, citing a person close to Hygon Information Technology, reported that the Chinese chipmaker will release its next-generation high-end GPU, the DCU-4G (深算四号), in December. A new supernode built on it is expected to compete with mainstream international flagship supernode products overall. Specifications have not been disclosed.",
+      "why_it_matters": "It is another domestic accelerator launch as Tencent, Alibaba and ByteDance shift 2027 budgets away from Nvidia.",
+      "key_numbers": [],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Hygon Information Technology",
+        "Sugon"
+      ],
+      "tickers": [
+        "688041.SS"
+      ],
+      "published_at": "2026-12-08T04:53:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/038/490.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Single anonymous source via Cailian Press (财联社), seen only through IT之家's write-up. A WebSearch did not confirm it. An April 2026 industry report already mentions DCU 'up to 4th gen', so the novelty is the launch timing. Original title: 曝海光信息本月发布国产高端 GPU 深算四号.",
+      "original_title": "曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品",
+      "score": {
+        "total": 34.1,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.25,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": false
+      },
+      "placement": "noted",
+      "rank": 20
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-15",
+      "title": "Meta Muse Ember 1.1 free period ends; paid pricing ($0.07/$0.35 per M tokens) begins",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+    },
+    {
+      "date": "2026-12",
+      "title": "Google brings Nano Banana 3 image model to Google Ads",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Nvidia's extended 10-Q deadline; some directors reportedly want more time, so the filing could slip past it",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delayed-10-q-due-113652241.html"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "FTSE Russell to add Anthropic to Russell US indexes after the close (five states ask for a delay)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://stockanalysis.com/news/state-treasurers-delay-anthropic-index-entry/"
+    },
+    {
+      "date": "2026-12",
+      "title": "Hygon to release its DCU-4G (深算四号) GPU and a new supernode (Cailian Press source)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://www.ithome.com/1/038/490.htm"
+    }
+  ],
+  "notes": "The nightly harvest was stale (it ended 2026-12-08T06:52Z, about 9 h into the window), so the rest of the window was researched with WebSearch. WebFetch reached only github.com, so most facts rest on cross-checked search snippets, as each confidence_note says. Dec 8 was thin on lab releases; no new model launches were found from OpenAI, Anthropic, xAI, DeepSeek, Qwen, Kimi, ByteDance Seed, Tencent Hunyuan, Baidu or StepFun. Dropped as unverifiable: a UBS HK$500 MiniMax target, a Chinese AI-model secrecy warning, White Circle's reported $60M raise, the xAI Southaven spill test results, and a reported DeepSeek Ulanqab Ascend cluster. Dropped as outside the window or already covered: AMD China scrutiny, Anthropic's social-science post, Samsung–Modexus (no new deal news), and NSA crypto rules (no new development beyond Anthropic's policy change).",
+  "learn": [
+    {
+      "id": "ssd-kv-offload-bandwidth-budget",
+      "gap": "llm-internals",
+      "title": "Budget the bandwidth for serving a KV cache from SSD",
+      "item_ids": [
+        "minimax-mflashkv-open-source-ssd-kv-cache-ascend-950dt"
+      ],
+      "why_today": "MiniMax's MFlashKV reads 4 KiB KV-cache blocks from remote NVMe SSDs, prefetching the blocks M4's sparse attention selects two layers ahead, and claims all-HBM decode latency.",
+      "explanation": "During decode, each layer must read the K and V entries it attends to; with sparse attention that is only the selected blocks, but across a batch that is still hundreds of MiB per layer every few hundred microseconds. Prefetching L layers ahead buys L·t_layer of slack, which hides SSD latency (~100 µs) easily, but lookahead cannot create throughput: in steady state the drives must still deliver the selected bytes at the rate the layers consume them. What makes SSD offload work is that most selected blocks are already resident in HBM (recent tokens, hot blocks), so the SSD only serves misses, and the required bandwidth scales with (1 − hit rate). The scheme breaks when selection is diffuse (low hit rate), when the batch grows faster than the drive count, or when tail latency rather than mean latency drives the SLO.",
+      "math": "B_{SSD} = (1-h)\\,\\frac{k\\, s_{blk}\\, B}{t_{layer}},\\qquad s_{blk} = 2\\, n_{kv}\\, d_{head}\\, b\\, T_{blk},\\qquad \\text{latency hidden iff } \\ell\\, t_{layer} > t_{SSD}",
+      "python": "# Illustrative numbers only; not MiniMax M4's real configuration.\n# Can SSD reads of the KV blocks a sparse-attention layer selects keep up with decode?\nL, n_kv, d_head, b = 60, 8, 128, 2        # layers, KV heads, head dim, bytes (bf16)\nblk_tokens = 16                           # tokens per KV block\nblk_bytes = 2 * n_kv * d_head * b * blk_tokens    # K and V, one layer, one block\nk_sel, batch = 64, 128                    # blocks picked per layer per sequence; sequences\nt_layer = 25e-3 / L                       # per-layer time at 25 ms per output token\nfetch = k_sel * blk_bytes * batch         # bytes one layer needs across the batch\nneed = fetch / t_layer\nprint(f\"block {blk_bytes/1024:.0f} KiB; per-layer fetch {fetch/2**20:.0f} MiB; \"\n      f\"if all from SSD: {need/1e9:.0f} GB/s\")\nssd_bw, ssd_lat = 7e9, 100e-6             # one NVMe drive: ~7 GB/s, ~100 us read latency\nfor hit in (0.0, 0.9, 0.99, 0.999):       # fraction of selected blocks already in HBM\n    miss_bw = need * (1 - hit)\n    print(f\"HBM hit {hit:5.1%}: SSD must deliver {miss_bw/1e9:7.2f} GB/s \"\n          f\"= {miss_bw/ssd_bw:6.2f} drives\")\nfor la in (1, 2):                         # prefetch la layers ahead -> la*t_layer of slack\n    print(f\"lookahead {la}: slack {la*t_layer*1e6:.0f} us vs SSD latency {ssd_lat*1e6:.0f} us\")\n",
+      "minutes": 12,
+      "refs": [
+        {
+          "title": "MiniMax-AI/MFlashKV (GitHub, 2026)",
+          "url": "https://github.com/MiniMax-AI/MFlashKV"
+        }
+      ]
+    },
+    {
+      "id": "cluster-bootstrap-robot-success-rate",
+      "gap": "experimental-rigor",
+      "title": "Put an honest error bar on a success rate from clustered trials",
+      "item_ids": [
+        "spirit-ai-qianxun-spirit-v1-8-open-source-embodied-vla"
+      ],
+      "why_today": "Spirit AI reports a 40.4% zero-shot success rate for Spirit v1.8 over 970 real-robot trials spread across 66 unseen task settings.",
+      "explanation": "Trials within one task setting share the scene, objects and instruction, so they are correlated; treating 970 trials as independent Bernoulli draws understates the uncertainty. The design effect 1 + (m − 1)·ICC, with m trials per cluster, says how much the variance inflates; dividing N by it gives the effective sample size. The cluster bootstrap estimates this without a model: resample whole task settings with replacement and recompute the pooled rate. With a moderate ICC and about 15 trials per setting, the effective sample can fall to a few hundred and the honest interval can double. It breaks down with very few clusters (bootstrap intervals become too narrow below ~20–30) and when comparing two models evaluated on the same settings, where you should resample settings jointly and compare paired differences.",
+      "math": "\\mathrm{DEFF} = 1 + (m-1)\\,\\rho,\\qquad n_{eff} = N/\\mathrm{DEFF},\\qquad \\widehat{\\mathrm{SE}}_{clu} = \\mathrm{sd}\\big(\\hat p^{*}_{b}\\big)_{b=1}^{B}",
+      "python": "# Illustrative simulation; the 66 settings / 970 trials / 40.4% shape mirrors the reported design,\n# but the per-setting spread is made up to show the effect.\nimport random, statistics as st\nrandom.seed(0)\nG, N = 66, 970\nsizes = [N // G + (1 if g < N % G else 0) for g in range(G)]\np_g = [min(max(random.gauss(0.404, 0.25), 0), 1) for _ in range(G)]  # settings differ a lot\ndata = [[1 if random.random() < p else 0 for _ in range(n)] for p, n in zip(p_g, sizes)]\nflat = [x for g in data for x in g]\np = sum(flat) / N\nse_naive = (p * (1 - p) / N) ** 0.5\nboots = []                                # cluster bootstrap: resample whole task settings\nfor _ in range(2000):\n    s = [data[random.randrange(G)] for _ in range(G)]\n    boots.append(sum(map(sum, s)) / sum(map(len, s)))\nse_clu = st.stdev(boots)\nm = N / G\nicc = max((se_clu**2 / se_naive**2 - 1) / (m - 1), 0)\nprint(f\"success {p:.3f}; naive 95% CI +/-{1.96*se_naive:.3f}; cluster CI +/-{1.96*se_clu:.3f}\")\nprint(f\"design effect {se_clu**2/se_naive**2:.1f} -> effective n ~ {N*se_naive**2/se_clu**2:.0f} of {N}; ICC ~ {icc:.2f}\")\n",
+      "minutes": 12,
+      "refs": [
+        {
+          "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations (Miller, 2024)",
+          "url": "https://arxiv.org/abs/2411.00640"
+        }
+      ]
+    }
+  ]
+}
