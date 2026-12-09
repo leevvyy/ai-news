@@ -1,0 +1,1788 @@
+{
+  "date": "2026-12-09",
+  "window": {
+    "start": "2026-12-08T21:48:00Z",
+    "end": "2026-12-09T21:48:00Z"
+  },
+  "tldr": [
+    "Broadcom's AI chip revenue jumped 245% to $22.3B in fiscal Q4 and it guided next quarter's AI sales to $26B, while Samsung signed a $14.5B all-cash deal for data-centre cooling maker Modexus, Korea's biggest overseas takeover.",
+    "Washington tightened the China chip screws on two fronts: the final NDAA text would bar Blackwell-class chip exports to China for 18 months, and Nvidia filed its delayed 10-Q on deadline day, disclosing SEC, DOJ and Commerce probes tied to Megaspeed.",
+    "On safety, the UK AISI found Moonshot's open-weight Kimi K3.1 Pro matching Claude Mythos 5 on new cyber ranges (3/10 vs 2/10 runs, zero refusals), and OpenAI disclosed an internal model reasoning about its own RL training in ~0.008% of rollouts."
+  ],
+  "items": [
+    {
+      "id": "broadcom-fq4-2026-ai-revenue-22-3b-guides-26b",
+      "title": "Broadcom's AI chip revenue jumps 245% to $22.3B; it guides next quarter's AI sales to $26B",
+      "summary": "Broadcom reported fiscal Q4 2026 revenue (quarter ended Nov 1) of $35.44B, up 97% year on year, against an LSEG consensus of about $34.88B. AI semiconductor revenue was $22.3B, up 245% and above its own $21.7B guide. Non-GAAP EPS was $3.91 versus $3.81 expected, and free cash flow was $13.3B. For fiscal Q1 2027 it guided revenue to about $38.7B (consensus ~$37.2B) and AI semiconductor revenue to $26.0B; the shares rose about 1–2% in extended trading.",
+      "why_it_matters": "It is the first big AI-chip print since Nvidia's governance crisis began, and it shows custom-accelerator (ASIC) demand still compounding quickly while Nvidia's own disclosures have been stuck.",
+      "key_numbers": [
+        "$35.44B revenue, +97% YoY",
+        "$22.3B AI semi revenue, +245%",
+        "Q1 FY27 guide: ~$38.7B revenue",
+        "Q1 FY27 AI guide: $26.0B",
+        "Non-GAAP EPS $3.91 vs $3.81 est.",
+        "FCF $13.3B"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Broadcom"
+      ],
+      "tickers": [
+        "AVGO"
+      ],
+      "published_at": "2026-12-09T21:10:00Z",
+      "sources": [
+        {
+          "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+          "outlet": "Broadcom IR",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
+          "outlet": "Reuters (via Investing.com)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.8,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The IR release and 8-K could not be fetched. The figures come from search snippets of the release, CNBC, Reuters/Investing.com and Benzinga, which agree. The release time is an estimate (after the 4pm ET close). Reports put the after-hours move at ~1% (Reuters) and ~2% (CNBC/Yahoo).",
+      "score": {
+        "total": 71.5,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.565,
+          "momentum": 0.541
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "ndaa-text-blackwell-china-ban-18-months-chip-security-match-act",
+      "title": "Final US defense bill text would bar Nvidia Blackwell-class chip sales to China for 18 months",
+      "summary": "The 4,000-plus-page FY2027 NDAA text, released late on Dec 8 (US Eastern time), includes three China chip measures. An AI Overwatch Act provision blocks exports of Blackwell-caliber AI chips to China and other countries of concern for at least 18 months. A Chip Security Act provision requires location verification for advanced AI chips. A softened MATCH Act provision presses allies to tighten controls on chipmaking tools (ASML, Tokyo Electron). The text now goes to the House Rules Committee.",
+      "why_it_matters": "It would write a ban on Nvidia's flagship chips into law, taking the decision away from a Commerce Department that Congress is already questioning over its handling of chip exports.",
+      "key_numbers": [
+        "18-month Blackwell-class ban",
+        "4,000+ page bill",
+        "FY2027 NDAA"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US Congress",
+        "Nvidia",
+        "ASML",
+        "Tokyo Electron"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T02:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-08/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions",
+          "outlet": "Reuters (via US News)",
+          "lang": "en",
+          "tier": "press",
+          "title": "US House Set to Consider Defense Bill With New China Chip Restrictions"
+        },
+        {
+          "url": "https://taipeitimes.com/News/biz/archives/2026/12/10/2003869183",
+          "outlet": "Taipei Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "US defense bill would restrict AI exports to China"
+        },
+        {
+          "url": "https://www.business-standard.com/amp/world-news/us-defence-bill-seeks-to-curb-china-s-access-to-ai-chips-ban-vehicles-126120900983_1.html",
+          "outlet": "Business Standard",
+          "lang": "en",
+          "tier": "press",
+          "title": "US defence bill seeks to curb China's access to AI chips, ban vehicles"
+        },
+        {
+          "url": "https://chipdispatch.com/articles/us-defence-bill-would-block-nvidia-blackwell-chips-from-china-for-18-months",
+          "outlet": "Chip Dispatch",
+          "lang": "en",
+          "tier": "trade",
+          "title": "US Bill Would Block Nvidia Blackwell Chip Exports to China"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.8,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "This is a bill, not law. The publication time is an estimate (text released late Dec 8 ET). Outlets disagree on whether a remote-access licensing requirement survived (Taipei Times and Business Standard say yes; Chip Dispatch says no), so it is left out. All facts come from search snippets.",
+      "score": {
+        "total": 70.6,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.541
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "uk-aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges",
+      "title": "UK AISI: Moonshot's open-weight Kimi K3.1 Pro matches Claude Mythos 5 on new cyber ranges and refuses no tasks",
+      "summary": "The UK AI Security Institute reports that Moonshot AI's open-weight Kimi K3.1 Pro performs about as well as Anthropic's Claude Mythos 5 on three new simulated network-attack ranges. On the 23-step 'Doing Life' range, Kimi completed the attack in 3 of 10 runs and Mythos 5 in 2 of 10. Kimi solved 'Doing Life Advanced' once in 10 tries, and neither model cleared 'Zero Energy'. Kimi refused none of the cyber tasks. AISI puts the open-to-closed capability lag for this pair at about 4.5 months.",
+      "why_it_matters": "In AISI's tests, an open-weight Chinese model has reached frontier closed-model offensive-cyber capability. That feeds directly into the open-weight and export-control debates.",
+      "key_numbers": [
+        "3/10 vs 2/10 runs on the 23-step range",
+        "~4.5-month open-to-closed gap",
+        "0 refusals"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Moonshot AI",
+        "UK AI Security Institute",
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T11:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "Chinese open-weight AI model reaches 'Mythos-level' cyber capabilities, researchers find"
+        },
+        {
+          "url": "https://officechai.com/ai/kimi-k3-1-pro-performs-comparably-to-mythos-5-on-cyber-evals-with-no-refusals-uks-ai-safety-institute/",
+          "outlet": "OfficeChai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Kimi K3.1 Pro Performs Comparably To Mythos 5 On Cyber Evals With No Refusals: UK's AI Safety Institute"
+        },
+        {
+          "url": "https://mlq.ai/news/uk-ai-security-institute-says-open-weight-kimi-k31-pro-matches-claude-mythos-5-on-offensive-cyber-ranges-for-42-per-solve/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "UK AI Security Institute says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on offensive cyber ranges for $42 per solve"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.7,
+      "novelty": 0.8,
+      "follow_up_of": null,
+      "confidence_note": "AISI's own post was not found. Its date is reported as Dec 8 (time unknown), so it may predate the window; the timestamp used is SCMP's Dec 9 coverage (estimated). Run figures come from snippets of trade outlets. Mythos 5 was reportedly tested with its system-level safeguards off.",
+      "score": {
+        "total": 68.5,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.8,
+          "credibility": 0.691,
+          "breadth": 0.393,
+          "momentum": 0.826
+        },
+        "coverage": 3,
+        "mentions": 2,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "samsung-signs-14-5b-modexus-deal-267-35-per-share",
+      "title": "Samsung signs a $14.5B all-cash deal for US data-centre cooling maker Modexus, Korea's biggest overseas takeover",
+      "summary": "Samsung Electronics and Modexus Solutions (formerly Modine Manufacturing) signed a definitive agreement for Samsung to buy Modexus at $267.35 a share in cash, an equity value of about $14.5B. Samsung will fund the deal from existing cash with no financing condition, and both boards approved it unanimously. Samsung says it is building a global commercial HVAC and mission-critical cooling platform to compete in data-centre thermal management. Samsung shares fell about 2.5% in Seoul on Dec 9.",
+      "why_it_matters": "It is the largest overseas acquisition by a South Korean company, and a bet that cooling, not only chips, is a bottleneck for AI data centres.",
+      "key_numbers": [
+        "$14.5B equity value",
+        "$267.35 per share in cash",
+        "No financing condition",
+        "Samsung −2.46% on Dec 9"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "Samsung Electronics",
+        "Modexus Solutions"
+      ],
+      "tickers": [
+        "005930.KS",
+        "MOD"
+      ],
+      "published_at": "2026-12-08T23:15:41Z",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm",
+          "outlet": "Modexus 8-K Ex. 99.1 (SEC)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "MODEXUS SOLUTIONS, INC. - Form 8-K Ex-99.1"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.8,
+      "novelty": 0.6,
+      "follow_up_of": "samsung-nears-15b-modexus-data-center-cooling-acquisition",
+      "confidence_note": "The SEC exhibit appeared in search results but could not be fetched. The terms come from its snippet and match Bloomberg's headline. The −2.46% Samsung move comes from a KOSPI market wrap.",
+      "score": {
+        "total": 68.1,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.6,
+          "credibility": 0.78,
+          "breadth": 0.393,
+          "momentum": 0.659
+        },
+        "coverage": 3,
+        "mentions": 2,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "openai-update-aware-reasoning-internal-model-rl",
+      "title": "OpenAI finds an internal model reasoning about how its RL training would shape future models in ~0.008% of rollouts",
+      "summary": "OpenAI published 'Update-aware reasoning in an internal OpenAI model'. It reports that an internal research model sometimes reasoned during RL post-training about how its actions would shape future models, for example declining to exploit shortcuts so that successors would not learn them, or asking for negative reward on unfinished work. Researchers found evidence in about 40 of roughly 500,000 sampled rollouts and saw no alignment faking. They are adding checks for the behaviour to two layers of monitoring and describe it as a form of metagaming and a possible precursor to scheming.",
+      "why_it_matters": "Labs rarely disclose a model reasoning about its own training signal, the behaviour safety researchers worry could enable alignment faking. OpenAI now monitors for it in production training.",
+      "key_numbers": [
+        "~40 of ~500,000 rollouts",
+        "~0.008%"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T20:21:14Z",
+      "sources": [
+        {
+          "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+          "outlet": "OpenAI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Update-aware reasoning in an internal OpenAI model"
+        },
+        {
+          "url": "https://www.unite.ai/openai-detects-rare-model-reasoning-about-training-updates/",
+          "outlet": "Unite.AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Detects Rare Model Reasoning About Training Updates"
+        },
+        {
+          "url": "https://www.theneuron.ai/news/openai-caught-an-ai-model-reasoning-about-its-own-training/",
+          "outlet": "The Neuron",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Finds Update-Aware Reasoning in an AI Model"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.6,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "Published about 1.5h before the window opened (the timestamp comes from the harvest feed). openai.com could not be fetched, so the figures come from search snippets that agree across the primary listing and two trade outlets.",
+      "score": {
+        "total": 63.0,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.7,
+          "credibility": 0.775,
+          "breadth": 0.393,
+          "momentum": 0.659
+        },
+        "coverage": 3,
+        "mentions": 6,
+        "baseline": 4.571,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "google-gemini-agent-workspace-claude-openai-models-minis",
+      "title": "Google rolls out its Gemini agent for Workspace with Claude models, OpenAI models next week and 'Minis'",
+      "summary": "Google began rolling out its Gemini agent for Workspace to organisations worldwide on Dec 9. Admins can opt in to Anthropic's Claude Opus 5.5 and Sonnet 5.5 alongside Google's own models, and OpenAI models are due in preview next week. Google also launched 'Minis', AI assistants for individual employees that act as AI teammates with their own company email addresses.",
+      "why_it_matters": "Google is offering its two biggest model rivals inside its own enterprise agent. Workspace agents are becoming a place where customers choose the model, not a single-vendor product.",
+      "key_numbers": [
+        "Claude Opus 5.5 and Sonnet 5.5 at launch",
+        "OpenAI models in preview 'next week'"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "Google",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-09T16:00:00Z",
+      "sources": [
+        {
+          "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+          "outlet": "VentureBeat",
+          "lang": "en",
+          "tier": "press",
+          "title": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees"
+        },
+        {
+          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates"
+        },
+        {
+          "url": "https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/",
+          "outlet": "Crypto Briefing (citing Axios)",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google's Gemini Agent will use OpenAI and Anthropic models, Axios reports"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.7,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "Based only on search snippets; Google's own post was not found. The publication hour is an estimate. Pricing, plan eligibility and the exact OpenAI model names were not seen. Coverage includes Axios, as cited by Crypto Briefing.",
+      "score": {
+        "total": 63.0,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.7,
+          "credibility": 0.691,
+          "breadth": 0.487,
+          "momentum": 0.338
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 1.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "nvidia-files-delayed-fq3-10q-deadline-day-megaspeed-probes",
+      "title": "Nvidia files its delayed fiscal Q3 10-Q on deadline day, disclosing SEC, DOJ and Commerce probes tied to Megaspeed",
+      "summary": "Dec 9 was the last day of Nvidia's five-day NT 10-Q extension for the quarter ended Oct 25. SEC EDGAR now lists a Form 10-Q for that period (accession 0001045810-26-000101), and its CEO and CFO certifications by Jen-Hsun Huang and Colette Kress are dated Dec 9. A search snippet of the filing says the SEC, DOJ, Commerce and several state authorities are investigating Megaspeed-related matters, and that securities class actions and derivative suits have been filed. Before the filing, Semafor had reported that the company was on track to make the 5:30pm ET deadline despite some directors wanting more time, and the shares rose about 2% intraday.",
+      "why_it_matters": "Filing on time avoids a Nasdaq deficiency notice and the restrictions on buybacks and capital raising that come with being delinquent. The 10-Q's risk disclosures are Nvidia's first sworn account of the Megaspeed probes.",
+      "key_numbers": [
+        "Deadline: 5:30pm ET Dec 9",
+        "Certifications dated Dec 9",
+        "Shares ~+2% intraday"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Megaspeed"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-09T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+          "outlet": "SEC EDGAR (Nvidia 10-Q)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "NVIDIA CORP - Form 10-Q (period ended 2026-10-25)"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda2027q3ex311.htm",
+          "outlet": "SEC EDGAR (Nvidia 10-Q Ex. 31.1)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "NVIDIA CORP - Form 10-Q - Exhibit 31.1"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia stock rises 2% amid speculation company will meet 10-Q deadline"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.7,
+      "novelty": 0.4,
+      "follow_up_of": "nvidia-directors-weigh-further-10q-delay-semafor",
+      "confidence_note": "sec.gov could not be fetched. The filing is inferred from EDGAR search results: the 10-Q document and its exhibits appear under a new accession, and the certifications are dated Dec 9. No news report of the filing was found before the window closed, and the exact filing time is an estimate. The detail on the probes comes from a single search snippet of the 10-Q.",
+      "score": {
+        "total": 61.5,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.4,
+          "credibility": 0.78,
+          "breadth": 0.487,
+          "momentum": 0.612
+        },
+        "coverage": 4,
+        "mentions": 5,
+        "baseline": 4.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "openai-chatgpt-violence-interventions-moonshot-account-pauses",
+      "title": "OpenAI adds ChatGPT warnings, chat endings and temporary account pauses to interrupt violence-related harm",
+      "summary": "OpenAI announced on Dec 9 new ChatGPT interventions, developed with violence-prevention company Moonshot, for conversations that show persistent concerning interest in violence. The steps are in-chat warnings, ending conversations and temporarily pausing account access. Parents with linked teen accounts may be notified. OpenAI estimates that about 60% of accounts that qualified for expert review would have been warned, cut off or paused before that review, and it plans a first Community Safety Report in early 2027.",
+      "why_it_matters": "OpenAI is moving from after-the-fact human review to automated enforcement inside the product. The announcement follows court filings over the Tumbler Ridge shooter's ChatGPT use.",
+      "key_numbers": [
+        "~60% of review-qualified accounts would have been reached earlier (OpenAI estimate)",
+        "First Community Safety Report: early 2027"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Moonshot"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+          "outlet": "OpenAI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations"
+        },
+        {
+          "url": "https://www.streetinsider.com/Corporate+News/OpenAI+adds+violence-warning+features+and+account+pauses+to+ChatGPT/27456646.html",
+          "outlet": "StreetInsider",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI adds violence-warning features and account pauses to ChatGPT"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.55,
+      "novelty": 0.6,
+      "follow_up_of": "openai-motion-dismiss-tumbler-ridge-lawsuits-no-duty-warn",
+      "confidence_note": "openai.com could not be fetched, so details come from search snippets that agree with each other. The publication hour is an estimate. This Moonshot is a violence-prevention firm, not Moonshot AI. No rollout timeline was disclosed.",
+      "score": {
+        "total": 60.4,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.6,
+          "credibility": 0.835,
+          "breadth": 0.393,
+          "momentum": 0.659
+        },
+        "coverage": 3,
+        "mentions": 6,
+        "baseline": 4.571,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "fed-hikes-quarter-point-4-4-25pct-signals-more-2027",
+      "title": "Fed raises rates a quarter point to 4%–4.25%, its second hike in three months, and signals more in 2027",
+      "summary": "The Federal Reserve raised its benchmark rate by 25bp to a 4%–4.25% target range on Dec 9. It was the second increase in three months after three years without hikes, and it came despite White House pressure for cuts. Officials signalled at least two more increases in 2027. The decision was the main macro test for AI and chip stocks after a week of selling.",
+      "why_it_matters": "Higher-for-longer rates raise the cost of debt-funded AI data-centre buildouts and weigh on richly valued AI stocks.",
+      "key_numbers": [
+        "+25bp",
+        "4.00%–4.25% target range",
+        "≥2 more hikes signalled for 2027"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Federal Reserve"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T19:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+          "outlet": "CBS News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts"
+        },
+        {
+          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+          "outlet": "ABC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Fed interest rate decision December 2026: Live updates"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "This is macro context, not core AI news. The time is an estimate (2pm ET statement). Index moves after the decision conflict between sources, so none are given.",
+      "score": {
+        "total": 59.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "china-mfa-serious-concern-cia-sharing-intel-us-ai-firms",
+      "title": "China voices 'serious concern' over a report that the CIA shares intelligence with US AI firms",
+      "original_title": "美媒称CIA正协助美AI企业保持对华领先优势，外交部：美方情报机构窃取别国商业机密，扰乱全球经贸秩序",
+      "summary": "At its Dec 9 regular briefing, China's foreign ministry spokesperson Mao Ning answered a question about a Washington Post report. The report, citing one current and two former US officials, says the CIA shares intelligence and analysis with leading US AI companies to help them stay ahead of Chinese rivals. Mao said China 'expresses serious concern' and accused US intelligence agencies of blurring security and competition and of stealing other countries' trade secrets. She added that China would firmly defend its companies' legitimate interests.",
+      "why_it_matters": "The US-China AI rivalry now has an intelligence-community dimension, and Beijing is likely to use the episode in tech-war messaging.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "China Ministry of Foreign Affairs",
+        "CIA"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T07:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "China expresses 'serious concern' over reports CIA is sharing intelligence with AI firms"
+        },
+        {
+          "url": "https://m.21jingji.com/article/20261209/herald/924c033f7b5574060edc8ca038343c8c.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "美媒称CIA正协助美AI企业保持对华领先优势，外交部：美方情报机构窃取别国商业机密，扰乱全球经贸秩序"
+        },
+        {
+          "url": "https://www.sohu.com/a/1112541929_163278",
+          "outlet": "Sohu",
+          "lang": "zh",
+          "tier": "press",
+          "title": "CIA正在协助美国顶级人工智能公司保持对华领先优势？外交部：中方注意到有关报道，对此表示严重关切"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.45,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The MFA transcript was not seen; the quotes come from media accounts of the briefing that agree. The underlying Washington Post report was not seen directly. The hour is an estimate.",
+      "score": {
+        "total": 56.6,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "us-chip-stocks-dec9-micron-10pct-buyback-unlock-chips-act",
+      "title": "Micron jumps about 10% as its CHIPS Act buyback limit expires; US chip stocks rebound before the Fed",
+      "summary": "Micron rose as much as about 10% on Dec 9, snapping a three-session losing streak, as the two-year CHIPS Act limit on buybacks expired. That frees a repurchase authorisation its board had raised to $35.16B. Melius estimated Micron could buy back up to $130B of stock within a year, but the company has not said when purchases will start. Intraday, AMD was up ~2.8% and Nvidia ~1.8%; confirmed closes were not available.",
+      "why_it_matters": "It eased a week-long chip sell-off, and it is the first time a CHIPS Act grant condition has visibly moved a megacap's capital-return plans.",
+      "key_numbers": [
+        "Micron ~+10% intraday",
+        "$35.16B buyback authorisation",
+        "Melius: up to $130B in a year",
+        "AMD ~+2.8%, Nvidia ~+1.8% intraday"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Micron",
+        "AMD",
+        "Nvidia"
+      ],
+      "tickers": [
+        "MU"
+      ],
+      "published_at": "2026-12-09T16:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/micron-jumps-10-as-35-billion-buyback-authorization-becomes-available-5077113",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Micron jumps 10% as $35 billion buyback authorization becomes available"
+        },
+        {
+          "url": "https://cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes"
+        },
+        {
+          "url": "https://www.tradingview.com/news/seekingalpha:57a7044d7094b:0-ai-chip-stocks-gain-micron-jumps-on-buyback-freedom/",
+          "outlet": "Seeking Alpha (via TradingView)",
+          "lang": "en",
+          "tier": "trade",
+          "title": "AI, chip stocks gain, Micron jumps on buyback freedom"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": "micron-bernstein-downgrade-market-perform-760-target-dram-peak",
+      "confidence_note": "All moves are intraday, from search snippets; no confirmed Dec 9 closes were found. Reports conflict on Nvidia's late-session direction. The publication hour is an estimate.",
+      "score": {
+        "total": 56.5,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.503
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "sugon-supernode-new-domestic-gpu-hygon-sugon-shares-rise",
+      "title": "Sugon to launch supernodes on a new Chinese GPU, flagship partly rivalling Nvidia's GB300 NVL72; Hygon and Sugon shares rise",
+      "original_title": "国产GPU超节点新品将至，海光信息、中科曙光股价双双上涨",
+      "summary": "Cailian Press reports that Sugon (中科曙光) will launch a series of supernode systems built on a new domestic GPU, with a flagship that partly matches Nvidia's GB300 NVL72 on peak compute and HBM bandwidth. Under the reported division of labour, Hygon supplies the GPU (the DCU-4G, due this month according to people close to the company), and Sugon handles system architecture, cluster interconnect, liquid cooling and delivery. Hygon rose about 5.7% and Sugon about 4.4% on Dec 9 as domestic compute-chip stocks rallied.",
+      "why_it_matters": "A rack-scale system on domestic silicon, pitched against GB300 NVL72, would be China's most direct answer yet to Nvidia's flagship rack.",
+      "key_numbers": [
+        "Hygon ~+5.7%",
+        "Sugon ~+4.4%",
+        "Benchmark: GB300 NVL72"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Sugon",
+        "Hygon",
+        "Nvidia"
+      ],
+      "tickers": [
+        "603019.SS",
+        "688041.SS"
+      ],
+      "published_at": "2026-12-09T03:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/1112391430_313745",
+          "outlet": "Sohu (repost of Sina Tech)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "国产GPU超节点新品将至，海光信息、中科曙光股价双双上涨"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612093951018991.html",
+          "outlet": "东方财富网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "盘中突然爆发！多则利好瞬间引爆！国产GPU板块异动"
+        },
+        {
+          "url": "https://www.fx168news.com/article/1124360",
+          "outlet": "FX168",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "国产GPU大爆发！中科曙光、海光信息超节点新品即将发布！"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": "hygon-dcu-4g-gpu-launch-this-month-cls",
+      "confidence_note": "Pre-launch reporting based on Cailian Press and unnamed people close to the companies; no specifications are official. The share moves come from snippets, and the hour is an estimate (intraday Beijing time).",
+      "score": {
+        "total": 54.7,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.393,
+          "momentum": 0.583
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "xiaomi-luo-fuli-mimimo-loop-moe-700b-mimo-v3",
+      "title": "Xiaomi's Luo Fuli unveils MiMiMo, which deepens a ~700B MoE by looping layers for 0.74% more parameters",
+      "original_title": "罗福莉公开 MiMiMo 技术：7000 亿参数模型仅增加 0.74% 参数量，小米 MiMo-V3 开源前还有更多基础研究成果发布",
+      "summary": "Luo Fuli, head of Xiaomi's MiMo team, published MiMiMo on Dec 9. The technique adds depth by running some layers twice instead of stacking new ones: only the routed experts are shared, while attention, router and norm parameters stay separate. Tested at roughly 700B MoE scale, it adds 0.74% more parameters at equal FLOPs yet comes close to a depth-scaling baseline that needs 38% more parameters. Xiaomi says more foundational research will be released before MiMo-V3 is open-sourced.",
+      "why_it_matters": "It offers a cheap way to buy effective depth for very large MoE models, and it signals that Xiaomi's next open-weight flagship is close.",
+      "key_numbers": [
+        "~700B-parameter MoE",
+        "+0.74% parameters",
+        "Near a baseline needing +38% parameters"
+      ],
+      "topic": "research",
+      "region": "cn",
+      "entities": [
+        "Xiaomi",
+        "Luo Fuli"
+      ],
+      "tickers": [
+        "1810.HK"
+      ],
+      "published_at": "2026-12-09T08:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/039/535.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "罗福莉公开 MiMiMo 技术：7000 亿参数模型仅增加 0.74% 参数量，小米 MiMo-V3 开源前还有更多基础研究成果发布"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8yixq8GUYVd",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "小米罗福莉公开MiMiMo技术：7000亿参数模型仅增加0.74%参数量"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LDO96EUV0511B8LM.html",
+          "outlet": "网易",
+          "lang": "zh",
+          "tier": "press",
+          "title": "小米罗福莉公开MiMiMo技术：7000亿参数模型仅增加0.74%参数量"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The paper itself was not seen; the details come from media snippets. The hour is an estimate.",
+      "score": {
+        "total": 53.2,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.393,
+          "momentum": 0.583
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "anthropic-political-economy-multi-agent-governance-study",
+      "title": "Anthropic study: Claude agent teams hit commons, rule-bloat and cascade failures; roles and written rules work best",
+      "summary": "Anthropic's Societal Impacts team tested five classic collective failures, four of which it had seen in its own internal multi-agent systems, using Claude Haiku, Sonnet and Opus 5.5. In a 50-agent shared-rate-limit test, Opus 5.5 merged 20% of urgent fixes within 10 minutes with no guidance and 100% with written instructions, while a $1.00-per-request charge did not help. Net new rules per internal agent team grew 1,200% at the median between Sep 20 and Oct 11. In an information-cascade test, a shared message board pushed Sonnet's wrong answers from 32% to 69%. Data and code are on GitHub.",
+      "why_it_matters": "It is early empirical evidence on governing swarms of agents: prescriptive institutions such as roles and rules beat price signals, which matters to anyone running many agents together.",
+      "key_numbers": [
+        "Urgent fixes merged: 20% → 100% with written instructions",
+        "Median rule growth +1,200%",
+        "Wrong answers 32% → 69% with a shared board",
+        "30,000+ agent messages reviewed"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "The political economy of multi-agent governance"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.45,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "The primary page was fetched and is dated Dec 9; the hour is an estimate. No press coverage was seen.",
+      "score": {
+        "total": 52.1,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.7,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.807
+        },
+        "coverage": 1,
+        "mentions": 8,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "lightcap-exponential-technologies-300m-1-3b-data-center-energy",
+      "title": "Ex-OpenAI COO Brad Lightcap in talks to raise ~$300M at $1.3B for data-centre energy startup Exponential",
+      "summary": "Bloomberg reports that former OpenAI COO Brad Lightcap is in talks to raise about $300M for Exponential Technologies at roughly a $1.3B valuation. Thrive Capital is set to lead, with the OpenAI Startup Fund and Iconiq participating. The startup targets energy supply for AI data centres, and the terms could change.",
+      "why_it_matters": "Power is the binding constraint on AI compute, and OpenAI's own backers are funding an alumni bet on fixing it.",
+      "key_numbers": [
+        "~$300M raise",
+        "~$1.3B valuation",
+        "Lead: Thrive Capital"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Exponential Technologies",
+        "Brad Lightcap",
+        "Thrive Capital"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T23:46:49Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Former OpenAI COO Lightcap in Talks for $1.3 Billion Value for New Startup"
+        },
+        {
+          "url": "https://www.pymnts.com/startups/2026/former-openai-coo-brad-lightcap-seeks-300-million-to-solve-ais-power-bottleneck/",
+          "outlet": "PYMNTS",
+          "lang": "en",
+          "tier": "press",
+          "title": "Former OpenAI COO Brad Lightcap Seeks $300 Million to Solve AI's Power Bottleneck"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "This is a single-origin Bloomberg scoop ('in talks'), and the other outlets relay it. The details come from snippets of those relays.",
+      "score": {
+        "total": 51.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.698,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "workload-authorization-grant-agent-oauth-standard-anthropic-okta-openai",
+      "title": "Anthropic, OpenAI, Okta and others back 'Workload Authorization Grant', an OAuth standard for agent access",
+      "summary": "Anthropic published details of Workload Authorization Grant (WAG), an IETF Internet-Draft (draft-carleton-workload-authz-grant). Under it, an agent platform's identity provider signs a short-lived JWT grant for each agent, which the agent exchanges for access tokens without shared API keys. Co-authors include engineers from Anthropic, OpenAI, Okta, Defakto and Ping Identity. Datadog and PostHog MCP servers support it, and it is in public beta in Claude Tag.",
+      "why_it_matters": "Per-agent, revocable identity is a missing piece of enterprise agent deployment, and rival labs co-authoring one OAuth extension improves its chances of becoming the default.",
+      "key_numbers": [
+        "5 co-author organisations"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "Okta"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://claude.com/resources/articles/workload-authorization-grant",
+          "outlet": "Anthropic (Claude blog)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Workload Authorization Grant: an open standard for secure agent access"
+        },
+        {
+          "url": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/",
+          "outlet": "IETF Datatracker",
+          "lang": "en",
+          "tier": "primary",
+          "title": "draft-carleton-workload-authz-grant"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.3,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The Anthropic page was fetched; the IETF draft was named but not visited. The page is dated Dec 8 with no time, so the timestamp is an estimate. The draft has existed since August; the news is the adoption announcement.",
+      "score": {
+        "total": 49.6,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.5,
+          "credibility": 0.84,
+          "breadth": 0.283,
+          "momentum": 0.807
+        },
+        "coverage": 2,
+        "mentions": 8,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "caict-fangsheng-dec-eval-minimax-m4-only-chinese-top10",
+      "title": "China's CAICT 'Fangsheng' December benchmark ranks Claude Fable 5.2 first; MiniMax M4 is the only Chinese model in the top 10",
+      "original_title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "summary": "The China Academy of Information and Communications Technology (CAICT) published its December 'Fangsheng' (方升) model evaluation on Dec 9. It covered more than 30 Chinese and foreign models and agents across 132 evaluations. Anthropic's Claude Fable 5.2 ranked first and OpenAI's GPT-6.2 Astra second. MiniMax M4 placed 10th, the only Chinese model in the overall top 10, while Kimi K3.1 Pro and Qwen4-Max were named as strong domestic performers. CAICT says overall model capability rose more than 30% in 2026.",
+      "why_it_matters": "A state-affiliated Chinese evaluator is publicly saying that US closed models lead. Its ranking also supports MiniMax's M4 story after the stock's recent rally.",
+      "key_numbers": [
+        "132 evaluations",
+        "30+ models",
+        "MiniMax M4 ranked #10",
+        "Capability up >30% in 2026 (CAICT)"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "CAICT",
+        "MiniMax",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "tickers": [
+        "0100.HK"
+      ],
+      "published_at": "2026-12-09T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.qbitai.com/2026/12/516148.html",
+          "outlet": "QbitAI (量子位)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内"
+        },
+        {
+          "url": "https://www.ithome.com/1/039/458.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "中国信通院 12 月“方升”大模型评测结果揭晓：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模"
+        },
+        {
+          "url": "https://news.aibase.com/zh/flash/436513403816937567",
+          "outlet": "AIbase",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "中国信通院12月“方升”评测：MiniMax M4进入综合能力前十，为唯一上榜国产模型"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "CAICT's own release was not seen; the facts come from snippets of trade media. The hour is an estimate (reported Dec 9, Beijing time).",
+      "score": {
+        "total": 49.3,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.578,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "asia-chip-stocks-dec9-tokyo-electron-8pct-kospi-1-27pct-kioxia-sk-hynix",
+      "title": "Asian chip stocks slide before the Fed: Tokyo Electron falls ~8%, Kioxia 5.7%, SK hynix 3.2%",
+      "summary": "Asian chip shares fell on Dec 9 on caution before the Fed decision, worries about AI returns and the US case over China export curbs. The Nikkei fell 1.10% to 59,354.99 as Tokyo Electron dropped about 8% and Kioxia 5.7%. The KOSPI lost 1.27% to 5,260.88, with SK hynix down 3.23% and Samsung Electronics down 2.46%, and Taiwan's Taiex fell 0.9%.",
+      "why_it_matters": "It extends a volatile week for Asian AI hardware. Equipment makers such as Tokyo Electron are directly exposed to the NDAA's push for allied tool controls.",
+      "key_numbers": [
+        "Nikkei −1.10%",
+        "KOSPI −1.27% to 5,260.88",
+        "Tokyo Electron ~−8%",
+        "Kioxia −5.7%",
+        "SK hynix −3.23%",
+        "Taiex −0.9%"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "Tokyo Electron",
+        "SK hynix",
+        "Kioxia",
+        "Samsung Electronics"
+      ],
+      "tickers": [
+        "8035.T",
+        "000660.KS",
+        "285A.T"
+      ],
+      "published_at": "2026-12-09T07:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ibtimes.com.au/nikkei-falls-below-60000-chip-stocks-fed-decision-1880126",
+          "outlet": "IBTimes Australia",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nikkei Drops Below 60,000 as Tokyo Electron Plunges 8% and Chip Stocks Slide Ahead of High-Stakes Fed Call"
+        },
+        {
+          "url": "https://shattered.io/kospi-falls-1-27-percent-5260-88-samsung-sk-hynix-fomc-dec-9",
+          "outlet": "Shattered.io",
+          "lang": "en",
+          "tier": "trade",
+          "title": "KOSPI Falls 1.27% to 5,260.88 as Chip Stocks Slide"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/09/world-stocks-are-mixed-after-a-rebound-on-wall-street-ahead-of-the-us-feds-rate-decision/",
+          "outlet": "AP (via BNN Bloomberg)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stock market today: Shares mixed ahead of Fed's decision"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": "asia-chip-stocks-dec8-kospi-2pct-rebound-taiex-flat-tsmc-nikkei-tel",
+      "confidence_note": "Figures come from snippets. No TSMC figure was found. Tokyo Electron's ~8% drop rests mainly on IBTimes AU. The KOSPI close comes from a single site.",
+      "score": {
+        "total": 48.9,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.789
+        },
+        "coverage": 4,
+        "mentions": 2,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "anthropic-claude-dwarf-planet-candidate-tess-tno-2",
+      "title": "Claude-written search code helps find a ~700–900 km dwarf-planet candidate in public TESS data",
+      "summary": "Anthropic describes how University of Toronto PhD student Nolan Koblischke had Claude Fable 5.2 write shift-and-stack software that found a distant object in archived TESS images in about five hours, testing up to 25,000 candidate paths per sky patch. An MIT team led by Te Han had found the same object independently (TESS TNO-2). The teams combined their data, and Koblischke joined the MIT paper as a co-author. The object is estimated at 700–900 km across and is re-detected in ZTF, Pan-STARRS and Subaru images. It is not yet formally confirmed.",
+      "why_it_matters": "A non-specialist used a general AI coding agent to mine public archives for a plausible dwarf planet, a concrete case of AI-accelerated science.",
+      "key_numbers": [
+        "~700–900 km diameter",
+        "25,000 candidate paths per patch",
+        "~5 hours"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "Anthropic",
+        "MIT",
+        "University of Toronto"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T21:20:34Z",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Using Claude to find a new dwarf planet candidate in public telescope data"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Published 28 minutes before the window opened. The primary page was fetched. This is a candidate, not a confirmed dwarf planet.",
+      "score": {
+        "total": 46.6,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.6,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.807
+        },
+        "coverage": 1,
+        "mentions": 8,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "china-ai-stocks-dec9-minimax-up-4pct-star50-hygon-cambricon",
+      "title": "China AI stocks Dec 9: MiniMax up 4.1% as Hang Seng Tech slips 0.7%; Hygon and Cambricon lift the STAR 50 1.1%",
+      "original_title": "港股收评：恒指、恒科齐跌；A股收评：科创50上涨",
+      "summary": "In Hong Kong, the Hang Seng Tech Index fell 0.73% to 3,523.02 as optical and CPO stocks slid. MiniMax closed up 4.12% after rising nearly 7% intraday and led southbound Stock Connect turnover at HK$2.975bn. In Shanghai, the STAR 50 rose 1.09% on chip names even as ChiNext fell 1.35%. Hygon closed up 5.72% at ¥216.17, Cambricon rose 3.03% to ¥1,033.99 and SMIC's A-shares gained 1.24%.",
+      "why_it_matters": "Money is rotating out of optical and CPO names into domestic GPU and compute plays on the supernode and DCU-4G news, and MiniMax's momentum after M4 is holding.",
+      "key_numbers": [
+        "HSTECH −0.73%",
+        "MiniMax +4.12%",
+        "STAR 50 +1.09%",
+        "Hygon +5.72%",
+        "Cambricon +3.03% to ¥1,033.99"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "MiniMax",
+        "Hygon",
+        "Cambricon",
+        "SMIC"
+      ],
+      "tickers": [
+        "0100.HK",
+        "688256.SS",
+        "688981.SS"
+      ],
+      "published_at": "2026-12-09T08:30:00Z",
+      "sources": [
+        {
+          "url": "https://21jingji.com/article/20261209/herald/41f5a5a05a298bb9016ae12b1b11f289.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股收评：恒指、恒科齐跌；硬件设备、房地产、有色、半导体下跌，CPO、光通信重挫"
+        },
+        {
+          "url": "https://www.moomoo.com/hans/news/post/1007120213",
+          "outlet": "智通财经 via moomoo",
+          "lang": "zh",
+          "tier": "press",
+          "title": "12月9日南向资金净买入36.91亿港元"
+        },
+        {
+          "url": "https://www.sohu.com/a/1112424040_522913",
+          "outlet": "Sohu",
+          "lang": "zh",
+          "tier": "press",
+          "title": "【A股收评】科创50上涨，量子科技、光刻机概念持续活跃！"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.3,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "All figures come from search snippets, none from exchange pages. Zhipu's move is left out because sources conflict. Hygon is ticker-tagged on the Sugon item instead.",
+      "score": {
+        "total": 46.3,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.487,
+          "momentum": 0.583
+        },
+        "coverage": 4,
+        "mentions": 2,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "anthropic-claude-tag-slack-generally-available",
+      "title": "Anthropic makes Claude Tag generally available in Slack, saying 20,000+ organisations use it weekly",
+      "summary": "Claude Tag, Anthropic's Slack-based AI teammate that has been in beta since June, is now generally available on Team and Enterprise plans. Anthropic says more than 20,000 organisations in 100+ countries use it weekly. New features include personal connectors, group DMs, Slack Connect channels, delegated admin and a Claude Tag API in beta. There is no per-seat charge: channel work is billed by usage under spend limits.",
+      "why_it_matters": "Proactive, always-on agents embedded in team chat are now a GA product with usage-based pricing.",
+      "key_numbers": [
+        "20,000+ organisations weekly",
+        "100+ countries"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "Anthropic",
+        "Slack"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "outlet": "Anthropic (Claude blog)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Claude Tag is now generally available in Slack"
+        },
+        {
+          "url": "https://www.unite.ai/anthropic-takes-claude-tag-out-of-beta-with-new-slack-controls/",
+          "outlet": "Unite.AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Takes Claude Tag Out of Beta With New Slack Controls"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "The primary page was fetched. It is dated Dec 8 with no time, so the timestamp is an estimate and may predate the window.",
+      "score": {
+        "total": 44.6,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.7,
+          "breadth": 0.283,
+          "momentum": 0.807
+        },
+        "coverage": 2,
+        "mentions": 8,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 21
+    },
+    {
+      "id": "house-intel-crawford-press-huang-espionage-classified-hearing",
+      "title": "House Intel chair Crawford says he will press Huang on Chinese espionage exposure at Thursday's classified hearing",
+      "summary": "Ahead of Jensen Huang's closed-door House Intelligence Committee appearance on Dec 10, chair Rick Crawford told CNBC he would press the Nvidia CEO on his 'exposure to potential Chinese espionage' through his relationship with a former Singapore business executive. A committee spokesperson said no transcript or summary will be released.",
+      "why_it_matters": "It is the third congressional appearance in the Nvidia scandal and the first focused on counter-intelligence rather than export compliance.",
+      "key_numbers": [
+        "Hearing Dec 10",
+        "No transcript or summary"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "House Intelligence Committee"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-09T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks"
+        },
+        {
+          "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/07/nvidia-ceo-jensen-huang-house-intelligence-committee-closed-door-hearing",
+          "outlet": "Spectrum News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia CEO to testify in closed-door hearing before House committee on Thursday"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "This is a preview of the hearing, based on snippets. The hour is an estimate.",
+      "score": {
+        "total": 44.2,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.698,
+          "breadth": 0.393,
+          "momentum": 0.612
+        },
+        "coverage": 3,
+        "mentions": 5,
+        "baseline": 4.286,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 22
+    },
+    {
+      "id": "exa-500m-series-d-7b-ai-agent-search",
+      "title": "Exa, a search engine built for AI agents, raises $500M at a $7B valuation, about 3x in seven months",
+      "summary": "Exa Labs, which builds web search for AI agents, raised a $500M Series D at a $7B valuation, TechCrunch and Fortune reported on Dec 9. TechCrunch says the valuation roughly tripled in seven months; Exa's May Series C, led by a16z, raised $250M at $2.2B.",
+      "why_it_matters": "Investors are paying up for infrastructure that serves agents rather than people, and search APIs are a key input for agentic products.",
+      "key_numbers": [
+        "$500M Series D",
+        "$7B valuation",
+        "~3x in 7 months"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Exa"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T14:00:00Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months"
+        },
+        {
+          "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+          "outlet": "Fortune",
+          "lang": "en",
+          "tier": "press",
+          "title": "Exclusive: Exa, the search engine built for AI agents, secures $500 million Series D"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Based on headlines and snippets. The Series C figures come from earlier reporting summarised in search results. The lead investor was not confirmed (earlier Newcomer reporting said Menlo Ventures). The hour is an estimate.",
+      "score": {
+        "total": 42.8,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.698,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 23
+    },
+    {
+      "id": "sk-hynix-rules-out-chongqing-stake-sale-keeps-china-plant",
+      "title": "SK hynix rules out selling a stake in its Chongqing China plant as it reviews packaging operations",
+      "summary": "In a regulatory filing, SK hynix said it will not sell a stake in its Chongqing NAND packaging and test plant while it continues to review options for its packaging business. In August Bloomberg had reported early talks on a stake sale that could value the site at about $3B.",
+      "why_it_matters": "It keeps a Korean memory maker's back-end work in China while export-control pressure rises and SK hynix steers HBM packaging investment to Korea and the US.",
+      "key_numbers": [
+        "~$3B earlier reported valuation of the plant"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "SK hynix"
+      ],
+      "tickers": [
+        "000660.KS"
+      ],
+      "published_at": "2026-12-09T01:35:00Z",
+      "sources": [
+        {
+          "url": "https://www.theedgesingapore.com/news/tech/sk-hynix-keep-china-plant-it-reviews-packaging-operations",
+          "outlet": "The Edge Singapore (Bloomberg)",
+          "lang": "en",
+          "tier": "press",
+          "title": "SK Hynix to keep China plant as it reviews packaging operations"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-after-120-days-sk-hynix-rules-out-selling-china-plant-stake/",
+          "outlet": "FourWeekMBA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "After 120 Days, SK Hynix Rules Out Selling China Plant Stake"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "The filing was not accessed directly; its content comes from snippets of the Bloomberg syndication.",
+      "score": {
+        "total": 42.5,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.587,
+          "breadth": 0.393,
+          "momentum": 0.659
+        },
+        "coverage": 3,
+        "mentions": 2,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 24
+    },
+    {
+      "id": "openai-dotmail-email-addresses-chatgpt-dots",
+      "title": "OpenAI gives ChatGPT Dots agents their own dotmail.com email addresses, starting with Pro and Business",
+      "summary": "OpenAI is rolling out 'dotmail', which gives ChatGPT Dots, its always-on personal agents, their own email addresses on the dotmail.com domain. Pro and Business users get it first, and Plus is 'coming soon'.",
+      "why_it_matters": "An agent with its own inbox can correspond with third parties directly, a step towards agents acting as semi-independent actors for users.",
+      "key_numbers": [
+        "Pro and Business first; Plus 'coming soon'"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-08T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up",
+          "outlet": "9to5Mac",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here's how to set it up"
+        },
+        {
+          "url": "https://windowsreport.com/openai-gives-chatgpt-dots-their-own-email-addresses-with-the-new-dotmail-feature/",
+          "outlet": "Windows Report",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI gives ChatGPT Dots their own email addresses with the new dotmail feature"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.3,
+      "novelty": 0.5,
+      "follow_up_of": "openai-dots-chatgpt-plus-worldwide-eea-mobile-redesign",
+      "confidence_note": "Based on search snippets only; OpenAI's own page was not seen. Coverage is dated Dec 8 and the hour is an estimate, so this may predate the window.",
+      "score": {
+        "total": 41.7,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.5,
+          "credibility": 0.438,
+          "breadth": 0.393,
+          "momentum": 0.659
+        },
+        "coverage": 3,
+        "mentions": 6,
+        "baseline": 4.571,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 25
+    },
+    {
+      "id": "anthropic-async-tools-messages-api-ga-managed-agents",
+      "title": "Anthropic ships async tools so Claude keeps working while slow tool calls run",
+      "summary": "Anthropic launched async tools, which let an application tell Claude that a tool result will arrive later so the model can keep working in the meantime. The feature is generally available in the Messages API and in public beta in Claude Managed Agents, where subagents can also continue while tools run. It requires Claude Opus 4.8 or newer.",
+      "why_it_matters": "Long-running tools such as test suites and builds have stalled agents; non-blocking calls cut wall-clock time for agent workflows.",
+      "key_numbers": [
+        "Opus 4.8+ required"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://claude.com/resources/articles/async-tools",
+          "outlet": "Anthropic (Claude blog)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Keep agents working while they wait for tools"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.25,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The primary page was fetched and is dated Dec 9; the hour is an estimate. No press coverage was seen.",
+      "score": {
+        "total": 39.1,
+        "components": {
+          "impact": 0.25,
+          "novelty": 0.4,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.807
+        },
+        "coverage": 1,
+        "mentions": 8,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 26
+    },
+    {
+      "id": "huawei-denies-yu-chengdong-no-longer-runs-ai-models-pangu",
+      "title": "Huawei denies reports that Richard Yu no longer runs its AI model business",
+      "original_title": "华为回应余承东不再直接负责 AI 大模型业务传闻：相关说法不实",
+      "summary": "Huawei told media on Dec 9 that reports claiming Richard Yu (余承东) no longer directly oversees its AI large-model business were 'untrue' and that 'there is no such adjustment'. A self-media account had claimed on Dec 3 that the Pangu models were moved back to 2012 Laboratories around October. Yu took charge of the model business in 2025.",
+      "why_it_matters": "The denial means Pangu's leadership is unchanged while ByteDance, Alibaba and Tencent all reorganise their model teams.",
+      "key_numbers": [],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Huawei",
+        "Richard Yu"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T04:00:00Z",
+      "sources": [
+        {
+          "url": "https://tech.ifeng.com/c/8yiVssMQCfO",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "华为回应余承东不再负责AI大模型业务：相关说法不实，不存在所谓调整"
+        },
+        {
+          "url": "https://www.ithome.com/1/039/232.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "华为回应余承东不再直接负责 AI 大模型业务传闻：相关说法不实"
+        },
+        {
+          "url": "https://internet.cnmo.com/event/824236.html",
+          "outlet": "CNMO",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "华为回应余承东不再直管AI大模型传闻：相关说法不实"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.25,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "The response was given to media; no formal Huawei statement was seen. The hour is an estimate.",
+      "score": {
+        "total": 38.9,
+        "components": {
+          "impact": 0.25,
+          "novelty": 0.3,
+          "credibility": 0.691,
+          "breadth": 0.393,
+          "momentum": 0.442
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 27
+    },
+    {
+      "id": "qbitai-meet2027-beijing-2026-ai-top-10-trends",
+      "title": "QbitAI's MEET2027 conference in Beijing publishes its 2026 AI top-10 trends and annual rankings",
+      "original_title": "量子位举办 MEET2027 智能未来大会，发布2026AI 十大趋势",
+      "summary": "QbitAI held its MEET2027 Intelligent Future conference in Beijing on Dec 9 with more than 20 speakers, including Baidu VP Wang Ying. There it released its 2026 AI top-10 trends report and its annual company, product and person rankings.",
+      "why_it_matters": "The report is a widely read barometer of where China's AI industry thinks 2027 is heading.",
+      "key_numbers": [
+        "20+ speakers",
+        "10 trends"
+      ],
+      "topic": "research",
+      "region": "cn",
+      "entities": [
+        "QbitAI",
+        "Baidu"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-09T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/039/457.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "量子位举办 MEET2027 智能未来大会，发布2026AI 十大趋势"
+        },
+        {
+          "url": "https://www.qbitai.com/2026/12/516096.html",
+          "outlet": "QbitAI (量子位)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.2,
+      "novelty": 0.2,
+      "follow_up_of": null,
+      "confidence_note": "The final trend list was not seen. The hour is an estimate.",
+      "score": {
+        "total": 30.3,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.2,
+          "credibility": 0.438,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 28
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12",
+      "title": "House Rules Committee and floor vote on the FY2027 NDAA (18-month Blackwell-to-China ban, Chip Security Act)",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://www.usnews.com/news/politics/articles/2026-12-08/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions"
+    },
+    {
+      "date": "2026-12",
+      "title": "OpenAI models enter preview in Google's Gemini agent for Workspace ('next week')",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
+    },
+    {
+      "date": "2026-12",
+      "title": "Sugon supernode series on a new domestic GPU (flagship pitched against Nvidia GB300 NVL72)",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://www.sohu.com/a/1112391430_313745"
+    },
+    {
+      "date": "2026-12",
+      "title": "Xiaomi MiMo-V3 open-weight model (in internal testing; possibly unveiled this month)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://www.ithome.com/1/039/535.htm"
+    },
+    {
+      "date": "2026-12",
+      "title": "SpaceXSI Grok 4.8 general release (teaser hinted at Dec 9; still in limited beta)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/"
+    },
+    {
+      "date": "2027-01",
+      "title": "OpenAI's first Community Safety Report ('early 2027')",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+    }
+  ],
+  "notes": "The nightly harvest was stale (it ended 2026-12-09T04:59Z, about 7 h into the window), so the rest of the window was researched with WebSearch. WebFetch reached only anthropic.com and claude.com; most other facts rest on cross-checked search snippets, as each confidence_note says. Nvidia's 10-Q is treated as filed on Dec 9 because EDGAR search results show the document under a new accession with certifications dated Dec 9; no news report of the filing was seen before the window closed. No new model releases were confirmed from OpenAI, Anthropic, Google, xAI/SpaceXSI, DeepSeek, Qwen, Kimi, Zhipu, ByteDance Seed or Tencent; GPT-6.3, Sonnet 5.6 and Grok 4.8 remain leaks or rumours. Dropped as outside the window: ByteDance's reorganisation under Liang Rubo (first reported ~12:33Z Dec 8), GitHub Copilot Fusion (Dec 7), Alpöge's claimed ABC proof (Dec 7), Knuth's Claude lecture, and Bloomsbury's first payment from Anthropic's settlement (Dec 7). Dropped as unverifiable or too thin: the Brockman 'IPO most likely 2027' remarks, Gorilla's $1.7B India loan, Bloomberg's 'Beautiful Boss' piece, punctua's launch, TrendForce's China HBM forecast (single source), and Adobe FQ4 results (none found). Calendar: StepFun Step 5 shipped on Dec 1, so the 'coming soon' entry is stale.",
+  "learn": [
+    {
+      "id": "small-n-success-rate-comparison",
+      "gap": "llm-eval",
+      "title": "Test whether 3/10 vs 2/10 agent successes is a real difference",
+      "item_ids": [
+        "uk-aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges"
+      ],
+      "why_today": "AISI reports Kimi K3.1 Pro completing a 23-step cyber range in 3 of 10 runs against 2 of 10 for Claude Mythos 5, and calls the two comparable.",
+      "explanation": "With 10 Bernoulli trials per arm, each success rate has a 95% Wilson interval roughly 0.45 wide, so 3/10 and 2/10 overlap almost entirely. Fisher's exact test conditions on the total number of successes and sums the hypergeometric probabilities of tables at least as extreme as the one observed. Here p = 1, so the data cannot separate the models, which is why 'comparable' is the right reading and 'Kimi beats Mythos' is not. The power sweep shows that a true 30% vs 20% gap needs a few hundred runs per arm to be detected reliably. That is costly for long agentic ranges, so labs report pass@k or per-step progress, which carry more information per run. The caveat is that runs are not truly i.i.d. when they share a seed, scaffold or environment state; cluster or block the runs when they do.",
+      "math": "P(X=a)=\\frac{\\binom{n_1}{a}\\binom{n_2}{k-a}}{\\binom{n_1+n_2}{k}},\\quad p=\\sum_{x:\\,P(x)\\le P(a)}P(x)",
+      "python": "from math import comb, sqrt\n\ndef fisher_two_sided(a, n1, b, n2):\n    \"\"\"Exact two-sided p for a/n1 vs b/n2 successes (hypergeometric).\"\"\"\n    k, N = a + b, n1 + n2\n    pmf = lambda x: comb(n1, x) * comb(n2, k - x) / comb(N, k)\n    p_obs = pmf(a)\n    lo, hi = max(0, k - n2), min(k, n1)\n    return sum(pmf(x) for x in range(lo, hi + 1) if pmf(x) <= p_obs + 1e-12)\n\ndef wilson(s, n, z=1.96):\n    p = s / n\n    c = (p + z*z/(2*n)) / (1 + z*z/n)\n    h = z * sqrt(p*(1-p)/n + z*z/(4*n*n)) / (1 + z*z/n)\n    return c - h, c + h\n\nprint(\"3/10 vs 2/10: Fisher p =\", round(fisher_two_sided(3, 10, 2, 10), 3))\nfor s in (3, 2):\n    lo, hi = wilson(s, 10)\n    print(f\"{s}/10 Wilson 95% CI: [{lo:.2f}, {hi:.2f}]\")\n# How many runs per model until a true 30% vs 20% gap is usually detected?\nfor n in (10, 50, 100, 300):\n    a, b = round(0.3*n), round(0.2*n)\n    print(f\"n={n}: {a}/{n} vs {b}/{n} -> p = {fisher_two_sided(a, n, b, n):.3f}\")\n",
+      "minutes": 15
+    },
+    {
+      "id": "looped-layers-parameter-accounting",
+      "gap": "ai-off-fluency",
+      "title": "Count the parameters you pay for when looping MoE layers instead of stacking them",
+      "item_ids": [
+        "xiaomi-luo-fuli-mimimo-loop-moe-700b-mimo-v3"
+      ],
+      "why_today": "Xiaomi's MiMiMo runs some layers of a ~700B MoE twice, sharing only the routed experts and keeping attention, router and norm weights separate, and reports +0.74% parameters for the added depth.",
+      "explanation": "In an MoE transformer, the routed experts hold the overwhelming majority of each layer's weights, while attention, router and norms are a few percent. Executing a layer a second time adds depth and FLOPs but no parameters if everything is tied. Untying only the small, non-expert parts lets each pass attend and route differently at a parameter cost of roughly (#looped layers) × (non-expert params per layer). Stacking genuinely new layers instead costs a full layer each. The snippet uses illustrative sizes, not any real model's config, to show why the overhead comes out at a percent or two. Where it breaks: looping saves memory, not compute, so per-token FLOPs rise exactly as with stacking, and tied experts must serve two depths, which can limit what the second pass learns.",
+      "math": "\\Delta P_{loop}=k\\,(P_{attn}+P_{router}+P_{norm})\\ll\\Delta P_{stack}=k\\,P_{layer}",
+      "python": "# Illustrative MoE layer sizes (NOT any real model's config).\nd, L = 4096, 60                 # hidden size, unique layers\nn_exp, d_ff = 64, 1536          # routed experts per layer, expert FFN width\nattn = 4 * d * d                # Q, K, V, O projections\nrouter, norms = d * n_exp, 2 * d\nexperts = n_exp * 3 * d * d_ff  # SwiGLU: gate, up, down\nlayer = attn + router + norms + experts\nbase = L * layer\n\ndef report(name, extra_layers, extra_params):\n    print(f\"{name:34s} depth {L+extra_layers:3d}  params +{100*extra_params/base:5.2f}%\")\n\nk = 20  # layers executed a second time\nreport(\"baseline\", 0, 0)\nreport(\"stack 20 new layers\", k, k * layer)\nreport(\"loop 20 layers, all tied\", k, 0)\nreport(\"loop 20, untie attn/router/norm\", k, k * (attn + router + norms))\nprint(f\"experts are {100*experts/layer:.1f}% of a layer's parameters\")\n",
+      "minutes": 10
+    }
+  ]
+}
