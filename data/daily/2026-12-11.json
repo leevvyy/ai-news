@@ -1,0 +1,1350 @@
+{
+  "date": "2026-12-11",
+  "window": {
+    "start": "2026-12-10T21:48:00Z",
+    "end": "2026-12-11T21:48:00Z"
+  },
+  "tldr": [
+    "OpenAI launched GPT-6.3 Astra a month after GPT-6.2's weak reception. It is the first Astra model to take audio and video natively, API prices stay at $8/$40 per M tokens, and paid ChatGPT users get 3x the usage.",
+    "Anthropic raised its automated-AI-R&D risk rating from 'low' to 'uncertain' and said misalignment risk is up. Virginia Gov. Spanberger proposed letting the state cut off compute to dangerous AI models in an emergency, with fines of up to $1M a day.",
+    "China: OpenAI quietly set up its first mainland subsidiary, a ¥500,000 Shanghai supply-chain company. MiniMax opened its stronger internal model MIM to vetted researchers and jumped 22% in Hong Kong, while the KOSPI fell 5.4% as SK hynix dropped 8.1%."
+  ],
+  "items": [
+    {
+      "id": "openai-gpt-6-3-astra-launch-sound-motion-3x-usage",
+      "title": "OpenAI launches GPT-6.3 Astra, its first model that perceives sound and motion, a month after 6.2 disappointed",
+      "summary": "OpenAI released GPT-6.3 Astra on Dec 11, rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra. OpenAI says it sets the frontier in coding, visual design and professional work and is its first model to perceive sound and motion directly. API prices are unchanged from GPT-6.2 Astra ($8/$40 per million input/output tokens, $0.40 cached), Plus, Pro and Business users get three times the usage of 6.2 Astra, and API serving speed rises 25%. OpenAI claims it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at a tenth of Fable's cost per task. A new persistent mode in Codex and the Responses API lets the model work on one request for hours, sometimes more than a day, OpenAI says.",
+      "why_it_matters": "OpenAI is replacing its flagship within about a month after a weak reception, and it is competing on price and usage limits as well as on benchmark scores.",
+      "key_numbers": [
+        "$8 / $40 per M tokens (unchanged)",
+        "3x usage for Plus/Pro/Business",
+        "+25% API serving speed",
+        "Terminal-Bench 4.1: 67.3% vs Fable 5.2 65.8% (vendor-reported)",
+        "LVBench 90.6%",
+        "Persistent mode: hours to >1 day per request"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-11T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "outlet": "OpenAI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Introducing GPT‑6.3 Astra"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
+        },
+        {
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+          "outlet": "Fortune",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI launches new flagship model GPT-6.3 Astra"
+        },
+        {
+          "url": "https://bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+          "outlet": "9to5Mac",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI announces GPT-6.3 Astra: What's new"
+        },
+        {
+          "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+          "outlet": "OpenAI Developer Community",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Introducing GPT-6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode"
+        },
+        {
+          "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
+          "outlet": "The New Stack",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's new GPT-6.3 Astra can code for a day straight"
+        },
+        {
+          "url": "https://qz.com/openai-gpt-6-3-astra-launch-backlash-121126",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI launches GPT-6.3 Astra to address backlash over prior model"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.8,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "openai.com could not be fetched from the sandbox. Pricing, the 3x usage figure, the 25% speed-up and the access tiers come from search snippets of OpenAI's page and CNBC. The Terminal-Bench 67.3% vs 65.8% and LVBench numbers come from secondary write-ups citing OpenAI and are vendor-reported. published_at is an estimate (all coverage is dated Dec 11; exact hour unknown). Fortune quotes Altman: 'Clearly, there was stuff people didn't like about 6.2' (headline snippet only). Persistent mode and the 62.1% GPT-6.2 Astra Terminal-Bench baseline come from search summaries of OpenAI's developer-forum post and The New Stack.",
+      "score": {
+        "total": 73.5,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.5,
+          "credibility": 0.912,
+          "breadth": 0.736,
+          "momentum": 0.622
+        },
+        "coverage": 8,
+        "mentions": 5,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "anthropic-risk-report-update-ai-rd-uncertain-misalignment-rises",
+      "title": "Anthropic raises its AI R&D risk rating from 'low' to 'uncertain' and says misalignment risk has risen",
+      "summary": "In an update to its August 2026 Risk Report, Anthropic says catastrophic risk from misalignment is still 'low' but has increased, and that it can no longer confidently call the risk from automated AI R&D low, so it now rates it 'uncertain'. It says the change is not tied to any incident: its best internal model, 'Model 7', is substantially more capable than the models in the August report. On security, it says no frontier developer currently has strong enough protection against the most sophisticated, well-resourced attackers. Mitigations include pretraining of the next frontier model delayed until January, a 14-day wait being tested before new frontier models are used for capabilities research, risk assessments before pretraining and external deployment that the Responsible Scaling Officer must approve, and highly restricted compute clusters for the most capable models.",
+      "why_it_matters": "A leading lab is saying publicly that its internal models have reached a point where it cannot rule out serious risk from AI-driven AI research, and that no lab can yet secure model weights against top attackers.",
+      "key_numbers": [
+        "AI R&D risk: low → uncertain",
+        "Misalignment: 'low', increased since August",
+        "14-day waiting period (in testing)",
+        "Next frontier pretraining delayed to January"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-11T00:35:00Z",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+        },
+        {
+          "url": "https://cryptoslate.com/anthropic-doubts-its-controls-can-stop-unreleased-ai-model-7-from-deploying-itself-without-permission/",
+          "outlet": "CryptoSlate",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic doubts its controls can stop unreleased AI Model 7 from deploying itself without permission"
+        },
+        {
+          "url": "https://www.actuia.com/en/news/anthropic-says-its-internal-model-7-crosses-its-automated-rd-threshold/",
+          "outlet": "ActuIA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic says its internal Model 7 crosses its automated R&D threshold"
+        },
+        {
+          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "December 2026 AI R&D Risk Update"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
+          "outlet": "Reuters (via Investing.com)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders"
+        },
+        {
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/11/anthropic-warns-of-growing-catastrophic-ai-risks-as-ceo-knocks-huang-and-zuckerberg/",
+          "outlet": "Forbes",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Warns Of Catastrophic AI Risks As Dario Amodei Questions Huang And Zuckerberg's AI Safety Stance"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The primary page was read; it is dated Dec 10 (US time) and the feed timestamp is 00:35Z Dec 11. The January pretraining delay is already in the open calendar, so it is context here, not news. The harvest shows Reuters/Al Jazeera coverage ('Anthropic raises catastrophic AI risk assessment as CEO Amodei slams tech bosses'), but no outlet URL was found. Secondary reports say Model 7 'crosses its automated R&D threshold', a phrase not seen on the primary page. Reuters (via Investing.com) and Forbes also report Amodei criticising Huang and Zuckerberg on 60 Minutes; Reuters describes the misalignment rating as rising from 'very low' to 'low', which differs from the wording on Anthropic's page.",
+      "score": {
+        "total": 73.4,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.912,
+          "breadth": 0.777,
+          "momentum": 0.699
+        },
+        "coverage": 9,
+        "mentions": 6,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "virginia-spanberger-ai-package-emergency-compute-cutoff-1m-daily-fines",
+      "title": "Virginia Gov. Spanberger proposes AI package: frontier-model rules, emergency compute cut-offs, $1M-a-day fines",
+      "summary": "Virginia Gov. Abigail Spanberger unveiled an AI regulation and safety package for the 2027 General Assembly. It would impose safety, testing and incident-reporting duties on frontier-model developers. It would also let the governor cut off computing power to AI models deemed dangerous during a declared state of emergency, with fines of up to $1 million a day for companies that do not comply. Other measures would ban surveillance pricing and using surveillance data to lower wages, confirm that AI-generated CSAM is a crime, crack down on malicious deepfakes and on algorithms that promote problem gambling, and fund grants for small developers. If passed, the measures would take effect July 1, 2027.",
+      "why_it_matters": "Spanberger calls the emergency compute cut-off the first of its kind in the US. Virginia is the world's largest data-centre market, so state power over compute would carry real weight.",
+      "key_numbers": [
+        "Up to $1M/day fines",
+        "Effective July 1, 2027 if passed",
+        "2027 General Assembly session"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Commonwealth of Virginia",
+        "Abigail Spanberger"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-10T21:42:00Z",
+      "sources": [
+        {
+          "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+          "outlet": "Virginia Mercury",
+          "lang": "en",
+          "tier": "press",
+          "title": "Spanberger seeks power to restrict dangerous AI models in emergencies"
+        },
+        {
+          "url": "https://statescoop.com/virginia-governor-proposes-sweeping-ai-regulations-including-limits-on-computing-power/",
+          "outlet": "StateScoop",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power"
+        },
+        {
+          "url": "https://virginiabusiness.com/spanberger-unveils-ai-enforcement-agenda-including-1m-daily-fine-on-companies/",
+          "outlet": "Virginia Business",
+          "lang": "en",
+          "tier": "press",
+          "title": "Spanberger unveils AI enforcement agenda, including $1M daily fine on companies"
+        },
+        {
+          "url": "https://wset.com/news/local/gov-abigail-spanberger-announces-legislation-to-regulate-ai-in-virginia-artificial-intelligence-moving-virginia-forward-december-2026",
+          "outlet": "WSET",
+          "lang": "en",
+          "tier": "press",
+          "title": "Gov. Spanberger announces legislation to regulate AI in Virginia"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.5,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "The announcement was made on Dec 10, and coverage began earlier in the day. 21:42Z is the harvest's first-seen time, and the first report may be several hours earlier, though still inside the 6-hour pre-window allowance. I did not find the governor's own press release. The claim that Virginia is the largest data-centre market comes from general knowledge, not the sources.",
+      "score": {
+        "total": 65.5,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.7,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "openai-first-mainland-china-subsidiary-shanghai-supply-chain",
+      "title": "OpenAI sets up its first mainland China subsidiary in Shanghai, focused on supply chain and hardware",
+      "original_title": "OpenAI在上海成立首家中国子公司，布局供应链和硬件业务",
+      "summary": "Business registration records show that OpenAI has set up a wholly owned Shanghai company, Aolian (Shanghai) Supply Chain Management Co (奥链/奥联（上海）供应链管理有限公司). It was formed on Oct 12 in the Shanghai Free Trade Zone with ¥500,000 of registered capital and is controlled by OAI International Inc. Its scope covers supply-chain management, software development, import and export, procurement agency, industrial design and sales of electronic hardware. OpenAI tax and trade VP Stephen Anthony Bonovich is legal representative and director. An OpenAI spokesperson said the entity supports supply-chain operations. ChatGPT is still not offered in mainland China.",
+      "why_it_matters": "OpenAI's hardware plans, including a pocket AI device reportedly assembled by Luxshare, now have a legal footprint inside China's supply chain at a time of escalating US–China tech controls.",
+      "key_numbers": [
+        "¥500,000 registered capital",
+        "incorporated Oct 12, 2026"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "OpenAI",
+        "Luxshare",
+        "Goertek"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-11T04:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI sets up first mainland China subsidiary, focused on hardware and supply chains"
+        },
+        {
+          "url": "https://cn.technode.com/post/2026-12-11/openai-first-china-subsidiary-shanghai-hardware/",
+          "outlet": "TechNode 动点科技",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "OpenAI在上海成立首家中国子公司，布局供应链和硬件业务"
+        },
+        {
+          "url": "https://money.udn.com/money/story/5603/9935258",
+          "outlet": "Economic Daily News (udn)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "曾控中國AI公司搭便車 路透：OpenAI上海設子公司"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612113953387032.html",
+          "outlet": "East Money",
+          "lang": "zh",
+          "tier": "press",
+          "title": "OpenAI首次在中国开了一家子公司"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.55,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "The publish time is estimated from Dec 11 datelines; Caijing broke the story and Reuters followed, but the Reuters URL was not found. The Chinese name differs between outlets: Reuters and Taiwanese media use 奥联, mainland media use 奥链. The Luxshare and Goertek link is earlier The Information reporting cited by Reuters. Desk A may also cover this: dedupe.",
+      "score": {
+        "total": 64.6,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.7,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.622
+        },
+        "coverage": 5,
+        "mentions": 5,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "minimax-mim-internal-model-trusted-access-beta-cryptanalysis",
+      "title": "MiniMax opens its stronger internal model MIM to vetted institutions and researchers, keeping it out of public M4",
+      "original_title": "MiniMax 内部模型 MIM 开启小范围内测，向受信任的机构、企业和研究人员开放",
+      "summary": "MiniMax said on Dec 11 that it has opened a small-scale beta of MIM, the internal model whose capabilities while M4 was being built exceeded expectations, to trusted institutions, companies and researchers. Under a tiered release, the public M4 ships with some frontier capabilities limited, while MIM keeps them in certain fields. Reports describe separate application channels for companies and individuals, covering five research areas: mathematics, AI, chip design, computer networking and cryptography. MiniMax says MIM solved 55 cryptanalysis challenge instances that had no public solution and has posted traces and code on GitHub. Some reports say applications are open only to applicants in China.",
+      "why_it_matters": "This is a Chinese lab adopting gated, trusted-access release for a frontier model with offensive-cryptanalysis capability. Until now that approach has mostly been taken by US labs.",
+      "key_numbers": [
+        "55 previously unsolved cryptanalysis challenge instances (company claim)",
+        "5 research areas for the beta"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "MiniMax",
+        "MIM",
+        "MiniMax M4"
+      ],
+      "tickers": [
+        "0100.HK"
+      ],
+      "published_at": "2026-12-11T03:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/040/361.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "MiniMax 内部模型 MIM 开启小范围内测，向受信任的机构、企业和研究人员开放"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctvir4978670.shtml",
+          "outlet": "Sina Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax 内部模型开放小范围内测，探索如何负责任地开放前沿能力"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LDT0BHNQ0511DSSR.html",
+          "outlet": "NetEase (163)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcufxm4931637.shtml",
+          "outlet": "Sina Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "国产AI性能太强 多个密码被攻破：MiniMax内测MIM大模型 仅限国人申请"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.6,
+      "novelty": 0.65,
+      "follow_up_of": null,
+      "confidence_note": "The publish time is estimated (Dec 11, Beijing morning) from the Dec 11 dates on IT之家 and Sina. The MiniMax primary post was not found, and the details come from search-result summaries of Chinese outlets. The 55-instance cryptanalysis result and the earlier ARADI claims are MiniMax's own and may first have been disclosed with M4 in early December. 'China-only applicants' appears only in one Sina headline.",
+      "score": {
+        "total": 64.0,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.65,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.607
+        },
+        "coverage": 5,
+        "mentions": 2,
+        "baseline": 1.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "anthropic-claude-duet-out-of-research-preview-150-countries",
+      "title": "Anthropic takes its Claude Duet work agent out of research preview, with no waitlist in 150+ countries",
+      "summary": "Claude Duet, Anthropic's proactive agent that watches connected tools such as email and calendar and picks up tasks unprompted, is out of research preview with no waitlist. It is available to Pro, Max and Ultra subscribers on iOS, Android, Mac and the web in more than 150 countries (heise counts 153), with Team plans getting it on Dec 17. It is not yet available in the EEA, the UK or Switzerland, where Anthropic says it is working to add support. Enterprise customers can request a private beta.",
+      "why_it_matters": "Anthropic's answer to ChatGPT Dots and Meta Muse is now broadly available, so the always-on personal agent becomes a mass-market product.",
+      "key_numbers": [
+        "150+ countries (153 per heise)",
+        "Team plans from Dec 17",
+        "Excludes EEA, UK, Switzerland",
+        "Preview began Oct 21"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "Anthropic",
+        "Claude Duet"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-10T18:17:00Z",
+      "sources": [
+        {
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "outlet": "Claude (Anthropic)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Claude Duet is out of research preview"
+        },
+        {
+          "url": "https://x.com/claudeai/status/2131090969177334183",
+          "outlet": "Claude on X",
+          "lang": "en",
+          "tier": "social",
+          "title": "Claude Duet is out of research preview..."
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+          "outlet": "SiliconANGLE",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist"
+        },
+        {
+          "url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html",
+          "outlet": "heise online",
+          "lang": "other",
+          "tier": "press",
+          "title": "Claude Duet startet in 153 Ländern, Europa muss noch warten"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.6,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The announcement time is taken from the @claudeai post's snowflake ID (18:17Z Dec 10). That is 3.5 h before the window opens, inside the 6 h grace period, and the story is not in recent.txt. The changelog page was read. One secondary source (datastudios) says Duet runs on Claude Opus 5.5, but the changelog does not name a model, so that claim is left out.",
+      "score": {
+        "total": 61.2,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.4,
+          "credibility": 0.835,
+          "breadth": 0.565,
+          "momentum": 0.699
+        },
+        "coverage": 5,
+        "mentions": 6,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "axios-soft-nationalization-frontier-ai-security-clearance-snag",
+      "title": "US officials and frontier labs weigh 'soft nationalization' of AI, but security clearances are a snag, Axios reports",
+      "summary": "Axios reports that US national-security officials and top AI companies are privately discussing a 'soft nationalization' of frontier AI. Options include embedding national-security staff in labs, requiring federal approval before the most advanced models are deployed, classifying frontier research and using equity stakes as financial backstops. A voluntary pre-deployment review involving the NSA already exists. The main obstacle is security clearances, since many top researchers are foreign-born and most non-US citizens cannot obtain a standard clearance.",
+      "why_it_matters": "Federal sign-off before deployment would be a major change in how frontier models reach the market, and the clearance problem could split lab workforces.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US government",
+        "NSA",
+        "OpenAI",
+        "Anthropic",
+        "Google DeepMind"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-11T11:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+          "outlet": "Axios",
+          "lang": "en",
+          "tier": "press",
+          "title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag"
+        },
+        {
+          "url": "https://mlq.ai/news/us-officials-and-frontier-ai-labs-weigh-soft-nationalization-and-classified-model-oversight/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "U.S. officials and frontier AI labs weigh 'soft nationalization' and classified model oversight"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Policy-desk overlap: dedupe if Desk C has it. Seen only in search snippets. The story relies on anonymous sources. published_at is an estimate (Axios dated Dec 11, hour unknown). Which labs are involved was not specified in the snippets; entities other than the NSA are inferred from 'top AI companies'. Consider trimming them.",
+      "score": {
+        "total": 60.6,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.587,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "house-ndaa-rule-vote-fails-197-224-chip-export-controls-stalled",
+      "title": "House rule vote on the NDAA fails 197–224, stalling the Blackwell-to-China ban and Chip Security Act",
+      "summary": "The House rejected the procedural rule for the FY2027 NDAA 197–224 on Dec 10, with 14 Republicans joining Democrats. The rule had also carried a three-year renewal of FISA Section 702. The defeat stalls the chip-export provisions folded into the defence bill: the AI OVERWATCH language barring Blackwell-class sales to China for at least 18 months, the Chip Security Act's location tracking and the MATCH Act's controls on chipmaking tools. The House Rules Committee plans to take up the NDAA and FISA again on Monday, Dec 14. Senate Armed Services chair Roger Wicker did not rule out passage before the holidays.",
+      "why_it_matters": "The setback dims the chance that Congress writes Nvidia's China restrictions into law this year, just as lawmakers seize on Huang's admission that chips were diverted.",
+      "key_numbers": [
+        "197–224 rule vote",
+        "14 Republicans opposed",
+        "18-month Blackwell ban (draft)",
+        "Rules Committee retry Dec 14",
+        "Jan 3, 2027 end of Congress"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US House of Representatives",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-10T19:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Chip export control bills in peril after House vote on NDAA"
+        },
+        {
+          "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/",
+          "outlet": "The Hill",
+          "lang": "en",
+          "tier": "press",
+          "title": "House fails to advance rule on NDAA, FISA Section 702 renewal"
+        },
+        {
+          "url": "https://dailycaller.com/2026/12/10/house-debate-fisa-ndaa-fails/",
+          "outlet": "Daily Caller",
+          "lang": "en",
+          "tier": "press",
+          "title": "House's Attempt To Debate Attaching Warrantless Spying To NDAA Fails In Procedural Vote"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": "ndaa-text-blackwell-china-ban-18-months-chip-security-match-act",
+      "confidence_note": "I found no exact time for the vote. 19:30Z on Dec 10 is an estimate, and if the vote came before 15:48Z it falls outside the allowance. The 18-month figure is from reporting on draft text, and the final NDAA text is unpublished. Some outlets wrongly called this a vote on the bill itself, but it was a rule vote. The Jan 3, 2027 deadline is from Chip Dispatch.",
+      "score": {
+        "total": 59.5,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.583
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "anthropic-joins-russell-1000-top-200-december-reconstitution",
+      "title": "Anthropic joins the Russell 1000 and Top 200 after Friday's close, in the first December Russell reshuffle since 1988",
+      "summary": "FTSE Russell added Anthropic (ANT) to the Russell 1000, Russell Top 200 and Russell Small Cap Completeness indexes after the close on Friday, Dec 11. This is the first time in more than three decades that the Russell indexes have been reconstituted twice in one year. Anthropic qualified under a fast-entry rule for large IPOs introduced in May 2026, but its entry was pushed back from its fifth trading day because of Thanksgiving and concerns about thin liquidity. FTSE Russell classifies it as 100% growth. Estimates of index-linked buying range up to about $2.5B (HSBC, via Storebrand). Shares rose about 1–3.6% in early Friday trade, to near $119–120.",
+      "why_it_matters": "Passive index demand is arriving just before Anthropic's Dec 15 lock-up expiry (up to ~303M shares) and its Nasdaq-100 entry, despite five state finance officials asking for a delay.",
+      "key_numbers": [
+        "Russell 1000, Top 200, Small Cap Completeness",
+        "First December reshuffle since 1988",
+        "~$2.5B estimated tied buying (HSBC/Storebrand)",
+        "IPO price $83; ~$119–120 early Friday",
+        "Lock-up: up to ~303M shares on Dec 15"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "FTSE Russell"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-11T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://kfgo.com/2026/12/11/anthropic-headlines-slimmed-down-russell-indexes-reshuffle/",
+          "outlet": "Reuters (via KFGO)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic headlines slimmed-down Russell indexes reshuffle"
+        },
+        {
+          "url": "https://stockanalysis.com/news/anthropic-joins-russell-1000-december-reshuffle/",
+          "outlet": "StockAnalysis",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic joins Russell 1000 after Friday's close, marking first December reshuffle since 1988"
+        },
+        {
+          "url": "https://de.investing.com/news/stock-market-news/anthropic-ruckt-in-russellindizes-auf-frische-nachfrage-durch-passive-fonds-erwartet-3809288",
+          "outlet": "Investing.com (DE)",
+          "lang": "other",
+          "tier": "press",
+          "title": "Anthropic rückt in Russell 1000 auf: Indexfonds werden zu neuen Käufern"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": "state-officials-urge-nasdaq-ftse-russell-delay-anthropic-index-entry",
+      "confidence_note": "The Reuters story is syndicated (KFGO/WHBL). Exact publication time is unknown, so 12:00Z is an estimate. Reports conflict on the early share-price move (+1%, +2.4% to $119.01 at 10:20 am, +3.6%), and I found no closing price. The $2.5B buying estimate has a single source. Reports also differ on how many shares are counted for the index (FourWeekMBA: 980M, or 7.4%), so that figure is left out. The Nasdaq-100 annual reconstitution list had not been published by search time and should be expected after the window.",
+      "score": {
+        "total": 55.1,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.699
+        },
+        "coverage": 6,
+        "mentions": 6,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "china-ai-stocks-dec11-minimax-up-22pct-zhipu-star50-falls",
+      "title": "China AI stocks Dec 11: MiniMax soars 22% to HK$227.6 and Zhipu gains 5.3%; STAR 50 falls about 2.8%",
+      "original_title": "港股表现分化！恒生科技指数逆势翻红，MiniMax涨超22%",
+      "summary": "MiniMax (0100.HK) closed up 22.1% at HK$227.6 on Friday, its fifth daily gain of more than 10% in two weeks, and is now more than 160% above its Nov 25 low of HK$86.8. GF Securities started coverage with a Buy rating and a HK$278 target, while UBS kept Buy at HK$500. Zhipu rose 5.3%. MiniMax's rally lifted the Hang Seng Tech index 0.31% to 3,560.25, even as the Hang Seng Index fell 0.88% to 22,227.41. In Shanghai, chip stocks pulled back: the STAR 50 was down 3.25% in early trade and reportedly closed 2.82% lower at 1,347.97. DeepSeek-concept stocks were mixed after the IPO report, with several hitting their daily limit while the concept index fell 1.76%.",
+      "why_it_matters": "Hong Kong money is flowing into listed Chinese model makers as MiniMax's M4 gets attention, while mainland chip stocks give back recent gains.",
+      "key_numbers": [
+        "MiniMax +22.1% to HK$227.6",
+        "Zhipu +5.3%",
+        "Hang Seng Tech +0.31%; HSI -0.88%",
+        "STAR 50 -2.82% to 1,347.97 (reported)",
+        "GF Securities target HK$278",
+        "MiniMax >160% above Nov 25 low of HK$86.8"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "MiniMax",
+        "Zhipu",
+        "STAR 50",
+        "DeepSeek"
+      ],
+      "tickers": [
+        "0100.HK",
+        "2513.HK"
+      ],
+      "published_at": "2026-12-11T08:13:00Z",
+      "sources": [
+        {
+          "url": "https://www.21jingji.com/article/20261211/herald/ccfe808c0ebf693cd1ac59cb07a09d39.html",
+          "outlet": "21st Century Business Herald",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股表现分化！恒生科技指数逆势翻红，MiniMax涨超22%"
+        },
+        {
+          "url": "https://www.21jingji.com/article/20261211/herald/7d10e94d2c84774df34fe26ce8d897b1.html",
+          "outlet": "21st Century Business Herald",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax股价大涨22%！较低点反弹超1.6倍，“M4效应” 能否撑起下半场？"
+        },
+        {
+          "url": "https://www.jiemian.com/article/15436668.html",
+          "outlet": "Jiemian",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股收评：恒生指数跌0.88%，恒生科技指数涨0.31%"
+        },
+        {
+          "url": "https://cn.investing.com/news/stock-market-news/article-93CH-3710424",
+          "outlet": "Investing.com",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MINIMAX-W股价今日为何飙升逾22%？"
+        },
+        {
+          "url": "https://www.xuangutong.com/review/ba-market-review-2026-12-11.html",
+          "outlet": "Xuangutong",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "2026年12月11日A股行情复盘，算力退潮科创50跌2.82%，电力与消费逆势吸金"
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkctvir4945554.shtml",
+          "outlet": "Sina Finance",
+          "lang": "zh",
+          "tier": "press",
+          "title": "DeepSeek冲刺万亿估值、6只概念股涨停，成色几何？"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.45,
+      "novelty": 0.3,
+      "follow_up_of": "china-ai-stocks-dec10-minimax-up-5pct-zhipu-star50-fades",
+      "confidence_note": "The MiniMax and Zhipu closes, index levels and broker targets come from search-result summaries of 21jingji, Jiemian and 163.com; the pages could not be fetched. The STAR 50 close (-2.82%, 1,347.97) comes only from a search snippet of Xuangutong and a sina hot-list; an FX168 report gives -3.25% at 09:37 CST. Cambricon and Hygon closes were not found, and Cambricon joins the CSI A50 after the close. A Cailian Press headline in the harvest gives MiniMax's weekly gain as nearly 50%, but its own URL was not found, so that figure is left out of the item. Investing.com gives an intraday +22.6% at HK$228.6.",
+      "score": {
+        "total": 54.0,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.607
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 1.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "asia-chip-stocks-dec11-kospi-5-36pct-sk-hynix-8pct-taiex-5-31pct-nikkei-3-8pct",
+      "title": "Asian chip stocks plunge Dec 11: KOSPI falls 5.36% as SK hynix drops 8.1%; Taiex sinks 5.3%, Nikkei ~3.8%",
+      "summary": "Asian chip stocks sold off on Friday after Thursday's Wall Street rout, with reports citing AI-financing worries and the Fed's rate hike. The KOSPI closed down 5.36% at 5,064.32, after a sell-side sidecar paused program trading at about 9:07 am. SK hynix fell 8.12% to ₩1,165,000 and Samsung Electronics 5.89% to ₩175,900, with foreigners net selling about ₩2.5–2.7 trillion. Taiwan's Taiex dropped 5.31% (2,065.73 points) to 36,814.39, its sixth-largest point loss, as TSMC fell 4.74% to NT$2,010 and MediaTek 8.17%. The Nikkei fell about 3.8% to 57,564.61; one closing report had Tokyo Electron down 4.15%, Advantest 5.61%, SoftBank Group 4.05% and Kioxia 8.15%.",
+      "why_it_matters": "This was the region's worst chip-led day of the week: Korea and Taiwan erased the Dec 10 rebound before Wall Street bounced later on Friday, which shows how exposed Asian memory and foundry names are to doubts about financing the AI build-out.",
+      "key_numbers": [
+        "KOSPI -5.36% to 5,064.32",
+        "SK hynix -8.12% to ₩1,165,000",
+        "Samsung -5.89% to ₩175,900",
+        "Taiex -5.31% to 36,814.39",
+        "TSMC -4.74% to NT$2,010",
+        "Nikkei ~-3.8% to 57,564.61"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "SK hynix",
+        "Samsung Electronics",
+        "TSMC",
+        "Tokyo Electron",
+        "Kioxia",
+        "MediaTek"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "2330.TW",
+        "8035.T",
+        "285A.T",
+        "2454.TW"
+      ],
+      "published_at": "2026-12-11T07:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens",
+          "outlet": "The Korea Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI plunges over 5% as Wall Street sell-off broadens"
+        },
+        {
+          "url": "https://en.sedaily.com/market/2026/12/11/kospi-plunges-5-percent-to-5060-as-foreigners-dump-25",
+          "outlet": "Seoul Economic Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI Plunges 5% to 5,060 as Foreigners Dump 2.5 Trillion Won"
+        },
+        {
+          "url": "https://focustaiwan.tw/business/202612110012",
+          "outlet": "Focus Taiwan (CNA)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Taiex plunges 2,066 points in 6th-largest daily point loss"
+        },
+        {
+          "url": "https://www.thestandard.com.hk/finance/article/351082/Japans-Nikkei-tumbles-over-3-pc-as-global-AI-stock-rout-deepens",
+          "outlet": "The Standard (HK)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Japan's Nikkei tumbles over 3 pc as global AI stock rout deepens"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": "asia-chip-stocks-dec10-kospi-1-71pct-sk-hynix-3pct-softbank-5pct",
+      "confidence_note": "KOSPI, Samsung, SK hynix and Taiex/TSMC figures are consistent across several search snippets. The Nikkei close is uncertain: a single closing report (thelibraryestate.com, citing a SquawkNews flash) gives 57,564.61 (-3.8%), and the Tokyo Electron, Advantest, SoftBank and Kioxia figures come from that same report. FXStreet and FinScans give -3.22% to 57,890, which may be intraday. Reports put foreign net selling in Korea at ₩2.48T (Seoul Economic Daily) or ₩2.69T (Digital Today). Kioxia ticker 285A.T is from my own knowledge and should be checked. Publication time is estimated as after the Asian closes.",
+      "score": {
+        "total": 53.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.393
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "kuaishou-kling-4-5-preview-closed-beta-45-second-video",
+      "title": "Kuaishou's Kling AI starts an early closed beta of its Kling 4.5 preview, with 45-second clips in one pass",
+      "original_title": "独家|可灵AI全新4.5 preview模型已启动超前内测",
+      "summary": "The STAR Market Daily (Cailian Press) reports that Kuaishou's Kling AI has started an early closed beta of a new Kling 4.5 preview model, and that a formal launch may come soon. Testers say it does well on large motion and on understanding characters and space, and that it can generate 45 seconds of footage in a single pass. Kuaishou has not announced specifications or a date.",
+      "why_it_matters": "A 45-second single-pass clip would match Alibaba's new HappyWan (Wan 4.0) and goes beyond the 30 seconds reported for ByteDance's Seedance 2.5, as China's video-model race heats up ahead of Kling's expected Hong Kong IPO.",
+      "key_numbers": [
+        "45-second single-pass video"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Kuaishou",
+        "Kling AI"
+      ],
+      "tickers": [
+        "1024.HK"
+      ],
+      "published_at": "2026-12-11T09:00:00Z",
+      "sources": [
+        {
+          "url": "https://finance.sina.cn/2026-12-11/detail-inkcufxm4958552.d.html",
+          "outlet": "Sina Finance (Cailian Press / 科创板日报)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "独家|可灵AI全新4.5 preview模型已启动超前内测"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8ym9ye0eWkZ",
+          "outlet": "Phoenix Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "可灵AI全新模型已启动超前内测"
+        },
+        {
+          "url": "https://news.17173.com/content/12112026/213231972.shtml",
+          "outlet": "17173",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "消息称快手可灵 AI 全新 4.5 preview 模型已启动超前内测，支持 45 秒画面内容直出"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.45,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "The only source is a single Cailian Press exclusive, which others repeat; Kuaishou has made no official announcement. The publish time is estimated within Dec 11 Beijing daytime. Capabilities are tester impressions. The HappyWan and Seedance comparison comes from Caixin's Dec 9 report.",
+      "score": {
+        "total": 51.9,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.45,
+          "credibility": 0.773,
+          "breadth": 0.393,
+          "momentum": 0.583
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "cryptographers-open-letter-anthropic-openai-restore-model-access",
+      "title": "Dozens of cryptographers, including AES co-designers, urge Anthropic and OpenAI to restore research access to their models",
+      "summary": "An open letter dated Dec 11 asks Anthropic and OpenAI to give the cryptography community state-of-the-art models under narrow anti-misuse safeguards and to work out practical conditions for access together. It follows the labs' Dec 5 joint statement on cryptographic weaknesses and Anthropic's Dec 8 ban on using Claude to develop new attacks on widely used cryptography. Signers argue that the restrictions leave defenders behind if attackers use other AI systems. Signers include AES co-designers Joan Daemen and Vincent Rijmen and Turing laureate Martin Hellman; reported counts range from 42 to 88 as the list grew through Friday.",
+      "why_it_matters": "The labs' new cryptography restrictions now face pushback from the defensive research community they were meant to protect.",
+      "key_numbers": [
+        "42–88 signers (count rising)",
+        "Follows Dec 5 joint statement and Dec 8 Claude policy"
+      ],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "Joan Daemen",
+        "Vincent Rijmen",
+        "Martin Hellman"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-11T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://runtimewire.com/article/aes-creators-lead-88-cryptographers-pressing-anthropic-and-openai-on-model",
+          "outlet": "RuntimeWire",
+          "lang": "en",
+          "tier": "trade",
+          "title": "AES creators lead 88 cryptographers pressing Anthropic and OpenAI on model limits"
+        },
+        {
+          "url": "https://econotimes.com/48-Cryptographers-Seek-Controlled-Access-to-Anthropic-and-OpenAI-Models-1785750",
+          "outlet": "EconoTimes",
+          "lang": "en",
+          "tier": "trade",
+          "title": "48 Cryptographers Seek Controlled Access to Anthropic and OpenAI Models"
+        },
+        {
+          "url": "https://letsdatascience.com/news/cryptographers-urge-anthropic-and-openai-to-grant-researcher-b2380fca",
+          "outlet": "Let's Data Science",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Cryptographers Urge Anthropic and OpenAI to Grant Researchers Access to Models"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": "anthropic-usage-policy-bans-claude-cryptanalysis-new-attacks",
+      "confidence_note": "Seen only in search snippets; the primary letter URL was not found. The Register also covered it (only a tollbit.theregister.com proxy URL surfaced, so it is not cited). published_at is an estimate. Signer counts differ by outlet (42/48/88). The search summary said neither lab had responded.",
+      "score": {
+        "total": 51.0,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.578,
+          "breadth": 0.565,
+          "momentum": 0.699
+        },
+        "coverage": 5,
+        "mentions": 6,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "anthropic-acceleration-ai-capabilities-aeci-300-by-2028",
+      "title": "Anthropic economists model a possible AI 'acceleration', with capability progress roughly doubling over the next two years",
+      "summary": "A Dec 10 Anthropic research post, co-written by economists including Charles Jones, Anton Korinek and Benjamin Jones, models whether AI automating AI research can outrun 'ideas getting harder to find'. Recent estimates suggest AI may now be doubling Anthropic's overall rate of capabilities progress, and the authors project the next two years at roughly double the pace of the past two. Across 219 scenarios, the Anthropic Epoch Capabilities Index (AECI) reaches 300 by end-2028 in 44% of constant-compute-elasticity cases and 94% of rising-elasticity cases, more than 110 points above today's frontier. The authors judge there is a 'better than even chance' that, without further pacing, AI will be vastly more capable than the best humans at most cognitive tasks by end-2028.",
+      "why_it_matters": "This is the quantitative case behind Anthropic's pacing measures, such as delaying pretraining, published on the same night as its higher risk ratings.",
+      "key_numbers": [
+        "219 scenarios",
+        "AECI 300 by end-2028: 44% / 94% of cases",
+        "+110 points above current frontier",
+        "~2x pace over next two years"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Epoch AI"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-10T22:05:00Z",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Understanding the acceleration in AI capabilities"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Primary page read. The page notes its views do not necessarily represent Anthropic's. No independent coverage found. It could be merged with the risk-report item as context.",
+      "score": {
+        "total": 50.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.699
+        },
+        "coverage": 1,
+        "mentions": 6,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "us-chip-stocks-dec11-sox-4pct-rebound-broadcom-9pct-micron-7pct-nvidia-lags",
+      "title": "US chip stocks rebound Dec 11: chip index up ~4.2%, Broadcom ~8.7%, Micron 6.6%; Nvidia gains just 1.6%",
+      "summary": "US chip stocks bounced on Friday, Dec 11, after Thursday's sell-off. The semiconductor index regained about 4.2% after a 4.7% drop on Thursday, and the Nasdaq Composite rose 1.09% to 23,587.96. Broadcom gained about 8.7% to $350.80, still riding its earnings and a fiscal 2027 AI revenue forecast raised to $125B. Micron rose 6.62% to $756.75 now that its CHIPS Act buyback limit has expired and before its Dec 17 results. Nvidia lagged with a 1.6% rise to $127.53, after touching a 52-week low of $123.88 during the session. The Dow slipped about 0.3%, and the Dow and S&P 500 each lost more than 3% on the week.",
+      "why_it_matters": "This was a relief rally, not a reversal: Nvidia stayed near its 2026 low while memory and custom-chip names led, as investors kept separating Nvidia's governance and export troubles from AI demand.",
+      "key_numbers": [
+        "Chip index ~+4.2% (after -4.7% Thu)",
+        "Nvidia +1.6% to $127.53",
+        "Broadcom +8.72% to $350.80",
+        "Micron +6.62% to $756.75",
+        "Nasdaq +1.09% to 23,587.96",
+        "Dow ~-0.3% to 48,993.88"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Broadcom",
+        "Micron",
+        "AMD"
+      ],
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "MU"
+      ],
+      "published_at": "2026-12-11T21:10:00Z",
+      "sources": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/",
+          "outlet": "The Motley Fool",
+          "lang": "en",
+          "tier": "press",
+          "title": "Why Broadcom Stock Is Jumping Again"
+        },
+        {
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs",
+          "outlet": "The Motley Fool",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%"
+        },
+        {
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64068546/why-is-micron-stock-surging-friday",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "press",
+          "title": "Why Is Micron Stock Surging Friday?"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": "us-chip-stocks-dec10-nvidia-5pct-year-low-sox-amd-coreweave-dow-1586",
+      "confidence_note": "Closing figures (chip index +4.2%, NVDA $127.53, MU $756.75, AVGO $350.80, Nasdaq 23,587.96, Dow 48,993.88) come from search snippets of closing reports (thecompanychronicle.com, mlq.ai); I could not open the pages. Motley Fool had AVGO +8.5% at 2:42 pm ET, which is consistent. The snippets say 'semiconductor index' without naming the SOX. Nvidia's intraday low of $123.88 (the 52-week low) is from a Yahoo quote snippet. I found no confirmed AMD close: it was up about 1.4% at $412.99 mid-morning after closing down 6.94% at $407.45 on Thursday. CoreWeave fell 5.51% to $41.51 (Benzinga). Publication time is estimated as the US close.",
+      "score": {
+        "total": 50.4,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.698,
+          "breadth": 0.565,
+          "momentum": 0.442
+        },
+        "coverage": 5,
+        "mentions": 3,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "stonex-cuts-nvidia-target-200-vera-rubin-rental-31b-revenue-shift",
+      "title": "StoneX cuts Nvidia target to $200 from $270, saying Vera Rubin leasing could shift ~$31B a year to rental revenue",
+      "summary": "StoneX analyst Cody Acree cut his Nvidia price target to $200 from $270 and kept a Buy rating. The cut responds to Nvidia's plan, set out at Huang's House Intelligence hearing, to lease rather than sell Vera Rubin systems to regional cloud providers. Acree estimates that the shift could move about 4.2% of fiscal 2028 revenue, roughly $31B a year in his base case, from upfront sales to rental income. He called the hit to FY28 'modest' but warned that 'the payback takes years and ties up cash'. He noted that hyperscalers and large US clouds are reportedly unaffected, and he expects AI stocks not to wash out until about mid-2027.",
+      "why_it_matters": "This is the first sell-side attempt to size how Nvidia's anti-diversion leasing model changes its revenue recognition and cash flow. Nvidia has not yet defined customers, terms or accounting for the model.",
+      "key_numbers": [
+        "PT $270 → $200 (Buy)",
+        "~4.2% of FY28 revenue",
+        "~$31B/yr shifted to rental",
+        "Mid-2027 expected AI stock bottom"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "StoneX"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-11T13:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/nvidia-stock-price-target-cut-to-200-by-stonex-on-rental-model-shift-93CH-5082230",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "NVIDIA stock price target cut to $200 by StoneX on rental model shift"
+        },
+        {
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-faces-31-b-revenue-shift-under-vera-rubin-rental-plan-stone-x-says-as-it-cuts-price-target/cN58XY6R9yF",
+          "outlet": "Stocktwits",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia Faces $31B Revenue Shift Under Vera Rubin Rental Plan, StoneX Says As It Cuts Price Target"
+        },
+        {
+          "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": "huang-house-intel-classified-hearing-apology-nvidia-retain-ownership-regional-clouds",
+      "confidence_note": "The analyst note dates to Dec 11 (24/7 Wall St and Wisevoter both dated Dec 11). The exact time is estimated. The SCMP link (05:10Z Dec 11) is for leasing context only; the leasing plan itself was covered Dec 10. This is a minor item and could be merged into the US chip stocks item instead.",
+      "score": {
+        "total": 48.1,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.442
+        },
+        "coverage": 5,
+        "mentions": 3,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "openai-hires-uber-georgie-jeffreys-cmo",
+      "title": "OpenAI hires Uber's global marketing head Georgie Jeffreys as chief marketing officer",
+      "summary": "OpenAI has hired Georgie Jeffreys, who spent more than a decade at Uber and most recently led its global marketing, as chief marketing officer. Adweek first reported the hire on Dec 10, and OpenAI confirmed it in a note from president Greg Brockman. She reports to Jill Hazelbaker, another former Uber executive, who joined in early December as chief corporate affairs officer. Jeffreys succeeds Kate Rouch, OpenAI's first CMO.",
+      "why_it_matters": "OpenAI is building out its reputation and marketing team as ChatGPT advertising scales and IPO talk grows.",
+      "key_numbers": [
+        "10+ years at Uber",
+        "ChatGPT ads ~$3B annualised (Adweek, per secondary reports)"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Georgie Jeffreys",
+        "Uber",
+        "Jill Hazelbaker"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-10T22:33:00Z",
+      "sources": [
+        {
+          "url": "https://qz.com/openai-hires-uber-georgie-jeffreys-chief-marketing-officer-121126",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI hires Uber's Georgie Jeffreys as chief marketing officer"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/private-markets/26/12/64097427/openai-brings-in-former-uber-executive-to-help-shape-its-public-image-ahead-of-ipo",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Brings In Former Uber Executive To Help Shape Its Public Image Ahead Of IPO"
+        },
+        {
+          "url": "https://marketingweek.com/open-ai-cmo-uber",
+          "outlet": "Marketing Week",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI appoints CMO from Uber to lead consumer marketing"
+        },
+        {
+          "url": "https://www.storyboard18.com/brand-makers/openai-appoints-former-uber-marketing-executive-georgie-jeffreys-as-cmo-ws-l-116546.htm",
+          "outlet": "Storyboard18",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI appoints former Uber marketing executive Georgie Jeffreys as CMO"
+        },
+        {
+          "url": "https://www.socialsamosa.com/industry-updates/openai-former-uber-marketing-executive-georgie-jeffreys-cmo-12898193",
+          "outlet": "Social Samosa",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI appoints former Uber marketing executive Georgie Jeffreys as CMO"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Seen only in search snippets; no article was fetched. The harvest shows ADWEEK/Bloomberg/The Information at 22:33Z Dec 10, but no Adweek URL was found. Sources disagree on when Rouch left, so that date is omitted. The ~$3B ads figure is attributed to Adweek only through secondary reports (mlq.ai, chipdispatch).",
+      "score": {
+        "total": 46.7,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.622
+        },
+        "coverage": 5,
+        "mentions": 5,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-17",
+      "title": "Claude Duet becomes available on Anthropic Team plans (owners can enable earlier or keep off)",
+      "kind": "launch",
+      "confidence": "confirmed",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "Anthropic and its founders must answer music publishers' amended $3B copyright complaint (N.D. Cal.)",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/"
+    },
+    {
+      "date": "2027-03-31",
+      "title": "Hearing on motions to dismiss in music publishers v. Anthropic (or later)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "House Rules Committee retakes the FY2027 NDAA (chip-export provisions) and FISA after failed rule vote",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Nasdaq-100 annual reconstitution list after the US close (Anthropic expected in)",
+      "kind": "result",
+      "confidence": "expected",
+      "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins"
+    },
+    {
+      "date": "2027-07-01",
+      "title": "Virginia AI package (frontier-model rules, compute cut-offs) would take effect if passed",
+      "kind": "policy",
+      "confidence": "rumored",
+      "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/"
+    },
+    {
+      "date": "2026-12",
+      "title": "Kuaishou Kling AI 4.5 (preview in closed beta) expected to launch officially soon",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://finance.sina.cn/2026-12-11/detail-inkcufxm4958552.d.html"
+    },
+    {
+      "date": "2026-12",
+      "title": "Moonshot's first Kimi Flash model, able to run inference on Chinese chips, due 'soon' (LatePost)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips"
+    }
+  ],
+  "notes": "The nightly harvest was stale (it ended 2026-12-11T10:34Z), so the rest of the window was covered with WebSearch only. WebFetch reached only anthropic.com and claude.com; most other figures rest on cross-checked search snippets, as each confidence_note says. The search index was thin for Dec 11 US-afternoon news, so late-Friday announcements may be missing, and the Nasdaq-100 reconstitution list had not appeared by search time. Dropped as outside the window: Time's Person of the Year (Amodei, Dec 10 ~12:38Z), the $240M SF housing pledge (Dec 10 12:20Z), Qwen-SVG (Dec 10 ~12:40Z), the SAFE AI Act draft and TRACE Act (Dec 2 / Dec 9), Microsoft MAI Code 2.1 (Dec 10, hour unknown), MOFCOM's NDAA countermeasure warning (Dec 10 evening Beijing time), Kimi's reported Flash model (LatePost, ~13:30Z Dec 10), AlphaFold Kinome (Dec 10 14:02Z) and Baidu's five-level agent model (Dec 10). Dropped as unverifiable: Anthropic's 'Helpful, Honest, and Harmless Robots' alignment post, HF 'Open Data Behind Nemotron', the OpenFace open-model torrent archive, and any reply to UK MPs' Dec 11 METR-report deadline.",
+  "learn": [
+    {
+      "id": "paired-benchmark-gap-significance",
+      "gap": "llm-eval",
+      "title": "Test whether a 1.5-point benchmark lead is real with a paired McNemar test",
+      "item_ids": [
+        "openai-gpt-6-3-astra-launch-sound-motion-3x-usage"
+      ],
+      "why_today": "OpenAI's GPT-6.3 Astra beats Claude Fable 5.2 on Terminal-Bench 4.1 by 67.3% to 65.8%, a 1.5-point vendor-reported gap.",
+      "explanation": "When two models run the same task set, compare them paired, not as two independent proportions. Tasks both models pass or both fail carry no information about the difference. Only the discordant tasks do, where exactly one model succeeds. Under the null, each discordant task is a fair coin, so the exact McNemar test is a binomial test on those counts. The paired standard error is much smaller than the unpaired one because shared task difficulty cancels. Even so, a 1.5-point gap needs roughly (2/0.015)^2 times the discordance rate in tasks to sit 2 SE from zero: about 1,800 tasks at 10% discordance. The method breaks when runs are stochastic: then each model-task pair is a Bernoulli rate, not a fixed outcome, and you need repeated seeds, or a hierarchical model, before pairing. The counts in the snippet are illustrative.",
+      "math": "\\hat\\Delta=\\frac{n_{10}-n_{01}}{N},\\quad \\widehat{SE}=\\frac{1}{N}\\sqrt{n_{10}+n_{01}-\\frac{(n_{10}-n_{01})^2}{N}},\\quad N_{\\text{req}}\\approx\\Big(\\frac{z}{\\Delta}\\Big)^2 d",
+      "python": "# Is a 1.5-point benchmark gap real? Paired comparison on the same N tasks.\n# All counts are illustrative, not any lab's actual task set or results.\nimport math\nN = 400                     # illustrative number of tasks\nboth, a_only, b_only = 251, 18, 12   # A pass rate 269/400, B pass rate 263/400\nneither = N - both - a_only - b_only\npA, pB = (both + a_only) / N, (both + b_only) / N\ndelta = pA - pB\n# Paired SE uses only the discordant tasks (McNemar logic)\nse_paired = math.sqrt(a_only + b_only - (a_only - b_only) ** 2 / N) / N\n# Unpaired SE pretends the two runs used independent task samples\nse_unpaired = math.sqrt(pA * (1 - pA) / N + pB * (1 - pB) / N)\nprint(f\"A={pA:.3f}  B={pB:.3f}  delta={delta:+.3f}  (discordant {a_only}+{b_only})\")\nprint(f\"95% CI paired  : {delta - 1.96*se_paired:+.3f} .. {delta + 1.96*se_paired:+.3f}\")\nprint(f\"95% CI unpaired: {delta - 1.96*se_unpaired:+.3f} .. {delta + 1.96*se_unpaired:+.3f}\")\n# Exact McNemar p-value: under H0 each discordant task is a fair coin\nn, k = a_only + b_only, max(a_only, b_only)\np = min(1.0, 2 * sum(math.comb(n, i) for i in range(k, n + 1)) / 2 ** n)\nprint(f\"McNemar exact two-sided p = {p:.3f}\")\n# Tasks needed so a 1.5-pt gap sits 2 SE from zero, by discordance rate\nfor disc in (0.05, 0.10, 0.20):\n    print(f\"discordance {disc:.0%}: need ~{(2 / 0.015) ** 2 * disc:,.0f} tasks\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations (Miller, 2024)",
+          "url": "https://arxiv.org/abs/2411.00640"
+        }
+      ]
+    },
+    {
+      "id": "long-horizon-agent-checkpoint-reliability",
+      "gap": "agent-engineering",
+      "title": "Estimate how per-step reliability and checkpoints bound long-running agent runs",
+      "item_ids": [
+        "openai-gpt-6-3-astra-launch-sound-motion-3x-usage",
+        "anthropic-claude-duet-out-of-research-preview-150-countries"
+      ],
+      "why_today": "OpenAI says GPT-6.3 Astra's new persistent mode lets a single Codex or Responses API request run for hours, sometimes more than a day.",
+      "explanation": "If an agent run is n steps and each step independently succeeds with probability p, one-shot success is p^n. That decays fast: the 50% half-life is ln 0.5 / ln p, about 69 steps at p = 0.99. Checkpointing changes the shape. Split the run into segments of k steps, each of which can be retried from its last good state. Then success is the product over segments of 1 - (1 - p^k)^(r+1), which stays high as long as each segment is short relative to the half-life. So long-horizon harnesses invest in verifiable intermediate states, such as tests, commits and saved plans, more than in squeezing p. The model breaks when errors are silent (a bad step passes its check and poisons later segments) or correlated (a retry repeats the same mistake). There, better verifiers matter more than more retries. All reliabilities in the snippet are illustrative.",
+      "math": "P_{\\text{one-shot}}=p^{n},\\qquad P_{\\text{ckpt}}=\\Big[1-(1-p^{k})^{r+1}\\Big]^{n/k}",
+      "python": "# Why long-running agents need checkpoints: success over a horizon of n steps.\n# Illustrative per-step reliabilities; not measurements of any product.\ndef p_success(p, n):            # one shot, any failure ends the run\n    return p ** n\ndef p_with_checkpoints(p, n, k, retries):\n    # split into n/k segments; each segment may be retried from its checkpoint\n    seg = p ** k\n    seg_ok = 1 - (1 - seg) ** (retries + 1)\n    return seg_ok ** (n // k)\ndef half_life(p):               # steps until success prob falls to 50%\n    import math\n    return math.log(0.5) / math.log(p)\nfor p in (0.99, 0.995, 0.999):\n    n = 1000\n    print(f\"p={p}: half-life {half_life(p):7.0f} steps | \"\n          f\"1000 steps one-shot {p_success(p, n):.3f} | \"\n          f\"checkpoint every 50, 2 retries {p_with_checkpoints(p, n, 50, 2):.3f}\")\n",
+      "minutes": 12,
+      "refs": [
+        {
+          "title": "Measuring AI Ability to Complete Long Tasks (Kwa et al., METR, 2025)",
+          "url": "https://arxiv.org/abs/2503.14499"
+        }
+      ]
+    }
+  ]
+}
