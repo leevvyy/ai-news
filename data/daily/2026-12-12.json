@@ -1,0 +1,806 @@
+{
+  "date": "2026-12-12",
+  "window": {
+    "start": "2026-12-11T21:48:00Z",
+    "end": "2026-12-12T21:48:00Z"
+  },
+  "tldr": [
+    "Huawei's Eric Xu said Ascend AI chip shipments passed 1 million in 2026 and forecast roughly tenfold growth in five years, with revenue set to top ¥1 trillion for the first time. At Huawei's Ascend software conference, its compute chief said Chinese models will approach 10T parameters next year, and Moonshot adapted Kimi K3.1 Pro to Ascend supernodes.",
+    "Nasdaq's annual Nasdaq-100 reshuffle adds Anthropic, GM and Hilton and drops CoreWeave and Microchip, effective Dec 21. The WSJ reports OpenAI's enterprise product sales ran 42% below their Q4 target in November, and OpenAI pushed its first device reveal to 2027.",
+    "The Nvidia diversion scandal widened: Reuters found Alice Huang kept running Megaspeed business via a Shanghai affiliate for months after her August 2025 exit and linked 45+ Chinese firms to her family. The WSJ says SoftBank sold data-centre startup SkyVault over possible links to her."
+  ],
+  "items": [
+    {
+      "id": "huawei-ascend-1m-shipments-revenue-1-trillion-yuan-tenfold",
+      "title": "Huawei says Ascend shipments passed 1 million in 2026 and expects first ¥1 trillion revenue year",
+      "original_title": "华为今年营收有望首次突破万亿元，昇腾发货量已超百万",
+      "summary": "At Huawei's 2026 global core supplier conference, rotating chairman Eric Xu said Ascend AI shipments passed 1 million units this year, ahead of the company's own forecast, and projected roughly tenfold growth over the next five years. He expects 2026 revenue to exceed ¥1 trillion for the first time, up from ¥880.9 billion in 2025 and above the 2020 record of about ¥891 billion. Xu called insufficient supply the main constraint on Huawei for the coming years and urged suppliers to expand capacity. Reports say he described a cadence of roughly one Ascend generation per year, with compute doubling each generation.",
+      "why_it_matters": "This is the first company-stated volume figure for Ascend, and it confirms that China's main Nvidia substitute is limited by supply rather than demand. The statement matters for Chinese labs' compute plans and for the debate over US export controls. Huawei gave no product mix or counting method, so the 1 million figure cannot be checked independently.",
+      "key_numbers": [
+        ">1M Ascend units shipped in 2026",
+        ">¥1T 2026 revenue expected (2025: ¥880.9B)",
+        "~10x Ascend shipments in 5 years",
+        "~1 Ascend generation per year, compute doubling each"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Huawei"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T02:04:00Z",
+      "sources": [
+        {
+          "url": "https://www.nbd.com.cn/articles/2026-12-12/4676899.html",
+          "outlet": "每日经济新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "今年经营规模万亿元在望！华为昇腾卖爆了：发货量已突破百万，未来5年有望10倍增长"
+        },
+        {
+          "url": "https://news.qq.com/rain/a/20261212A097FW00",
+          "outlet": "腾讯新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "华为徐直军：2026年昇腾发货量破百万，公司经营超预期"
+        },
+        {
+          "url": "https://m.21jingji.com/article/20261212/herald/21b7c6a9260aace2d6ec6684161fb3a5.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "今年经营规模万亿元在望！华为昇腾卖爆了：发货量已突破百万，未来5年有望10倍增长"
+        },
+        {
+          "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls"
+        },
+        {
+          "url": "https://global.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html",
+          "outlet": "China Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Huawei expects 2026 revenue to top 1 trillion yuan as Ascend shipments surge"
+        },
+        {
+          "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Huawei says it shipped more than 1 million Ascend AI products in 2026"
+        }
+      ],
+      "coverage": 14,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Xu's remarks were first published on Huawei's internal 心声社区 forum, according to Chinese coverage. All outlets cite the same speech; the harvest shows 12 Chinese outlets from 02:04Z plus SCMP at 07:19Z. Article pages could not be fetched (domains blocked), so the facts come from multiple search-result snippets. Revenue is reported both as 营收 and as 经营规模 (scale of operations). The 'one generation per year' cadence, and further remarks that China's chipmaking will trail for a long time and that HarmonyOS faces difficulties for two years because of memory costs, appear only in English secondary coverage citing Bloomberg; I have not verified them in Chinese sources. Huawei did not state the counting method for the 1 million figure or which products it covers.",
+      "score": {
+        "total": 75.7,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.903,
+          "momentum": 0.903
+        },
+        "coverage": 14,
+        "mentions": 3,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "nasdaq-100-reconstitution-2026-anthropic-in-coreweave-microchip-out",
+      "title": "Nasdaq's annual Nasdaq-100 reshuffle adds Anthropic, GM and Hilton and drops CoreWeave and Microchip",
+      "summary": "After the close on Friday Dec 11, Nasdaq announced its 2026 annual reconstitution of the Nasdaq-100. Anthropic (ANT), General Motors, Hilton, Kimberly-Clark and Medline join, and Alnylam, CoreWeave (CRWV), DexCom, Microchip Technology and Old Dominion Freight Line leave. All changes take effect before the open on Dec 21. Anthropic comes in under the index's Fast Entry provisions, which Nasdaq first flagged on Dec 3. CoreWeave, added only in June 2026, is dropped after its share price slid; it closed around $40.89 on Dec 11.",
+      "why_it_matters": "Anthropic's entry forces passive buying (J.P. Morgan earlier estimated about $12.7B, though the thin float could shrink that) in the same week that up to ~303M lock-up shares unlock. CoreWeave's exit loses it QQQ-linked demand just as investors worry about neocloud credit.",
+      "key_numbers": [
+        "5 added / 5 removed",
+        "Effective before open Dec 21",
+        "~$12.7B est. index buying of ANT (J.P. Morgan, pre-announcement)",
+        "CRWV ~$40.89 on Dec 11"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nasdaq",
+        "Anthropic",
+        "CoreWeave",
+        "Microchip Technology"
+      ],
+      "tickers": [
+        "ANT",
+        "CRWV",
+        "MCHP"
+      ],
+      "published_at": "2026-12-11T21:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html",
+          "outlet": "Nasdaq (GlobeNewswire)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index®"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4681906-anthropic-join-nasdaq-100-coreweave-exit",
+          "outlet": "Seeking Alpha",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic to join Nasdaq 100; CoreWeave to exit (ANT:NASDAQ)"
+        },
+        {
+          "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed",
+          "outlet": "StockTitan",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic, GM and Hilton Join the Nasdaq-100 in the December 2026 Reconstitution"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.6,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The add/drop list comes from search snippets quoting the Nasdaq release (GlobeNewswire, plus a Stockhouse copy dated Dec 11). I could not fetch the release itself. published_at is an estimate ('after the close Dec 11', possibly just before the window opens); Bloomberg first ran it at 01:43Z Dec 12. The calendar already lists Anthropic's Dec 21 entry as confirmed via Fast Entry (Dec 3), so what is new here is the full reshuffle, mainly CoreWeave's exit. The $12.7B J.P. Morgan figure predates the announcement (Reuters/Zawya), and Dealroom cites a separate estimate of about $6B. CRWV's close is from Yahoo Finance/Seeking Alpha snippets. Desk lead may want to merge or replace this with the calendar line.",
+      "score": {
+        "total": 61.9,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.4,
+          "credibility": 0.835,
+          "breadth": 0.689,
+          "momentum": 0.583
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "wsj-openai-q4-enterprise-revenue-42pct-below-target-november",
+      "title": "WSJ: OpenAI's enterprise product sales were 42% below their Q4 target in November",
+      "summary": "The Wall Street Journal reports, citing internal financials, that OpenAI lagged its fourth-quarter revenue goals for many key parts of its business in November. That includes missing the sales target for its enterprise/business product by 42%. Secondary write-ups add that overall revenue grew only about 3% month on month in November and that advertising also missed its target, by roughly 20%. The report follows a Dec 3 WSJ story that OpenAI was trailing its internal Q4 revenue target, with annualized revenue stalled at about $50B.",
+      "why_it_matters": "Enterprise is the segment where OpenAI is losing ground to Anthropic, and a miss this size raises fresh questions about how it pays for its compute commitments to Oracle, Microsoft, CoreWeave and SoftBank's Stargate. That matters for AI-infrastructure stocks already under pressure.",
+      "key_numbers": [
+        "-42% vs enterprise product Q4 sales target",
+        "~3% m/m overall revenue growth in Nov (secondary reports)",
+        "Ads ~20% below target (secondary reports)",
+        "~$50B annualized revenue (Dec 3 WSJ report)"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-11T23:53:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-openai-is-42-behind-its-business-revenue-goal-wsj-reports/",
+          "outlet": "FourWeekMBA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Is 42% Behind Its Business Revenue Goal, WSJ Reports"
+        },
+        {
+          "url": "https://dailydigest.com/story/openai-misses-product-revenue-goal-by-42-wsj-says-1044550/",
+          "outlet": "Daily Digest",
+          "lang": "en",
+          "tier": "trade",
+          "title": "WSJ reports OpenAI's product revenue was 42% below its goal"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.7,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "WSJ original is paywalled and its URL was not seen. The facts come from the Bloomberg relay snippet ('missing its enterprise product's sales target by 42%') and secondary summaries. The ~3% m/m and ~20% ad-miss figures appear only in secondary/aggregator write-ups, so treat them as unverified. Published_at is the Bloomberg relay time; the WSJ piece may be slightly earlier. The Dec 3 WSJ story is not in recent.txt (before the 7-day window). Note: the GPT-6.3 Astra launch is covered elsewhere; one aggregator ties the miss to the earlier GPT-6.2 reception.",
+      "score": {
+        "total": 60.1,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.5,
+          "credibility": 0.691,
+          "breadth": 0.487,
+          "momentum": 0.451
+        },
+        "coverage": 4,
+        "mentions": 3,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "ascend-open-source-conference-zhang-xiwei-10t-models-cann",
+      "title": "Huawei's Ascend conference: compute chief expects Chinese models to approach 10T parameters next year",
+      "original_title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
+      "summary": "At the 2026 Ascend Open-Source Software Conference in Beijing on Dec 12, Huawei VP and Computing Product Line president Zhang Xiwei said Chinese large models will move from trillion-parameter to 10T-parameter scale next year. He said Ascend will improve software usability (fused operators, parallel acceleration, stability) so that it can support pretraining of next-generation models. Zhang said Ascend works with more than 90 major AI communities, will fully support Triton, PyTorch, vLLM, SGLang and verl, and will offer hundreds of thousands of developer boards and tens of thousands of cards of community compute. Reports from the event also say the CANN community has open-sourced more than 35 million lines of code, with external contributions above 50%.",
+      "why_it_matters": "Huawei admits that software usability, not only chip supply, has held Ascend back, and it is trying to make Ascend a pretraining platform rather than mainly an inference target. DeepSeek, MiniMax, Kimi and GLM were named as models built natively on Ascend.",
+      "key_numbers": [
+        "10T-param models expected in China next year",
+        "35M+ lines of CANN code open-sourced",
+        ">50% external contributions",
+        "90+ AI communities",
+        "tens of thousands of cards of community compute"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Huawei",
+        "DeepSeek",
+        "MiniMax",
+        "Moonshot AI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T05:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/041/040.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练"
+        },
+        {
+          "url": "http://stock.10jqka.com.cn/20261212/c682821203.shtml",
+          "outlet": "同花顺",
+          "lang": "zh",
+          "tier": "press",
+          "title": "华为计算产品线总裁张熙伟：将加速原生创新 支撑下一代10T级模型预训练"
+        },
+        {
+          "url": "https://biz.zol.com.cn/1282/12828579.html",
+          "outlet": "中关村在线",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LDVK15870512B07B.html",
+          "outlet": "网易",
+          "lang": "zh",
+          "tier": "press",
+          "title": "不止DeepSeek！多家头部大模型厂商正与昇腾展开合作"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "published_at is an estimate from the conference date (Dec 12, Beijing daytime) and the 同花顺 article IDs. Pages could not be fetched, so the facts come from search snippets of several outlets. The '35M+ lines, >50% external' CANN figures appear in a snippet from conference coverage and are not attributed to a named speaker. The conference was already in the calendar (recent.txt); this item reports what was said there. Ascend shipment figures come from Xu's separate supplier-conference speech (see the Huawei item), not from this conference.",
+      "score": {
+        "total": 59.5,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.903
+        },
+        "coverage": 6,
+        "mentions": 3,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "reuters-alice-huang-ran-megaspeed-affiliate-longteng-after-exit",
+      "title": "Reuters: Alice Huang kept steering Megaspeed for months after her 'departure', via a Shanghai affiliate",
+      "summary": "A Reuters investigation, citing two people with direct knowledge and company records, finds that Alice Huang stayed deeply involved in Singapore-based Megaspeed's business for months after officially leaving its executive post in August 2025. She ran a closely affiliated Shanghai company, Shanghai Longteng Zhisuan Data Group, and handled Megaspeed customers and orders day to day without a title; staff called her 'Boss Huang'. Reuters identified at least 45 Chinese investment firms and data-centre operators linked to Huang, her husband and her sister. Megaspeed said in November that she 'currently has no role with the company'. None of the three has been charged.",
+      "why_it_matters": "The report directly contradicts Megaspeed's account, and that account underpins Nvidia's position that its internal review found nothing. It lands before Lutnick's Dec 17 Senate Banking session and adds to the SEC, DOJ and Commerce probes disclosed in Nvidia's 10-Q.",
+      "key_numbers": [
+        "45+ linked Chinese firms",
+        "Left exec role Aug 2025"
+      ],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "Megaspeed",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T10:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html",
+          "outlet": "CNBC (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html",
+          "outlet": "Yahoo Finance (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters"
+        },
+        {
+          "url": "https://cryptobriefing.com/alice-huang-megaspeed-shanghai-firm-reuters/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Alice Huang kept steering Megaspeed through a Shanghai firm after exit, Reuters reports"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "This is a single-outlet investigation (Reuters), syndicated by CNBC and Yahoo. published_at is estimated from the Yahoo URL ids and the Dec 12 date, so it is probably about 10:00Z (it is not in the 10:42Z harvest). The facts come from search snippets. Reuters says it could not establish what control, if any, Huang still has. DOJ is reportedly examining possible foreign-agent violations. Nvidia is not tagged because the story is about Megaspeed/Huang rather than an Nvidia action.",
+      "score": {
+        "total": 59.1,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.689
+        },
+        "coverage": 4,
+        "mentions": 2,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "moonshot-kimi-k3-1-pro-ascend-supernode-training-inference",
+      "title": "Moonshot says Kimi K3.1 Pro now runs training and inference on Huawei Ascend supernodes",
+      "original_title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配",
+      "summary": "At Huawei's Ascend Open-Source Software Conference on Dec 12, Kimi enterprise-business head Huang Zhenxin said Moonshot AI and Huawei Ascend have completed supernode training and inference adaptation and joint optimisation for Kimi K3.1 Pro. According to IT之家, the work includes day-0 inference support and LoRA fine-tuning validated on a 128-card Ascend Atlas 950 SuperPOD. K3.1 Pro is a 2.8-trillion-parameter MoE model with native vision and a 1M-token context window. Ascend had already announced day-0 inference support for the model in November.",
+      "why_it_matters": "Kimi now joins DeepSeek and MiniMax as a frontier Chinese lab running work on Huawei hardware beyond inference. That is a step toward Chinese labs training on domestic chips as US export curbs tighten. The validated training work is LoRA fine-tuning, not full pretraining.",
+      "key_numbers": [
+        "2.8T-param MoE",
+        "128-card Atlas 950 SuperPOD (LoRA fine-tuning)",
+        "1M-token context"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Moonshot AI",
+        "Huawei"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T04:55:51Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/040/929.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261212/c682820092.shtml",
+          "outlet": "同花顺",
+          "lang": "zh",
+          "tier": "press",
+          "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配"
+        },
+        {
+          "url": "https://news.17173.com/content/12122026/153154354.shtml",
+          "outlet": "17173",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The harvest lists 4 outlets from 04:55Z (36氪, IT之家, 光通信Pro, 新浪). Details come from search snippets; I could not fetch the pages. I found no official Moonshot or Huawei post. No performance figures were disclosed. The training side is LoRA fine-tuning validation, not pretraining.",
+      "score": {
+        "total": 55.7,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.789
+        },
+        "coverage": 5,
+        "mentions": 2,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "wsj-softbank-sold-skyvault-over-possible-alice-huang-link",
+      "title": "WSJ: SoftBank bought, then sold, data-centre startup SkyVault over possible links to Alice Huang",
+      "summary": "SoftBank completed its acquisition of US data-centre startup SkyVault on Sept 30, then sold it back to its founders and ended the partnership. The Wall Street Journal reports that executives worried about links between SkyVault's management and Alice Huang, the former Megaspeed managing director at the centre of the Nvidia chip-diversion scandal. SkyVault's CTO, Dustin Cho, previously held the same job at Megaspeed. It is unclear whether SoftBank found evidence of ties or acted as a precaution. Jensen Huang had talked up the startup, which helped draw Masayoshi Son's interest. SoftBank says it no longer works with SkyVault on any projects. SkyVault US denies any connection to Chinese operations.",
+      "why_it_matters": "The Megaspeed fallout is now reaching Nvidia's partners' deal-making: SoftBank, a key Stargate backer, unwound an acquisition over reputational and export-control risk, which raises the due-diligence bar for AI-infrastructure deals that touch the Huang network.",
+      "key_numbers": [
+        "Acquisition closed Sept 30, 2026",
+        "Exit confirmed by early Dec"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "SoftBank",
+        "SkyVault AI",
+        "Megaspeed",
+        "Nvidia"
+      ],
+      "tickers": [
+        "9984.T"
+      ],
+      "published_at": "2026-12-12T04:39:00Z",
+      "sources": [
+        {
+          "url": "https://www.investing.com/news/company-news/softbank-exits-skyvault-investment-amid-concerns-over-alice-huang-links--wsj-5083355",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "SoftBank exits SkyVault investment amid concerns over Alice Huang links - WSJ"
+        },
+        {
+          "url": "https://mlq.ai/news/softbank-bought-then-sold-data-center-startup-skyvault-over-alice-huang-link/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "SoftBank bought, then sold, data center startup SkyVault over Alice Huang link"
+        },
+        {
+          "url": "https://cryptobriefing.com/softbank-exits-skyvault-alice-huang-ties/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "SoftBank exited data-center startup SkyVault over possible ties to Alice Huang"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The WSJ original URL was not seen (paywalled); the harvest shows WSJ and a Reuters relay at 04:39Z Dec 12. The facts come from search snippets of the relays. The sale itself was first reported by The Information around Dec 5 to 7 (citing Megaspeed ties; a SoftBank spokesperson confirmed the exit on Dec 5). That earlier story is not in recent.txt. What is new is the WSJ's Alice Huang angle and the CTO link. Sources differ on how big SoftBank's earlier stake was (33% in July vs full control).",
+      "score": {
+        "total": 55.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.583
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "openai-hardware-device-reveal-slips-to-2027",
+      "title": "OpenAI confirms it will not reveal its first hardware device in 2026; first look moves to 2027",
+      "summary": "OpenAI confirmed to Fortune that it no longer plans to show its first consumer hardware device, designed with Jony Ive's team, before the end of 2026. It had previously said the reveal would happen this year, with sales not expected until 2027. OpenAI gave no reason for the slip. Coverage notes that an OpenAI filing in Apple's trade-secrets lawsuit said one supplier stopped working with it for fear of losing Apple business. Bloomberg has reported the device is a speaker-like gadget built around OpenAI's Dots agent.",
+      "why_it_matters": "OpenAI's push into consumer hardware, and its plan to own a device channel apart from Apple and Google phones, slips again. The news landed the same night as reports that OpenAI missed its product-revenue goal, adding to questions about how it will turn usage into revenue.",
+      "key_numbers": [
+        "Reveal: 2026 -> 2027",
+        "Earliest shipping per earlier court filing: Feb 2027"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Jony Ive",
+        "Apple"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T00:17:00Z",
+      "sources": [
+        {
+          "url": "https://www.investing.com/news/company-news/openai-delays-unveiling-of-first-consumer-hardware-device-to-2027--fortune-5083157",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI delays unveiling of first consumer hardware device to 2027 - Fortune"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-delays-jony-ives-081636844.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Reportedly Delays Jony Ive's Mystery AI Device Reveal To 2027 — Sam Altman Says 'Please Let Us Just Surprise You'"
+        },
+        {
+          "url": "https://mlq.ai/news/openai-delays-first-look-at-jony-ive-hardware-device-to-2027-fortune-reports/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI delays first look at its Jony Ive hardware device to 2027"
+        },
+        {
+          "url": "https://finimize.com/content/openai-pushed-back-its-first-ai-device-reveal-to-2027",
+          "outlet": "Finimize",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Pushed Back Its First AI Device Reveal To 2027"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Fortune broke the story; I could not find the original Fortune URL, so the sources are syndications and write-ups of it. The harvest dates the Fortune/Reuters item to 2026-12-12T00:17Z; some write-ups say Fortune reported on Dec 11 US time. The supplier detail from the Apple lawsuit filing and the Bloomberg description of the device come from secondary write-ups. The Feb 2027 shipping date comes from an earlier court filing (Iyo trademark case), not from this report. Desk B covers the WSJ revenue-miss story.",
+      "score": {
+        "total": 55.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.451
+        },
+        "coverage": 6,
+        "mentions": 3,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "modelscope-devcon-2026-35m-users-250m-daily-downloads",
+      "title": "Alibaba's ModelScope reports 35M users and 250M daily downloads, adds free daily compute for developers",
+      "original_title": "魔搭社区每日下载请求超2.5亿次 已服务全球超3500万用户",
+      "summary": "At the 2026 ModelScope Developer Conference in Shanghai on Dec 12, Alibaba's open-model hub said it serves more than 35 million users in 239 countries and regions, 21.7% of them outside China. Daily download requests for models and datasets exceed 250 million, and the platform hosts more than 300,000 open models. ModelScope said developers worldwide will be able to download open models without limits and will get free daily compute: 250 'Moli' credits a day for API calls, training and AIGC creation.",
+      "why_it_matters": "ModelScope is the main distribution channel for Chinese open-weight models such as Qwen, and its growth (25M users in March) shows the reach of China's open-model ecosystem at a time when US policy is turning against open weights. Free compute also gives developers a reason to stay on Alibaba's platform rather than Hugging Face.",
+      "key_numbers": [
+        "35M+ users",
+        "250M+ daily download requests",
+        "300k+ open models",
+        "21.7% overseas developers",
+        "250 free credits/day per developer"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "Alibaba"
+      ],
+      "tickers": [
+        "9988.HK"
+      ],
+      "published_at": "2026-12-12T04:00:00Z",
+      "sources": [
+        {
+          "url": "http://news.10jqka.com.cn/20261212/c682820220.shtml",
+          "outlet": "同花顺",
+          "lang": "zh",
+          "tier": "press",
+          "title": "魔搭社区每日下载请求超2.5亿次 已服务全球超3500万用户"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LDVEU80I0514R9P4.html",
+          "outlet": "网易",
+          "lang": "zh",
+          "tier": "press",
+          "title": "魔搭社区每日下载请求超2.5亿次，已服务全球超3500万用户"
+        },
+        {
+          "url": "https://k.sina.cn/article_5953189932_162d6782c0670564lj.html",
+          "outlet": "澎湃新闻 (via 新浪)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "魔搭社区每日下载请求超2.5亿次，已服务全球超3500万用户"
+        },
+        {
+          "url": "https://www.itbear.com.cn/html/2026-12/1624962.html",
+          "outlet": "ITBear",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "魔搭开发者大会聚焦AI科研 开源生态连接超3500万用户"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "published_at is an estimate (conference on Dec 12 in Shanghai; 同花顺 ID close to the Kimi item at 04:55Z). Figures come from search snippets. ITBear gives 2.56 亿 (256M) daily downloads where others say 超2.5亿. The 25M-users-in-March comparison comes from a March 2026 Sina headline seen in search. I found no new model release announced at the conference.",
+      "score": {
+        "total": 50.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.541
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "gpt-6-3-astra-artificial-analysis-64-arena-webdev-first",
+      "title": "GPT-6.3 Astra is #2 on Artificial Analysis at ~4x lower cost than Fable 5.2, #1 in WebDev Arena",
+      "summary": "Artificial Analysis scored GPT-6.3 Astra (max effort) at 64 on its Intelligence Index, second only to Claude Fable 5.2 at 65 and up from GPT-6.2 Astra's 62. Running the index cost about $6.13 per task for Astra against $26.54 for Fable 5.2, much of it cache reads and writes. Astra's new persistent mode scored 63 at about three times the cost of max. Separately, Arena put GPT-6.3 Astra (Max) at #1 on Code Arena: WebDev with 1,829 points, 12 above Claude Opus 5.5 (1,817), and a 57-point gain over GPT-6.2 Astra.",
+      "why_it_matters": "Independent tests broadly back OpenAI's launch claims: Anthropic keeps a slim lead on the composite index, but OpenAI now matches it at roughly a quarter of the cost per task and leads on user-voted web coding. That squeeze on price and performance matters to enterprise buyers choosing between the two labs.",
+      "key_numbers": [
+        "AA Intelligence Index 64 vs Fable 5.2 65",
+        "$6.13 vs $26.54 cost per index task",
+        "Persistent mode 63 at ~3x cost",
+        "WebDev Arena 1,829 (#1), +12 vs Opus 5.5",
+        "+57 Arena pts vs GPT-6.2 Astra"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Artificial Analysis",
+        "Arena",
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-11T19:38:41Z",
+      "sources": [
+        {
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "outlet": "Artificial Analysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task"
+        },
+        {
+          "url": "https://x.com/arena/status/2131473765905363080",
+          "outlet": "Arena (X)",
+          "lang": "en",
+          "tier": "social",
+          "title": "Big news: GPT-6.3 Astra (Max) is the new #1 in the Code Arena: WebDev with 1829 pts!"
+        },
+        {
+          "url": "https://cryptobriefing.com/openai-gpt-6-3-astra-ranks-second/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's GPT-6.3 Astra ranks second on Artificial Analysis Intelligence Index"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/73404",
+          "outlet": "TokenPost",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's GPT-6.3 Astra Tops Code Arena WebDev Leaderboard"
+        },
+        {
+          "url": "https://thefactum.ai/articles/6153b160-3f01-47b0-b94c-330ee496e34e",
+          "outlet": "The Factum",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's GPT-6.3 Astra scores 64 on Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at about 4x lower cost"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "openai-gpt-6-3-astra-launch-sound-motion-3x-usage",
+      "confidence_note": "BORDERLINE WINDOW: published before the window opens but within the 6h tolerance. The time is the Arena X post (19:38Z Dec 11, decoded from the post ID); the Artificial Analysis article went up at 21:12Z (harvest/HN). The launch item had only vendor benchmarks, so these are the first independent numbers. The AA cost figures and persistent-mode score come from search snippets, not a page I read directly (WebFetch blocked). Arena's agent ranking was still marked 'coming soon'. Drop this item if the build needs strictly in-window stories.",
+      "score": {
+        "total": 45.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.578,
+          "breadth": 0.632,
+          "momentum": 0.451
+        },
+        "coverage": 6,
+        "mentions": 3,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-21",
+      "title": "Nasdaq-100 reshuffle takes effect: CoreWeave, Microchip and three others out; Anthropic, GM, Hilton in",
+      "kind": "other",
+      "confidence": "confirmed",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Deadline for ex-Apple exec Tang Tan to update his account of 600 Apple files (OpenAI/io co-defendants)",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "OpenAI stops accepting new self-serve fine-tuning jobs (cutoff moved up from Jan 6, 2027)",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+      "date": "2026-12",
+      "title": "Nvidia Nemotron 3.5 Decision, an 8B open 'decision' model for agent routing, expected mid-December",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+    }
+  ],
+  "notes": "The nightly harvest was stale (it ended 2026-12-12T10:42Z), so the rest of the window was covered with WebSearch only. It was a very quiet US Friday night and Saturday: no new frontier or open-weight model, pricing or API launch was found in the window. WebFetch was blocked for most news domains, so most figures rest on cross-checked search snippets, as each confidence_note says. Dropped as unverifiable: OpenAI's reported additions to its openai/math repo claiming proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis (trade and aggregator write-ups only, and the claims could not be confirmed), and Anthropic's 'Helpful, Honest, and Harmless Robots' alignment post (publication date unclear; one source says Dec 4). Dropped as probably before the window: Xianyu's new AI-goods trading rules (notice reportedly issued Dec 11, Beijing time) and the Punchbowl/WSJ report that Lutnick told GOP senators to blame Bessent for Nvidia chips reaching China (Dec 11). Skipped as analysis or opinion: CNBC on Trump's role in Huang's return, and Gerstner on Nvidia's valuation.",
+  "learn": [
+    {
+      "id": "lora-memory-budget-moe",
+      "gap": "llm-internals",
+      "title": "Budget LoRA fine-tuning memory against full fine-tuning on a huge model",
+      "item_ids": [
+        "moonshot-kimi-k3-1-pro-ascend-supernode-training-inference"
+      ],
+      "why_today": "Moonshot says it validated LoRA fine-tuning of Kimi K3.1 Pro, a 2.8-trillion-parameter MoE, on a 128-card Ascend Atlas 950 SuperPOD.",
+      "explanation": "LoRA freezes each target weight W in R^{d x k} and learns a low-rank update BA, with B in R^{d x r} and A in R^{r x k}, so each adapted matrix adds r(d+k) trainable parameters instead of dk. The memory win comes from optimizer state, not from the weights. Full fine-tuning with Adam in mixed precision costs about 16-18 bytes per parameter (bf16 weight, fp32 gradient, fp32 master copy, two fp32 moments), while frozen weights cost only their 2-byte bf16 copy. On a multi-trillion-parameter model that is the difference between needing hundreds of GB per device and fitting in a few tens of GB on the same cluster. The frozen weights then dominate, so the cluster still has to hold the whole model sharded, and for a MoE all experts must be resident even though few are active per token. It breaks down when the task needs knowledge the base model lacks: low rank limits how far the update can move the model, and activation memory, not counted here, can still dominate at long contexts. The dimensions in the snippet are illustrative, not Kimi's configuration.",
+      "math": "\\Delta W = BA,\\; B\\in\\mathbb{R}^{d\\times r}, A\\in\\mathbb{R}^{r\\times k};\\quad M \\approx 2P_{\\text{frozen}} + 18P_{\\text{train}}\\ \\text{bytes}",
+      "python": "# LoRA vs full fine-tuning: trainable params and memory per device.\n# All model dimensions are illustrative, not any real model's config.\nL, d = 60, 7168            # layers, hidden size (illustrative)\nP_total = 2.0e12           # total params of an illustrative MoE\ntargets_per_layer = 4      # q, k, v, o projections, each d x d\ndevices = 128\nfor r in (8, 16, 64):\n    lora = L * targets_per_layer * r * (d + d)   # A: r x d, B: d x r\n    print(f\"rank {r:>2}: {lora/1e6:7.1f}M trainable ({lora/P_total:.2e} of total)\")\n# Bytes: bf16 weights (2 B) frozen; trainable params need bf16 weight + fp32 grad\n# + fp32 master + Adam m, v (2+4+4+4+4 = 18 B)\nB_frozen, B_train = 2, 18\nfull = P_total * B_train\nlora16 = P_total * B_frozen + L * targets_per_layer * 16 * 2 * d * B_train\nprint(f\"full FT state : {full/1e12:6.1f} TB -> {full/devices/1e9:7.1f} GB/device\")\nprint(f\"LoRA r=16     : {lora16/1e12:6.1f} TB -> {lora16/devices/1e9:7.1f} GB/device\")\nprint(\"(activations and KV not counted; frozen weights dominate under LoRA)\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "LoRA: Low-Rank Adaptation of Large Language Models (Hu et al., 2021)",
+          "url": "https://arxiv.org/abs/2106.09685"
+        }
+      ]
+    },
+    {
+      "id": "pretraining-compute-6nd-moe",
+      "gap": "dl-training",
+      "title": "Estimate pretraining compute with C = 6ND, using active parameters for MoE",
+      "item_ids": [
+        "ascend-open-source-conference-zhang-xiwei-10t-models-cann"
+      ],
+      "why_today": "Huawei's computing chief Zhang Xiwei said Chinese large models will move from trillion-parameter to 10T-parameter scale next year and that Ascend software must improve to support pretraining them.",
+      "explanation": "A transformer's forward pass costs about 2N FLOPs per token (one multiply-add per parameter) and the backward pass about twice that, so training on D tokens costs C = 6ND. For a mixture-of-experts model, N is the parameter count each token actually passes through (the active parameters), not the total, so a sparse 10T model can cost an order of magnitude or more less compute than a dense 10T model. Wall-clock time is C divided by cluster peak FLOP/s times model FLOPs utilisation (MFU), and MFU on new hardware software stacks is exactly what usability work on fused operators and parallelism improves. The estimate ignores attention FLOPs (small unless context is long relative to model width), recomputation and failed runs. Compute-optimal token counts from dense scaling laws (about 20 tokens per parameter) do not transfer directly to MoE totals. All numbers in the snippet are illustrative.",
+      "math": "C \\approx 6\\,N_{\\text{active}}\\,D,\\qquad T_{\\text{wall}} = \\frac{C}{n_{\\text{acc}}\\,F_{\\text{peak}}\\,\\text{MFU}}",
+      "python": "# Pretraining compute C ~ 6 N D, where N = params touched per token.\n# For a MoE, N is the ACTIVE parameter count, not the total. Numbers are illustrative.\ntotal = 10e12\nfor active_frac in (0.03, 0.05, 1.0):           # 1.0 = dense\n    N = total * active_frac\n    for D in (20e12, 40e12):                     # training tokens\n        C = 6 * N * D\n        # cluster: 20,000 accelerators at 1e15 FLOP/s peak, 40% MFU (illustrative)\n        days = C / (20_000 * 1e15 * 0.40) / 86400\n        print(f\"active {active_frac:4.0%}  N={N/1e12:5.2f}T  D={D/1e12:3.0f}T tok\"\n              f\"  C={C:.2e} FLOP  ~{days:8.0f} days\")\n# Chinchilla-style compute-optimal tokens for a dense model: D ~ 20 N\nprint(f\"dense 10T compute-optimal D ~ {20*total/1e12:.0f}T tokens\")\n",
+      "minutes": 12,
+      "refs": [
+        {
+          "title": "Scaling Laws for Neural Language Models (Kaplan et al., 2020)",
+          "url": "https://arxiv.org/abs/2001.08361"
+        },
+        {
+          "title": "Training Compute-Optimal Large Language Models (Hoffmann et al., 2022)",
+          "url": "https://arxiv.org/abs/2203.15556"
+        }
+      ]
+    }
+  ]
+}
