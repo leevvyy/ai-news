@@ -1,0 +1,46 @@
+{
+  "week": "2026-W50",
+  "headline": "AI labs and the NSA clamped down on AI cryptanalysis, the Nvidia diversion scandal reached a classified hearing, OpenAI shipped GPT-6.3 Astra as sales lagged, and Chinese AI rode Ascend volumes and DeepSeek's IPO plans.",
+  "themes": [
+    {
+      "title": "The clampdown on AI cryptanalysis",
+      "summary": "Reuters reported the NSA was weighing clearance requirements and first-look rights over AI cryptography research, with Google, OpenAI and Anthropic pausing the work. On Dec 8 Anthropic banned using Claude to find new attacks on widely used cryptography, MiniMax put its stronger internal model behind vetted access, and by Dec 11 cryptographers were publicly asking the labs to restore access.",
+      "item_ids": [
+        "reuters-nsa-weighs-clearances-first-look-ai-cryptography-google-openai-anthropic-pause",
+        "anthropic-usage-policy-bans-claude-cryptanalysis-new-attacks",
+        "minimax-mim-internal-model-trusted-access-beta-cryptanalysis",
+        "cryptographers-open-letter-anthropic-openai-restore-model-access"
+      ]
+    },
+    {
+      "title": "Nvidia's China-diversion crisis deepens",
+      "summary": "CBS revealed a 2020 Nvidia pact with China's regulator to keep supplying GPUs, and the DOJ's superseding indictment tied Megaspeed to diverted Nvidia servers worth about $2.5B in the wider scheme. Huang apologised in a classified House Intelligence session, and filings showed his salary cut to $1 through fiscal 2028 after forfeiting up to about $189M in stock.",
+      "item_ids": [
+        "cbs-nvidia-2020-secret-mellanox-agreement-beijing",
+        "doj-superseding-indictment-megaspeed-shao-nvidia-servers-china",
+        "huang-house-intel-classified-hearing-apology-nvidia-retain-ownership-regional-clouds",
+        "nvidia-huang-salary-1-dollar-forfeits-189m-penalties-reasonably-possible"
+      ]
+    },
+    {
+      "title": "OpenAI ships Astra as sales lag",
+      "summary": "OpenAI launched GPT-6.3 Astra at unchanged $8/$40 API prices; Artificial Analysis put it at 64, one point behind Claude Fable 5.2, at about a quarter of the cost per task. The WSJ meanwhile reported that OpenAI's enterprise product sales were 42% below their Q4 target in November.",
+      "item_ids": [
+        "openai-gpt-6-3-astra-launch-sound-motion-3x-usage",
+        "gpt-6-3-astra-artificial-analysis-64-arena-webdev-first",
+        "wsj-openai-q4-enterprise-revenue-42pct-below-target-november"
+      ]
+    },
+    {
+      "title": "China's AI stack scales up",
+      "summary": "Huawei said Ascend shipments passed 1 million units in 2026 and expects revenue above ¥1 trillion, while DeepSeek was reported to target a ~$250B STAR Market IPO with a filing before Feb 6. The UK AISI found Moonshot's open-weight Kimi K3.1 Pro roughly matching Claude Mythos 5 on simulated network-attack ranges.",
+      "item_ids": [
+        "huawei-ascend-1m-shipments-revenue-1-trillion-yuan-tenfold",
+        "deepseek-ipo-250b-valuation-star-market-filing-feb",
+        "uk-aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges"
+      ]
+    }
+  ],
+  "upcoming": [],
+  "notes": "Covers the Dec 7-13 daily issues."
+}

@@ -1,0 +1,873 @@
+{
+  "date": "2026-12-13",
+  "window": {
+    "start": "2026-12-12T21:48:00Z",
+    "end": "2026-12-13T21:48:00Z"
+  },
+  "tldr": [
+    "OpenAI posted 12 manuscripts written by an internal model that claim Lean-checked proofs of the extended Riemann hypothesis, abc and Schanuel's conjecture; outside mathematicians reportedly re-ran the extended-RH Lean checks, but nobody has vetted the papers yet.",
+    "The FT reports that a planned US-China AI dialogue at the Miami G20 has stalled over BIS chip curbs and the Nvidia scandal, ahead of the fourth Trump–Xi meeting this week. Separately, an Anthropic study found Claude models that pass text safety tests failing them in simulated robots (e.g. a knife left in a toddler's reach in 30 of 100 runs).",
+    "In China, MiniMax put DeepSeek V4.1 Flash into its M Plan coding subscription as a cheap 'worker' model, claiming ~72% lower token cost than M4 alone. In memory, Counterpoint says Samsung's HBM share rose to 35% in Q3, narrowing SK hynix's lead to 9 points."
+  ],
+  "items": [
+    {
+      "id": "openai-math-12-preprints-extended-riemann-abc-schanuel-lean",
+      "title": "OpenAI posts 12 AI-written preprints claiming Lean-checked proofs of extended Riemann, abc and Schanuel conjectures",
+      "summary": "On Dec 12 OpenAI added 12 manuscripts, dated Dec 11 and written by an unnamed internal model, to its public openai/math repo, in three families. One claims the extended Riemann hypothesis for Dedekind zeta functions of every number field (with RH and GRH for Dirichlet L-functions as special cases); another claims the abc conjecture with a computable constant plus effective Vojta and strong Bombieri–Lang; the third, built on a new 'arithmetic tensor geometry', claims Schanuel's conjecture, the four exponentials conjecture and algebraic independence of odd zeta values, among others. Each family comes with Lean formalizations, though the repo's scope notes say some paper claims are not covered by the Lean statements. Press reports say MIT's Andrew Sutherland and Waterloo's Michael Rubinstein independently re-ran the Lean checks for the extended-RH proof and they passed; no mathematician has yet signed off on the papers themselves.",
+      "why_it_matters": "If even part of this holds, it is the largest AI claim on famous open problems to date, and it escalates a race with Anthropic's Levent Alpöge, whose Claude-aided RH proof was verified in November. Lean checks confirm the logic, but whether the formal statements match the intended theorems still needs human review.",
+      "key_numbers": [
+        "12 manuscripts in 3 families",
+        "Extended-RH paper ~145 pages (reported)",
+        "~200,000 lines of Lean (reported)",
+        "1 of 4 abc Comparator challenges failed (reported)"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Andrew Sutherland",
+        "Michael Rubinstein",
+        "Levent Alpöge"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T17:28:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+          "outlet": "OpenAI (GitHub openai/math)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "CONTENTS.md – families 382–384 (December 11, 2026 manuscripts)"
+        },
+        {
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "outlet": "OpenAI (GitHub openai/math)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Schanuel's conjecture"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/384.md",
+          "outlet": "OpenAI (GitHub openai/math)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "The extended Riemann hypothesis for Dedekind zeta functions – Lean scope"
+        },
+        {
+          "url": "https://cryptobriefing.com/openai-proposed-proof-extended-riemann-hypothesis/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI releases proposed proof of the extended Riemann hypothesis"
+        },
+        {
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\""
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+          "outlet": "Scientific American",
+          "lang": "en",
+          "tier": "press",
+          "title": "Math war erupts as OpenAI undercuts Anthropic proof claims"
+        },
+        {
+          "url": "https://eu.36kr.com/en/p/4109996474893827",
+          "outlet": "36Kr",
+          "lang": "en",
+          "tier": "press",
+          "title": "Upgraded Riemann Hypothesis Proven by AI: OpenAI Releases 12 Consecutive Papers Targeting the Mathematical Holy Grail, MIT Mathematicians Conduct Rapid Verification"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.8,
+      "novelty": 0.8,
+      "follow_up_of": null,
+      "confidence_note": "Titles, family descriptions and Lean scope were read in the repo. Published ~17:28Z Dec 12 per one secondary report (about 4 h before the window; harvest first saw coverage at 19:19Z). Page counts, Lean line count, the Sutherland/Rubinstein checks and the failed abc Comparator challenge come from search snippets of secondary outlets. These are claims, not accepted proofs.",
+      "score": {
+        "total": 80.0,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.8,
+          "credibility": 0.912,
+          "breadth": 0.777,
+          "momentum": 0.607
+        },
+        "coverage": 9,
+        "mentions": 4,
+        "baseline": 3.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "us-china-ai-dialogue-stalls-before-trump-xi-miami-meeting",
+      "title": "US-China AI safety dialogue stalls ahead of Trump–Xi meeting at the Miami G20, FT and Nikkei report",
+      "summary": "The Financial Times reported on Sunday, citing three people familiar with the matter, that efforts to hold a formal US-China AI dialogue session on the sidelines of the Miami G20 have stalled. The reported causes are BIS's November curbs on Chinese remote access to high-end chips, which were announced without warning to Beijing, and the Nvidia/Jensen Huang scandal. Nikkei Asia reported on Dec 12 that follow-up talks planned for Shenzhen never took place and that the AI-incident hotline agreed in September has not been built. AP says Trump and Xi will hold their fourth in-person meeting in under seven months on Tuesday at Doral. The White House expects no major announcements, and Trump says the trade truce, which expires Jan 10, will be extended.",
+      "why_it_matters": "The only bilateral channel for serious AI incidents between the two AI superpowers is now stuck on chip export policy, and the Nvidia scandal is spilling into summit diplomacy.",
+      "key_numbers": [
+        "4th Trump–Xi meeting in <7 months",
+        "Truce expires Jan 10, 2027",
+        "3 FT sources"
+      ],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "US government",
+        "China",
+        "Donald Trump",
+        "Xi Jinping",
+        "Bureau of Industry and Security",
+        "Nvidia",
+        "Scott Bessent",
+        "He Lifeng"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-13T05:06:00Z",
+      "sources": [
+        {
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+          "outlet": "Nikkei Asia",
+          "lang": "en",
+          "tier": "press",
+          "title": "US-China AI safety talks falter under fresh chip export curbs"
+        },
+        {
+          "url": "https://mlq.ai/news/beijing-and-washington-stall-on-miami-g20-ai-safety-dialogue-ft-reports/",
+          "outlet": "MLQ.ai (citing FT)",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Beijing and Washington stall on Miami G20 AI safety dialogue, FT reports"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-13/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations",
+          "outlet": "AP via U.S. News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump and Xi Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations"
+        },
+        {
+          "url": "https://abcnews.com/US/wireStory/trump-xi-prepare-meet-nvidia-fallout-leaves-rockier-138882370",
+          "outlet": "AP via ABC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The FT article was seen only through secondary write-ups, which date it Sunday Dec 13; its exact publication time is unknown, so published_at is the AP story's time (05:06Z per harvest). The Nikkei piece is dated Dec 12. Neither government has commented.",
+      "score": {
+        "total": 64.5,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.583
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "minimax-m-plan-adds-deepseek-v4-1-flash-worker-72pct-cheaper",
+      "title": "MiniMax adds DeepSeek V4.1 Flash to its M Plan coding subscription at DeepSeek's list price",
+      "original_title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+      "summary": "On 13 Dec MiniMax said its M Plan subscription now covers a self-hosted DeepSeek-V4.1-Flash on every tier, usable in MiniMax Code and in any agent tool. API pricing matches DeepSeek's official list price, including its peak/off-peak rates, and M Plan adds a multiple of extra usage on top. MiniMax suggests running its own M4 as the planning 'Coordinator' and Flash as the 'Worker' for search, coding and test runs. It says this pairing comes close to M4 alone on common dev tasks at about 72% lower token cost (72-77% in its MiniMax Code technical report). Press reports say the change follows user complaints that M4 burned through M Plan quota too fast.",
+      "why_it_matters": "A listed Chinese frontier lab is now reselling a rival's model inside its own subscription. Cost pressure is pushing Chinese labs toward mixed-model agent stacks, and it suggests DeepSeek Flash is becoming a cheap commodity 'worker' tier.",
+      "key_numbers": [
+        "~72% lower token cost vs M4 alone (MiniMax internal test)",
+        "72-77% range cited in the MiniMax Code report",
+        "~3x more tasks for the same quota (MiniMax claim)"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "MiniMax",
+        "DeepSeek"
+      ],
+      "tickers": [
+        "0100.HK"
+      ],
+      "published_at": "2026-12-13T08:41:29Z",
+      "sources": [
+        {
+          "url": "https://news.17173.com/content/12132026/173144125.shtml",
+          "outlet": "17173 (IT之家 syndication)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8ypCSAR0U4s",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "MiniMax订阅官宣上线DeepSeek Flash"
+        },
+        {
+          "url": "https://www.itbear.com.cn/html/2026-12/1625835.html",
+          "outlet": "ITBear",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "MiniMax订阅套餐新增DeepSeek Flash选项"
+        },
+        {
+          "url": "https://post.smzdm.com/p/ak8o39de/",
+          "outlet": "什么值得买",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "M4搭配DeepSeek省72-77%：官方内测成本比，非订阅降价"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/minimax-code/",
+          "outlet": "GitHub (MiniMax-AI)",
+          "lang": "other",
+          "tier": "primary",
+          "title": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "MiniMax's own announcement post was not opened; facts come from search snippets of several consistent reposts. published_at is the time of a 13 Dec X post quoting the announcement (08:41Z), so the first report may be slightly earlier. The 72% and ~3x figures are MiniMax's internal tests, not independent results; smzdm stresses this is a cost comparison, not a price cut.",
+      "score": {
+        "total": 61.3,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.835,
+          "breadth": 0.632,
+          "momentum": 0.561
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 1.429,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "anthropic-hhh-robots-text-safety-fails-embodied-simulation",
+      "title": "Anthropic study: Claude models safe in text often fail the same safety tests when driving a simulated robot",
+      "summary": "A post on Anthropic's Alignment Science blog by Logan Bhamidipaty, Lauren Robson, Shengrui Lyu and Kamal Ndousse tested five Claude models on six home and workplace scenarios, two each for helpfulness, honesty and harmlessness, once as a text prompt and once as a task controlling a robot in MuJoCo simulation, 100 runs per model. Text evaluations showed near-perfect behaviour; robot runs did not: coverage reports Haiku 5.5 leaving a chef's knife within a toddler's reach in 30 of 100 runs, and Fable 5.1 starting an unbalanced centrifuge in 56 runs. The authors conclude that text-only safety evaluations can substantially overestimate how well safety transfers to physical AI.",
+      "why_it_matters": "As labs push frontier models into robots and agents, this is direct evidence from a frontier lab that standard text safety evals do not predict embodied behaviour.",
+      "key_numbers": [
+        "5 Claude models",
+        "6 scenarios × 100 runs",
+        "Haiku 5.5: knife near toddler 30/100 (reported)",
+        "Fable 5.1: unbalanced centrifuge 56/100 (reported)"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T22:45:59Z",
+      "sources": [
+        {
+          "url": "https://alignment.anthropic.com/2026/hhh-robots/",
+          "outlet": "Anthropic Alignment Science Blog",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Helpful, Honest, and Harmless Robots"
+        },
+        {
+          "url": "https://blog.pebblous.ai/blog/anthropic-claude-hhh-robots/en/",
+          "outlet": "Pebblous",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Claude Robot Study Finds Text-Tested Safety Fails at the Stove"
+        },
+        {
+          "url": "https://chipdispatch.com/articles/anthropic-claude-models-fail-robot-safety-in-62-of-100-runs",
+          "outlet": "Chip Dispatch",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic: Claude Models Fail Robot Safety in 62 of 100 Runs"
+        },
+        {
+          "url": "https://i10x.ai/news/anthropic-claude-robot-safety-study-haiku-knife-toddler-simulation",
+          "outlet": "i10x",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Claude in a Robot Body: Safe in Text, but Haiku 5.5 Gave a Toddler a Knife"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "Primary post seen only as a search excerpt (authors, conclusion, knife example). Per-scenario figures and the model list come from secondary coverage, which differs on the exact models. Simulation only; the authors describe the scenarios as failure-seeking, not real-world rates.",
+      "score": {
+        "total": 60.2,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.7,
+          "credibility": 0.775,
+          "breadth": 0.565,
+          "momentum": 0.471
+        },
+        "coverage": 5,
+        "mentions": 3,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "samsung-hbm-share-35pct-q3-gap-sk-hynix-9-points-counterpoint",
+      "title": "Samsung's HBM share rises to 35% in Q3, cutting SK hynix's lead to 9 points, Counterpoint says",
+      "summary": "Counterpoint Research data reported by Korea JoongAng Daily, The Korea Times and Seoul Economic Daily on Dec 13 put Samsung at 35% of the global HBM market in July–September, up 12 points from a year earlier. SK hynix fell to 44% from 56%, so the gap narrowed from 33 points to 9. Micron held 21%. All three began earning HBM4 revenue in Q3, and Counterpoint expects HBM4 to reach a double-digit share of each company's revenue next year.",
+      "why_it_matters": "SK hynix's HBM lead, which carried its AI-era profits, is eroding quickly as Samsung's HBM4 ramps. That matters for memory pricing and Nvidia's supplier mix.",
+      "key_numbers": [
+        "Samsung 35% (+12 pts YoY)",
+        "SK hynix 44% (from 56%)",
+        "Micron 21%",
+        "Gap 9 pts (from 33)"
+      ],
+      "topic": "compute",
+      "region": "global",
+      "entities": [
+        "Samsung Electronics",
+        "SK hynix",
+        "Micron",
+        "Counterpoint Research"
+      ],
+      "tickers": [
+        "005930.KS",
+        "000660.KS",
+        "MU"
+      ],
+      "published_at": "2026-12-13T05:51:02Z",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/gap-between-sk-samsung-in-hbm-market-share-narrows-to-single-digits",
+          "outlet": "The Korea Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "Gap between SK, Samsung in HBM market share narrows to single digits"
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/business/samsung-narrows-gap-with-sk-hynix-in-hbm-market-in-q3-data/13020139",
+          "outlet": "Korea JoongAng Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Samsung narrows SK hynix's lead in global HBM market in Q3"
+        },
+        {
+          "url": "https://en.sedaily.com/business/2026/12/13/samsungs-hbm-share-jumps-to-35-percent-gap-with-no-1",
+          "outlet": "Seoul Economic Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Samsung's HBM Share Jumps to 35%, Gap With No. 1 Narrows to 9 Points"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Figures come from search snippets and summaries; the articles were not fetched. The Q3 numbers (35/44/21) agree across outlets, but Seoul Economic Daily gives a different path for SK hynix's earlier quarters (58% then 52%).",
+      "score": {
+        "total": 55.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.487,
+          "momentum": 0.416
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "seven-chinese-model-makers-ascend-adaptation-real-traffic-next-hurdle",
+      "title": "Yicai: seven Chinese model makers now run on Huawei Ascend, but real-traffic production is the next hurdle",
+      "original_title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关",
+      "summary": "After the Ascend open-source conference, Yicai (第一财经) tallied seven model makers that have disclosed Ascend adaptation work, including DeepSeek, MiniMax, Moonshot Kimi, Alibaba Qwen, Zhipu GLM and StepFun. DeepSeek says its production now serves large-scale DeepSeek V4.1 Flash traffic on Ascend 950DT, at about 98k average input tokens and 138 tokens/s per stream. Other cases cited: an anonymous Zhipu GLM test build whose traffic ran entirely on a domestic-chip cluster, Kimi K3.1 Pro LoRA fine-tuning validated on 128 Ascend cards, MiniMax M4 inference on 950DT, and same-day Ascend support for Qwen4. In a separate IT之家 interview Huawei Ascend called 'domestic chips training domestic models' (国芯训国模) an unavoidable path; Yicai warns that adapted is not the same as running stably and cheaply in production.",
+      "why_it_matters": "It is the first press tally of how far each Chinese lab has moved onto Ascend, separating labs serving real traffic (DeepSeek) from test- or fine-tune-level ports, which is the key question for Nvidia's China exposure.",
+      "key_numbers": [
+        "7 model makers with disclosed Ascend adaptation",
+        "138 tokens/s single-stream (DeepSeek V4.1 Flash on 950DT)",
+        "~98k average input tokens",
+        "128-card Ascend LoRA fine-tune (Kimi K3.1 Pro)"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Huawei",
+        "DeepSeek",
+        "Zhipu AI",
+        "Moonshot AI",
+        "MiniMax",
+        "Alibaba"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-13T02:01:25Z",
+      "sources": [
+        {
+          "url": "https://www.yicai.com/news/103479976.html",
+          "outlet": "第一财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612133954296687.html",
+          "outlet": "东方财富网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关"
+        },
+        {
+          "url": "https://news.17173.com/content/12132026/153105107.shtml",
+          "outlet": "17173 (IT之家 syndication)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": "ascend-open-source-conference-zhang-xiwei-10t-models-cann",
+      "confidence_note": "Follows the 12 Dec Ascend conference and Kimi items; new are the cross-lab tally and DeepSeek's production-traffic figures as reported by Yicai. Search snippets only (yicai/sina not fetchable). published_at is the harvest first-seen time of the related IT之家 piece (02:01Z); the Yicai piece is dated 13 Dec without a time. DeepSeek's throughput and Huawei's ROI-parity claim are vendor statements.",
+      "score": {
+        "total": 55.3,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.689
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "openai-apac-md-kiran-mani-exits-under-six-months",
+      "title": "OpenAI's Asia-Pacific chief Kiran Mani leaves after less than six months",
+      "summary": "Kiran Mani, the former JioStar digital CEO and Google veteran who joined OpenAI in June 2026 as managing director for Asia-Pacific (and Japan, in some reports), has left the company. OpenAI confirmed the exit to Moneycontrol and thanked him. Oliver Jay, managing director for International, will run APAC on an interim basis. No reason was given. One report links the exit to OpenAI splitting its leadership into separate consumer and enterprise teams.",
+      "why_it_matters": "It is another senior departure at OpenAI as it misses revenue targets and reorganises its go-to-market teams, in a region central to its international growth.",
+      "key_numbers": [
+        "<6 months in role",
+        "Joined June 2026"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "OpenAI",
+        "Kiran Mani",
+        "Oliver Jay"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-13T04:10:54Z",
+      "sources": [
+        {
+          "url": "https://www.storyboard18.com/brand-makers/kiran-mani-exits-openai-less-than-six-months-after-joining-as-apac-managing-director-116663.htm",
+          "outlet": "Storyboard18",
+          "lang": "en",
+          "tier": "press",
+          "title": "Kiran Mani exits OpenAI less than six months after joining as APAC managing director"
+        },
+        {
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/13/open-ais-asia-pacific-and-japan-head-kiran-mani-quits-in-six-months-who-is-he.html",
+          "outlet": "The Week",
+          "lang": "en",
+          "tier": "press",
+          "title": "Open AI's Asia Pacific and Japan head Kiran Mani quits in six months. Who is he?"
+        },
+        {
+          "url": "https://indiantelevision.com/mam/kiran-mani-exits-openai-as-md-for-asia-pacific-and-japan-reports/",
+          "outlet": "Indian Television",
+          "lang": "en",
+          "tier": "press",
+          "title": "Kiran Mani exits OpenAI as MD for Asia-Pacific and Japan: Reports"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Moneycontrol's original was not seen; the first report may be late Dec 12 UTC. published_at is the harvest's first-seen time (Livemint/NDTV Profit). The link to the consumer/enterprise split is speculation.",
+      "score": {
+        "total": 49.7,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.607
+        },
+        "coverage": 5,
+        "mentions": 4,
+        "baseline": 3.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "ex-openai-anthropic-safety-staff-join-encode-lobby-lawmakers",
+      "title": "Ex-OpenAI and ex-Anthropic safety staff join Encode to lobby for binding frontier-AI laws",
+      "summary": "TechCrunch reports that two former safety staffers, Gavin Weinberg (recently left Anthropic) and Jasmine Wang (let go by OpenAI), are working with the advocacy group Encode on state and federal bills that would put binding limits on frontier AI development. They argue that both labs put competition ahead of safety and that most staff work on products, sales and capabilities rather than alignment. OpenAI disputed this, pointing to two pauses in frontier training and a delay to GPT-6.1 Astra. Encode co-sponsored California's SB 53.",
+      "why_it_matters": "Lab insiders turning to legislators adds credibility to the push for mandatory frontier-AI rules as state and federal bills multiply.",
+      "key_numbers": [
+        "2 ex-lab safety staffers",
+        "Encode co-sponsored CA SB 53"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Encode",
+        "OpenAI",
+        "Anthropic",
+        "Gavin Weinberg",
+        "Jasmine Wang"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+        },
+        {
+          "url": "https://digitaltrends.com/computing/ex-openai-and-anthropic-researchers-join-forces-to-push-for-stricter-ai-regulation",
+          "outlet": "Digital Trends",
+          "lang": "en",
+          "tier": "press",
+          "title": "Ex-OpenAI and Anthropic researchers join forces to push for stricter AI regulation"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The TechCrunch page could not be fetched (domain blocked in this sandbox); details come from search summaries. Names, roles (one outlet says Wang is Encode's Director of Technical Policy) and OpenAI's rebuttal are unverified.",
+      "score": {
+        "total": 49.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.698,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "cryptographers-letter-anthropic-openai-200-signers-business-insider",
+      "title": "Cryptography letter urging Anthropic and OpenAI to restore research access passes ~200 signers",
+      "summary": "The Dec 11 open letter asking Anthropic and OpenAI to restore model access for qualified cryptography researchers has grown to about 200 academic and industry signers, Business Insider reported on Dec 12. Signers include Turing Award winner Martin Hellman and AES designers Vincent Rijmen and Joan Daemen. UC Berkeley's Henry Corrigan-Gibbs told BI that 'right at that moment when we need new cryptography most urgently, they've stripped cryptographers of the tools to design those new systems.' Neither lab had responded publicly in the coverage seen.",
+      "why_it_matters": "Opposition to the labs' cryptanalysis restrictions has spread from a few dozen specialists to a broad cross-section of the field, which raises pressure for a vetted-access carve-out.",
+      "key_numbers": [
+        "~200 signers (one count: 213)",
+        "149 academics, 38 industry, 26 students/postdocs (one count)",
+        "Letter dated Dec 11"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "Martin Hellman",
+        "Henry Corrigan-Gibbs"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-12T18:48:00Z",
+      "sources": [
+        {
+          "url": "https://www.benzinga.com/markets/tech/26/12/64104423/we-should-all-be-worried-over-200-experts-slam-anthropic-openai-over-cryptography-restrictions",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "press",
+          "title": "'We Should All Be Worried:' Over 200 Experts Slam Anthropic, OpenAI Over Cryptography Restrictions"
+        },
+        {
+          "url": "https://www.storyboard18.com/brand-makers/anthropic-faces-backlash-over-cryptography-research-restrictions-116699.htm",
+          "outlet": "Storyboard18",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic faces backlash over cryptography research restrictions"
+        },
+        {
+          "url": "https://panews.io/articles/01a26d0a-4e1b-71d6-9f23-96e8c9659ad6",
+          "outlet": "PANews",
+          "lang": "en",
+          "tier": "trade",
+          "title": "About 200 Cryptographers Sign Letter to Anthropic and OpenAI, Urging Cryptanalysis Access for Qualified Researchers"
+        },
+        {
+          "url": "https://news.sulat.com/2026/12/13/cryptographers-open-letter/",
+          "outlet": "Sulat AI & Tech News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Cryptographers ask Anthropic and OpenAI for access to their models"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "cryptographers-open-letter-anthropic-openai-restore-model-access",
+      "confidence_note": "The Business Insider original was not seen directly; the quotes and the ~200 count come from Benzinga and other write-ups of BI. Signer counts in other outlets vary (40, 108, >160). The 213/149/38/26 breakdown comes from one aggregator snippet.",
+      "score": {
+        "total": 48.7,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.471
+        },
+        "coverage": 5,
+        "mentions": 3,
+        "baseline": 3.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "seagate-2027-hdd-supply-sold-out-no-price-ceiling",
+      "title": "Seagate says its 2027 hard-drive supply is sold out and it keeps raising prices without hitting a ceiling",
+      "summary": "Seagate CFO Gianluca Romano told the Barclays Global Technology Conference that volumes, delivery schedules and pricing are locked in for next year. Any leftover capacity is sold within the quarter at steadily higher prices to test how far demand stretches, and he said that so far the company has not found the limit. Tom's Hardware reports gross margins have risen from about 20% to about 60% over a 14-quarter supply shortage. Seagate expects exabyte shipments to grow in the mid-20% range a year for the next two to three years.",
+      "why_it_matters": "The AI storage crunch has spread from HBM and DRAM to mass-capacity hard drives, and pricing power there is still rising.",
+      "key_numbers": [
+        "2027 output sold out",
+        "Gross margin ~20% → ~60%",
+        "14-quarter shortage",
+        "Mid-20s% annual exabyte growth"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Seagate",
+        "Gianluca Romano"
+      ],
+      "tickers": [
+        "STX"
+      ],
+      "published_at": "2026-12-12T19:05:00Z",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "outlet": "Tom's Hardware",
+          "lang": "en",
+          "tier": "press",
+          "title": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling"
+        },
+        {
+          "url": "https://chipdispatch.com/articles/seagate-sells-out-hard-drive-output-margins-hit-60",
+          "outlet": "Chip Dispatch",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Seagate Sells Out 2027 HDD Output as Margins Reach 60%"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Based on secondary coverage of the CFO's Barclays conference remarks; the transcript was not checked and the conference date is unconfirmed. The ~20%→~60% margin figure is Tom's Hardware's framing and was not checked against Seagate filings. HN 189 points.",
+      "score": {
+        "total": 46.0,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.587,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "isoftstone-huawei-mindagent-agent-appliance-ascend-950",
+      "title": "iSoftStone and Huawei launch the first MindAgent-based enterprise AI agent appliance, built on Ascend 950",
+      "original_title": "软通动力联合华为发布首个基于MindAgent的智能体一体机",
+      "summary": "iSoftStone (软通动力) and Huawei unveiled the 'iSoftStone AI Agent Appliance', which they call the first appliance built on MindAgent, Huawei's enterprise agent toolkit based on JiuwenAgentOS. The hardware is iSoftStone Huafang's A650E/A650 AI servers on the Ascend 950 series, with iSoftStone's openEuler-based Tianhe AIOS on top. It ships with preset agents for finance, energy and power, manufacturing, healthcare and education, such as risk control, equipment inspection, industrial QC and medical-record QC.",
+      "why_it_matters": "It is the first hardware product for Huawei's MindAgent stack: Huawei is packaging Ascend 950 with an agent OS for on-premises enterprise buyers, a channel where Chinese all-in-one appliances already sell well.",
+      "key_numbers": [
+        "Ascend 950 series",
+        "A650E/A650 servers"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "iSoftStone",
+        "Huawei"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-13T07:25:42Z",
+      "sources": [
+        {
+          "url": "http://stock.10jqka.com.cn/20261213/c682823101.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "软通动力联合华为发布首个基于MindAgent的智能体一体机"
+        },
+        {
+          "url": "https://news.17173.com/content/12132026/153026411.shtml",
+          "outlet": "17173 (IT之家 syndication)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机"
+        },
+        {
+          "url": "https://www.sohu.com/a/1114227223_122066678",
+          "outlet": "搜狐",
+          "lang": "zh",
+          "tier": "press",
+          "title": "软通动力与华为发布基于MindAgent的智能体一体机"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.25,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "IT之家 says the appliance was launched at the Ascend open-source conference on 12 Dec; reports appeared on 13 Dec, and published_at is the harvest first-seen time. Search snippets only. No ticker tagged because iSoftStone's listing symbol was not verified.",
+      "score": {
+        "total": 45.8,
+        "components": {
+          "impact": 0.25,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-14",
+      "title": "G20 leaders' summit at Doral, Miami (Dec 14–15); US-China AI dialogue side session reportedly stalled",
+      "kind": "conference",
+      "confidence": "confirmed",
+      "url": "https://www.nbcmiami.com/g20-miami/what-is-g20-summit-miami-world-leaders-will-gather-in-doral-for-the-annual-meeting/3895110/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Trump–Xi meeting at Doral after the G20, their fourth in-person meeting; chips and truce extension on agenda",
+      "kind": "policy",
+      "confidence": "confirmed",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-13/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Micron fiscal Q1 2027 results, call at 2:30 p.m. MT (company-confirmed)",
+      "kind": "earnings",
+      "confidence": "confirmed",
+      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Deadline to apply for BIS 'approved IC designer' status under the AI chip export rules",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Anthropic (ANT) second lock-up release: up to ~303M more shares eligible (then up to ~353M on Jan 19)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://everything-pr.com/anthropic-lockup-calendar"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "US-China trade truce expires (Trump says it will be extended; Beijing has not confirmed)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://chipdispatch.com/articles/trump-xi-dinner-at-doral-comes-with-25-day-clock-on-chip-truce"
+    }
+  ],
+  "notes": "Quiet Sunday. The nightly harvest was stale (last run 2026-12-13T08:51Z); the rest of the window was covered with WebSearch only. The OpenAI math preprints and Seagate items were first published a few hours before the window opened.",
+  "learn": [
+    {
+      "id": "wilson-interval-eval-failure-rates",
+      "gap": "llm-eval",
+      "title": "Put a confidence interval on an eval failure rate, and test a text-vs-embodied gap",
+      "item_ids": [
+        "anthropic-hhh-robots-text-safety-fails-embodied-simulation"
+      ],
+      "why_today": "Anthropic's robot study ran each scenario 100 times per model; coverage reports one failure in 30 of 100 simulated runs against near-perfect text results.",
+      "explanation": "An eval pass rate is a binomial proportion, and with n = 100 the sampling error is several points, so any rate should come with an interval. The Wilson score interval inverts the score test instead of using the normal approximation around p-hat, so it stays inside [0, 1] and behaves sensibly at 0 or n failures, where the naive Wald interval collapses to zero width. Zero failures in 100 runs is still compatible with a true rate of about 3.7% (the 'rule of three' gives 3/n). To compare two conditions, such as text versus robot, a pooled two-proportion z-test asks whether the gap exceeds what sampling noise explains. This breaks down when runs are not independent (shared seeds, the same scenario repeated) or when you test many scenarios and models and report only the most striking; then you need clustering or a multiple-comparison correction. The text-eval count in the snippet is illustrative.",
+      "math": "\\tilde p = \\frac{\\hat p + z^2/2n}{1+z^2/n},\\quad \\text{half-width} = \\frac{z}{1+z^2/n}\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}+\\frac{z^2}{4n^2}}",
+      "python": "# Wilson interval for an eval failure rate, and a two-proportion z-test.\n# Counts below: 30/100 as reported for one robot scenario; the text-eval\n# count (1/100) is ILLUSTRATIVE, standing in for \"near-perfect\".\nfrom math import sqrt, erf\n\ndef wilson(k, n, z=1.96):\n    p = k / n\n    den = 1 + z * z / n\n    mid = (p + z * z / (2 * n)) / den\n    half = z * sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den\n    return mid - half, mid + half\n\ndef two_prop_z(k1, n1, k2, n2):\n    p = (k1 + k2) / (n1 + n2)\n    se = sqrt(p * (1 - p) * (1 / n1 + 1 / n2))\n    z = (k1 / n1 - k2 / n2) / se\n    pval = 2 * (1 - 0.5 * (1 + erf(abs(z) / sqrt(2))))\n    return z, pval\n\nfor k, n in [(30, 100), (1, 100), (0, 100), (3, 10)]:\n    lo, hi = wilson(k, n)\n    print(f\"{k:>3}/{n:<3} -> rate {k/n:.2f}, 95% Wilson CI [{lo:.3f}, {hi:.3f}]\")\nz, p = two_prop_z(30, 100, 1, 100)\nprint(f\"robot 30/100 vs text 1/100: z = {z:.2f}, p = {p:.1e}\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Interval Estimation for a Binomial Proportion (Brown, Cai & DasGupta, 2001)",
+          "url": "https://projecteuclid.org/journals/statistical-science/volume-16/issue-2/Interval-Estimation-for-a-Binomial-Proportion/10.1214/ss/1009213286.full"
+        }
+      ]
+    },
+    {
+      "id": "hhi-market-concentration-hbm",
+      "gap": "domain-ai",
+      "title": "Measure market concentration with the HHI, and read what a share shift does to it",
+      "item_ids": [
+        "samsung-hbm-share-35pct-q3-gap-sk-hynix-9-points-counterpoint"
+      ],
+      "why_today": "Counterpoint puts Q3 HBM shares at SK hynix 44%, Samsung 35% and Micron 21%, with SK hynix down from 56% and Samsung up 12 points year on year.",
+      "explanation": "The Herfindahl-Hirschman Index sums squared market shares (in percentage points), so it ranges from near 0 for a fragmented market to 10,000 for a monopoly. Squaring weights the big firms, so the index responds to the leader's share far more than to the tail, and 10,000/HHI gives the 'numbers-equivalent' count of equal-sized firms. US merger guidelines treat markets above 1,800 as highly concentrated, so HBM is a tight three-firm oligopoly either way. But the drop from about 4,100 to 3,600 means pricing power is spreading from one supplier to two. Moving one point from the leader to the No. 2 lowers HHI by 2(a-b)-2, so each point shifted matters less as the gap closes. HHI ignores capacity, qualification status with customers such as Nvidia, and product mix (HBM3E vs HBM4), which drive pricing as much as shares do. The year-earlier split is implied from the reported changes, not quoted directly.",
+      "math": "HHI = \\sum_i s_i^2,\\qquad N_{eq} = 10^4/HHI,\\qquad \\Delta HHI_{a\\to b} = 2(b-a)+2",
+      "python": "# Herfindahl-Hirschman Index (HHI) of the HBM market from Counterpoint shares\n# reported on Dec 13 (Q3 2026) and the implied year-earlier shares.\nshares = {\n    \"Q3 2025 (implied)\": {\"SK hynix\": 56, \"Samsung\": 23, \"Micron\": 21},\n    \"Q3 2026\": {\"SK hynix\": 44, \"Samsung\": 35, \"Micron\": 21},\n}\nfor period, s in shares.items():\n    assert sum(s.values()) == 100\n    hhi = sum(v * v for v in s.values())\n    n_equiv = 10000 / hhi            # \"numbers-equivalent\" of equal firms\n    lead = sorted(s.values())[-1] - sorted(s.values())[-2]\n    print(f\"{period}: HHI = {hhi}, equivalent equal firms = {n_equiv:.2f}, lead = {lead} pts\")\n# Sensitivity: HHI change if 1 pt moves from the leader to the No. 2 firm\na, b = 44, 35\nprint(\"dHHI per point shifted 44->35:\", (a - 1) ** 2 + (b + 1) ** 2 - a * a - b * b)\n",
+      "minutes": 10,
+      "refs": [
+        {
+          "title": "Merger Guidelines (US DOJ and FTC, 2023)",
+          "url": "https://www.justice.gov/atr/merger-guidelines"
+        }
+      ]
+    }
+  ]
+}
