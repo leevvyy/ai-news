@@ -1,0 +1,1892 @@
+{
+  "date": "2026-12-14",
+  "window": {
+    "start": "2026-12-13T21:48:00Z",
+    "end": "2026-12-14T21:48:00Z"
+  },
+  "tldr": [
+    "DeepSeek released open-weight (MIT) V4.1-Flash-1214 with computer use and parallel tool calls. OSWorld V2.1 rose to 83.3 from 74.9, and DeepSeek says the model was partly trained on Huawei Ascend 950DT chips. ByteDance switched off the system-level agent on its Doubao phones after ~155 apps blocked it.",
+    "Agents went mass-market in the US: Google is rolling out a free, proactive Gemini agent in four countries along with a new Gemini 4 Live voice model, and OpenAI launched Skydive, voice-driven computer use in ChatGPT for Mac that it says is 17x faster.",
+    "Oracle's fiscal Q2 revenue rose 38% to $22.1B, with cloud up 80%. Capex jumped to $30.8B and the RPO backlog slipped to $638B; shares rose ~4% after hours. Separately, at least nine banks started Anthropic at Buy ahead of the Dec 15 lockup expiry."
+  ],
+  "items": [
+    {
+      "id": "deepseek-v4-1-flash-1214-computer-use-ascend-950dt-joint-training",
+      "title": "DeepSeek releases V4.1-Flash-1214 with computer use, partly trained on Huawei Ascend 950DT chips",
+      "original_title": "DeepSeek-V4.1-Flash-1214发布，由英伟达GPU与华为昇腾950DT联合训练产出",
+      "summary": "DeepSeek updated its API docs at about 19:41 Beijing time on Dec 14 to release DeepSeek-V4.1-Flash-1214, an open-weight (MIT) update to its Flash model now live on web, app and API under the existing deepseek-flash name, with API pricing unchanged. The update focuses on agents: parallel tool calls and much better autonomous computer use for long tasks. DeepSeek says the checkpoint was jointly trained on Nvidia GPUs and Huawei Ascend 950DT chips, the first time Ascend has been named in its training, though it gave no split. Its model card lists OSWorld V2.1 (offline subset) at 83.3, up from 74.9 for the October 1017 build, and Terminal-Bench 4.1 at 61.1.",
+      "why_it_matters": "OpenRouter's most-used model now does computer use at Flash prices, which puts pressure on US agent pricing. Naming Ascend 950DT in training is a notable data point for China's push to train models on domestic chips.",
+      "key_numbers": [
+        "OSWorld V2.1 83.3 (from 74.9)",
+        "Terminal-Bench 4.1 61.1",
+        "MIT licence",
+        "API price unchanged",
+        "1M-token context (OpenRouter)"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "DeepSeek",
+        "Huawei",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T11:41:00Z",
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "outlet": "DeepSeek (Hugging Face)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/updates/",
+          "outlet": "DeepSeek API Docs",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Change Log"
+        },
+        {
+          "url": "https://m.sohu.com/a/1114742869_121627717",
+          "outlet": "Sohu",
+          "lang": "zh",
+          "tier": "press",
+          "title": "DeepSeek-V4.1-Flash-1214发布，由英伟达GPU与华为昇腾950DT联合训练产出"
+        },
+        {
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590742.htm",
+          "outlet": "cnBeta",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "DeepSeek更新V4.1-Flash-1214模型 英伟达与昇腾950DT联合训练"
+        },
+        {
+          "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+          "outlet": "VentureBeat",
+          "lang": "en",
+          "tier": "press",
+          "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control"
+        },
+        {
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "outlet": "OpenRouter",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepSeek V4.1 Flash 1214 - API Pricing & Providers"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The 19:41 Beijing release time comes from an X post (MaxForAI) quoting the API docs update. Benchmarks are from search snippets of the HF model card, not a fetch. Sources disagree on the 1017 Terminal-Bench baseline (38.9 vs 39.2), so it is left out. OpenRouter lists $0.018/$0.45 per M tokens, while another report gives $0.15/$0.60 off-peak, so no price is stated.",
+      "score": {
+        "total": 74.7,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.912,
+          "breadth": 0.811,
+          "momentum": 0.777
+        },
+        "coverage": 10,
+        "mentions": 3,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "doubao-phone-assistant-system-agent-shutdown-compensation",
+      "title": "ByteDance shuts down the system-level AI agent on its Doubao phones three months after launch and offers compensation",
+      "original_title": "豆包手机功能正式官宣下线：今晚关闭系统级智能体服务",
+      "summary": "The Doubao Phone Assistant team said on Dec 14 that it would shut down the system-level agent service at 22:00 that night on both phones built with ZTE's nubia: the nubia M153 and the nubia NaviX Ultra. The GUI agent, which reads the screen and taps and swipes for the user, goes away, while the Doubao app and voice assistant keep working. M153 owners can choose a ZTE U30 Pro portable Wi-Fi or a one-year Doubao standard membership. NaviX Ultra owners can choose a nubia M153 phone, a nubia Pad Pro or a one-year Doubao premium membership. Owners must register by phone by Jan 14, 2027.",
+      "why_it_matters": "This was China's most prominent attempt at a phone agent that operates other apps. It folded after about 155 apps, including WeChat, Taobao and Alipay, blocked automated operation, and after MIIT tightened rules on agent devices. Super-app gatekeepers, not model quality, now decide whether OS-level agents can work in China.",
+      "key_numbers": [
+        "2 phone models affected",
+        "~155 apps had refused automation",
+        "registration deadline Jan 14, 2027",
+        "service off at 22:00 Dec 14"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "ByteDance",
+        "ZTE"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T02:37:00Z",
+      "sources": [
+        {
+          "url": "https://news.mydrivers.com/1/1173/1173073.htm",
+          "outlet": "快科技 (MyDrivers)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "豆包手机功能正式官宣下线：今晚关闭系统级智能体服务"
+        },
+        {
+          "url": "https://m.21jingji.com/article/20261214/herald/6af89de593c887b2342c46de74268aea.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "豆包手机助手下架智能体功能，工信部曾发相关规定"
+        },
+        {
+          "url": "https://m.huxiu.com/article/4913490.html",
+          "outlet": "虎嗅",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "豆包手机助手宣布下线系统级智能体服务，两代豆包手机核心能力停止服务"
+        },
+        {
+          "url": "https://www.ifanr.com/1700857",
+          "outlet": "爱范儿",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件"
+        },
+        {
+          "url": "https://www.sohu.com/a/1114519596_115362",
+          "outlet": "Sohu",
+          "lang": "zh",
+          "tier": "press",
+          "title": "豆包手机核心功能将下线 今晚22时起，两款机型停止系统级智能体服务"
+        }
+      ],
+      "coverage": 17,
+      "impact": 0.6,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "Compensation details come from media accounts of the official notice; I did not read the notice itself. Reports value the U30 Pro Wi-Fi at either ¥559 or ¥659, so no value is given. The 155-app figure dates from October reporting. The MIIT link is media interpretation, not an official reason; ByteDance gave none. The harvest put the first report at 02:37Z.",
+      "score": {
+        "total": 72.8,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.7,
+          "credibility": 0.773,
+          "breadth": 0.941,
+          "momentum": 0.826
+        },
+        "coverage": 17,
+        "mentions": 2,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "google-gemini-agent-consumer-free-gemini-4-live",
+      "title": "Google launches a free, proactive Gemini agent in four countries and a new Gemini 4 Live voice model",
+      "summary": "Google began rolling out a Gemini agent in a new Agent tab of the Gemini app. It runs one continuous conversation, sends a daily morning brief of priorities, schedule clashes and inbox updates, drafts Gmail replies, compares prices, and in the US can call businesses and check out with Google Pay, with user approval needed for sends and purchases. It is free in the US, Canada, Australia and South Korea on web, Android, iOS, macOS and Windows, with more countries early next year. Gemini Live also gets agentic features on Android and iOS, powered by a new Gemini 4 Live model, free in 70+ languages, though not yet in the UK or EEA.",
+      "why_it_matters": "Google is giving away the proactive personal agent that OpenAI (ChatGPT Dots), Anthropic (Claude Duet) and Meta (Muse) charge for or gate, which puts pressure on paid consumer-agent tiers. Default distribution across Gmail and Android gives it a reach the others lack.",
+      "key_numbers": [
+        "4 launch countries",
+        "70+ languages for Gemini 4 Live",
+        "$0 price"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "Google"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-14T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "outlet": "Google",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Google introduces the new proactive Gemini agent"
+        },
+        {
+          "url": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/",
+          "outlet": "Android Authority",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google launches its free, proactive Gemini Agent"
+        },
+        {
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant"
+        },
+        {
+          "url": "https://www.androidheadlines.com/2026/12/google-gemini-agent-proactive-assistant-gemini-live.html",
+          "outlet": "Android Headlines",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google's New Gemini Agent Brings Morning Briefs, Automated Phone Calls, and Google Pay Checkouts at No Cost"
+        },
+        {
+          "url": "https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/",
+          "outlet": "TestingCatalog",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google launches proactive Gemini agent in the Gemini app"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "This is distinct from the Workspace Gemini agent covered earlier (google-gemini-agent-workspace-claude-openai-models-minis). Exact publication time is not known; Dec 14 is confirmed by several outlets, and 17:00Z is an estimate. Sources disagree on Gemini 4 Live's regional scope. Facts come from search snippets; blog.google could not be fetched.",
+      "score": {
+        "total": 69.5,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.775,
+          "breadth": 0.777,
+          "momentum": 0.583
+        },
+        "coverage": 9,
+        "mentions": 2,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "oracle-fq2-fy27-revenue-22-1b-cloud-80pct-capex-30-8b-rpo-638b",
+      "title": "Oracle FQ2 revenue rises 38% to $22.1B, cloud up 80%; capex hits $30.8B and RPO slips to $638B",
+      "summary": "Oracle reported fiscal Q2 2027 results after the close on Dec 14: revenue rose 38% to $22.09B against a ~$21.32B consensus, cloud revenue rose 80% to $14.3B and adjusted EPS was $2.04 versus ~$1.89 expected. Capital spending jumped 156% to $30.8B, against estimates of about $20.2B, leaving free cash flow at minus $24.4B for the quarter. Remaining performance obligations fell to $638B from $664B in August, below a ~$692B consensus; reports tie the drop to contract adjustments. Oracle kept its FY27 guidance of more than $90B revenue, $90–95B capex and EPS above $8.10, forecast Q3 revenue above estimates, and said it is 'fully funded' through FY2030. Shares rose about 4% in extended trading after closing at $98.63.",
+      "why_it_matters": "Oracle is the most debt-exposed of the big AI cloud builders. A beat on revenue with a much bigger capex bill and a shrinking backlog tests whether investors will keep funding the AI build-out after a week of financing worries.",
+      "key_numbers": [
+        "Revenue $22.09B (+38%)",
+        "Cloud revenue $14.3B (+80%)",
+        "Capex $30.8B (+156%)",
+        "FCF -$24.4B",
+        "RPO $638B (from $664B)",
+        "Shares ~+4% after hours"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Oracle"
+      ],
+      "tickers": [
+        "ORCL"
+      ],
+      "published_at": "2026-12-14T21:05:00Z",
+      "sources": [
+        {
+          "url": "https://www.stocktitan.net/news/ORCL/oracle-announces-strong-q2-results-beating-revenue-guidance-by-6g7trb5eb9z1.html",
+          "outlet": "Stock Titan (Oracle release)",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Oracle Beats Q2 Revenue Guidance by Nearly $1 Billion"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
+          "outlet": "Reuters via Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand"
+        },
+        {
+          "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
+          "outlet": "StockAnalysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Oracle revenue grows 38% to $22.1B and beats forecasts, backlog slips from $664B to $638B"
+        },
+        {
+          "url": "https://cryptobriefing.com/oracle-capex-30-8-billion-beats-estimates/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Oracle's quarterly capex hits $30.8 billion, far above analyst estimates"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Oracle Tops Q2 Estimates as Cloud Revenue Jumps 80%"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.75,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "I could not find or fetch Oracle's own release on investor.oracle.com, so figures come from a release mirror (Stock Titan) and several search snippets that agree. Capex of $30.8B and FCF of -$24.4B come from search snippets (Crypto Briefing and others), and one search summary could not confirm the capex figure. The after-hours move ranges from +2.8% to +6% across reports; Reuters says about 4%. The $98.63 regular-session close comes from a single report. The RPO consensus of ~$691.8B and the 'regulatory changes' explanation also come from a single source. The publication time is estimated from the Yahoo article ID (21:05Z). Two follow-up searches at publication time did not yet surface the release in search indexes.",
+      "score": {
+        "total": 69.4,
+        "components": {
+          "impact": 0.75,
+          "novelty": 0.5,
+          "credibility": 0.691,
+          "breadth": 0.736,
+          "momentum": 0.826
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "openai-skydive-chatgpt-mac-voice-computer-use",
+      "title": "OpenAI launches Skydive, voice-driven computer use in ChatGPT for Mac that it says is 17x faster",
+      "summary": "OpenAI introduced Skydive in the ChatGPT macOS desktop app: users speak or type a request and the model operates the computer, working from a live video stream of the desktop instead of screenshots. OpenAI says responses are 17x faster on the Default tier and 26x faster on the Fastest tier than existing ChatGPT computer use with the same model (GPT-6.1 Terra, Fast tier), and that OSWorld 2.1 tasks take about 2 minutes instead of 11 at similar accuracy. It is rolling out to Pro users outside the EEA, UK and Switzerland and to Business Premium users everywhere; the Fastest tier is limited to Pro 500, and Windows support has no date.",
+      "why_it_matters": "Computer-use agents have been held back by speed more than accuracy, so a several-fold drop in task time moves them closer to everyday use. It also puts OpenAI head to head with Google's proactive Gemini agent, launched the same day.",
+      "key_numbers": [
+        "17x faster (Default tier)",
+        "26x faster (Fastest tier)",
+        "~2 min vs 11 min per OSWorld 2.1 task",
+        "Pro 500: 25 h/week Default, 2.7 h/week Fastest"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T19:00:00Z",
+      "sources": [
+        {
+          "url": "https://openai.com/index/meet-skydive/",
+          "outlet": "OpenAI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Meet Skydive"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2132557293476823050",
+          "outlet": "OpenAI on X",
+          "lang": "en",
+          "tier": "primary",
+          "title": "You speak. Skydive does. Introducing Skydive in ChatGPT"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI's Skydive offers high-speed voice-controlled computer use"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt",
+          "outlet": "9to5Mac",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT"
+        },
+        {
+          "url": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's Skydive lets ChatGPT run your Mac by voice at human speed"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "published_at is estimated from the 2 p.m. ET (19:00Z) livestream reported by ByteBrief/TokenPost. Speed, OSWorld and Pro 500 hour figures are OpenAI's own and come from search snippets of its post and coverage; OpenAI's pages could not be fetched from the sandbox. The Pro 500 plan name is taken as reported.",
+      "score": {
+        "total": 64.9,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.912,
+          "breadth": 0.689,
+          "momentum": 0.338
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "anthropic-quiet-period-ends-nine-brokers-buy-morgan-stanley-175-lockup",
+      "title": "At least nine banks start Anthropic at Buy as quiet period ends; Morgan Stanley top pick at $175 before lockup",
+      "summary": "Underwriters' post-IPO research curbs ended on Dec 14, and at least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated coverage of Anthropic (ANT) with Buy-equivalent ratings, Reuters reported. Morgan Stanley named it a top pick at Overweight with a $175 target, Goldman started at Buy with $164, Jefferies at $165, UBS at $160, BMO at Outperform with $150, and Barclays at Overweight with $148. The shares fell about 3.5% to ~$117 in overnight trading before the session, which Bloomberg tied to the lockup and OpenAI's GPT-6.3 Astra launch, and reports had them up 3–7% during the day. Up to 303M shares, about 2.2% of the stock, become free to sell from Tuesday, Dec 15.",
+      "why_it_matters": "The Street has stacked Buy ratings just as the first big tranche of insider shares unlocks, so Tuesday's trading will show how much pent-up selling there is in the year's largest AI listing.",
+      "key_numbers": [
+        "≥9 Buy-equivalent initiations",
+        "Morgan Stanley $175 target",
+        "Targets $148–$175",
+        "303M shares unlock Dec 15 (~2.2%)",
+        "~-3.5% to ~$117 overnight"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Morgan Stanley",
+        "Goldman Sachs"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-14T06:52:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End"
+        },
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo",
+          "outlet": "Reuters via The Star",
+          "lang": "en",
+          "tier": "press",
+          "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Shares Fall as Lockup Expiry, OpenAI Model Launch Weigh on Stock"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/tech/26/12/64123139/why-is-anthropic-stock-gaining-monday",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Why Is Anthropic Stock Gaining Monday?"
+        },
+        {
+          "url": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/",
+          "outlet": "StockAnalysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic falls 3.5% overnight as 303M-share lockup release nears and rival OpenAI model wins praise"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.6,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Ratings and targets agree across Reuters syndication, Benzinga and TipRanks snippets. I found no confirmed regular-session close: intraday reports range from +3.35% ($125.71, midday) to +7.35% ($130.58, 2:50pm ET), while one Reuters-based report says the shares fell. The UBS and Jefferies targets come from a single snippet.",
+      "score": {
+        "total": 62.8,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.811,
+          "momentum": 0.622
+        },
+        "coverage": 10,
+        "mentions": 5,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "perplexity-35b-valuation-nvidia-backed-round-revenue-4-5x",
+      "title": "Perplexity closes an Nvidia-backed round at a $35B valuation; CEO says revenue grew 4.5x",
+      "summary": "Perplexity CEO Aravind Srinivas said on X that the AI search company closed a funding round at a $35B valuation with 'substantial backing' from Nvidia. He did not disclose the amount raised, the size of Nvidia's stake or other investors. In the same year-end update he said revenue grew 4.5x year on year, cash burn fell 47%, gross margin rose 19 points and more than half of revenue is usage-based. He also said Perplexity's agent post-training research will feed into Nvidia's open Nemotron models.",
+      "why_it_matters": "The valuation is up about 75% from Perplexity's 2025 mark despite a weak AI tape, and it adds another AI customer to the list Nvidia funds directly.",
+      "key_numbers": [
+        "$35B valuation",
+        "Revenue 4.5x YoY",
+        "Cash burn -47%",
+        "Gross margin +19 pts"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Perplexity",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://qz.com/perplexity-funding-round-35-billion-valuation-nvidia-121426",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Perplexity closes funding round at $35 billion valuation with Nvidia backing"
+        },
+        {
+          "url": "https://ca.investing.com/news/stock-market-news/perplexity-ceo-unveils-35b-valuation-nvidia-backing-in-yearend-business-update-5012705",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update"
+        },
+        {
+          "url": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Perplexity valuation hits $35bn with 'substantial backing' from Nvidia"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.55,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The primary source is Srinivas's X post, but I did not see its URL. The date (Dec 14) and metrics come from search snippets that agree. The exact publication time is estimated.",
+      "score": {
+        "total": 61.4,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "albanese-meets-altman-amodei-pichai-frontier-model-access-cyberattacks",
+      "title": "Albanese asks OpenAI, Anthropic and Google for frontier-model access to fight AI-driven attacks on Australian firms",
+      "summary": "On the sidelines of the Miami G20, Australian PM Anthony Albanese met Dario Amodei, Sundar Pichai and Sam Altman separately. He pressed for frontier-model access for the Australian Signals Directorate and the Office of Cyber Security after two weeks of AI-powered attacks on firms including Woolworths, NAB, Australia Post and Bunnings. Altman said OpenAI had 'found no evidence linking our models to the Australian incidents we examined'. In a letter, OpenAI blamed criminals using Chinese open-weight models without safeguards. Albanese said OpenAI accepted that the way it told Australia about an earlier 'rogue agent' breach was 'not acceptable'. Amodei offered cyber-defence cooperation. No access deal was announced.",
+      "why_it_matters": "Governments are starting to ask labs for privileged defensive access to their strongest models, which is the same 'trusted access' tier labs are building for cryptanalysis and cyber work. OpenAI's pointing to Chinese open-weight models feeds the open-weights policy fight.",
+      "key_numbers": [
+        "3 lab CEOs met",
+        "~2 weeks of attacks on Australian firms"
+      ],
+      "topic": "policy",
+      "region": "other",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T02:25:00Z",
+      "sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640",
+          "outlet": "ABC News (Australia)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Albanese pushes for frontier AI model access in meeting with Anthropic, OpenAI, Google CEOs in Miami"
+        },
+        {
+          "url": "https://www.trtworld.com/article/9210794204b4",
+          "outlet": "TRT World",
+          "lang": "en",
+          "tier": "press",
+          "title": "No evidence links company's models to Australian cyberattacks: OpenAI chief"
+        },
+        {
+          "url": "https://thenightly.com.au/politics/openai-boss-sam-altman-pledges-to-help-australia-with-cyber-attack-wave-as-albanese-meets-tech-chiefs-in-miami-c-23294964",
+          "outlet": "The Nightly",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI boss Sam Altman pledges to help Australia with cyber attack wave as Albanese meets tech chiefs in Miami"
+        },
+        {
+          "url": "https://www.usnews.com/news/world/articles/2026-12-13/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks",
+          "outlet": "US News (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Australian Prime Minister Urges Human Control of AI Amid Wave of Cyberattacks"
+        },
+        {
+          "url": "https://www.scmp.com/news/asia/australasia/article/3377925/australias-albanese-calls-human-control-ai-amid-major-cyberattacks",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "Australia's Albanese calls for human control of AI amid major cyberattacks"
+        },
+        {
+          "url": "https://www.arabnews.com/world/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-3016375",
+          "outlet": "Arab News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Australian prime minister urges human control of AI amid wave of cyberattacks"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "published_at is the harvest's first-seen time for the Altman cluster. Sources disagree on whether the meetings were Dec 13 or Dec 14 local time. Facts come from search snippets; ABC could not be fetched. The US News URL carries a US-time date of Dec 13; the harvest first saw the story at 03:41Z Dec 14, which I use as the estimated publication time. Some or all of it may predate the window start (21:48Z Dec 13) by a few hours. The attackers have not been identified, and AI involvement in the attacks is not confirmed.",
+      "score": {
+        "total": 60.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.338
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 3.857,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "amodei-60-minutes-extinction-risk-none-too-dangerous-treason",
+      "title": "Amodei on 60 Minutes: extinction risk 'much lower' than 10%, no Anthropic model too dangerous to release",
+      "summary": "In a 60 Minutes interview with Ross Douthat that aired Sunday evening US time, Anthropic CEO Dario Amodei put the chance of AI killing all humans within a decade at 'much lower' than 10%, while rejecting a single probability as the right framing. Asked whether Anthropic has built models too dangerous or unpredictable to release, he said 'no'. Asked whether the AI industry is committing 'a kind of treason' against humanity, he said 'I worry that others could do that. We are absolutely committed not to do that.' He also called for a regulatory 'speed limit' and said some rival leaders treat safety as a bug to fix.",
+      "why_it_matters": "This is Anthropic's most prominent mass-audience safety pitch since its IPO, and it comes days after Anthropic raised its own AI R&D risk rating to 'uncertain'. Saying 'no model is too dangerous to release' gives critics and regulators a line to test against that report.",
+      "key_numbers": [
+        "extinction risk 'much lower' than 10% within a decade"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-14T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/",
+          "outlet": "CBS News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10%"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic CEO Says None of Its AI Too Risky to Release"
+        },
+        {
+          "url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/",
+          "outlet": "Mediaite",
+          "lang": "en",
+          "tier": "trade",
+          "title": "60 Minutes' Ross Douthat Asks Anthropic CEO Dario Amodei If AI Industry Is Committing 'Treason Against the Human Race'?"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
+          "outlet": "Tom's Hardware",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually 'much lower' than 10%"
+        },
+        {
+          "url": "https://qz.com/anthropic-amodei-60-minutes-tech-chiefs-ai-safety-121426",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic CEO Dario Amodei says rival tech chiefs misread AI safety"
+        }
+      ],
+      "coverage": 12,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Aired Sunday Dec 13, 7 p.m. ET (~00:00Z Dec 14, inside the window). CNBC ran a preview at 15:46Z Dec 13, and earlier pause remarks (amodei-backs-global-verifiable-ai-pause-only-with-china) may come from the same interview, so the editor should check for overlap. Quotes come from search snippets; CBS could not be fetched. One snippet mentioned a six-week pause on pre-training the next model, but it was not confirmed, so it is left out.",
+      "score": {
+        "total": 59.4,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.865,
+          "momentum": 0.622
+        },
+        "coverage": 12,
+        "mentions": 5,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "south-korea-ai-for-all-free-government-service-kanana-exaone",
+      "title": "South Korea unveils free government-backed 'AI for All' service on domestic models, launching Dec 15",
+      "summary": "South Korea's science ministry, with SK Telecom, KT and Kakao, unveiled 'AI for All', a free national AI service that opens at 10 a.m. KST on Tuesday Dec 15 through apps, websites, phone, text, messenger and TV. Kakao's version runs on its Kanana model and LG AI Research's EXAONE. Minister Bae Kyung-hoon claims about 90% of the performance of paid foreign services, without naming them, while Artificial Analysis scores the underlying models 8–11 on its index against 65 for the top Anthropic model. The 2027 budget sets aside about ₩250B ($189M), including ~₩170B for compute.",
+      "why_it_matters": "It is the first nationwide free chatbot built only on domestic models, a sovereign-AI test case. The large benchmark gap shows how far domestic models trail the frontier.",
+      "key_numbers": [
+        "₩250B (~$189M) 2027 budget",
+        "~₩170B for compute",
+        "AA index 8–11 vs 65",
+        "claimed ~90% of paid foreign services"
+      ],
+      "topic": "products",
+      "region": "other",
+      "entities": [
+        "SK Telecom",
+        "KT",
+        "Kakao",
+        "LG"
+      ],
+      "tickers": [
+        "017670.KS",
+        "030200.KS",
+        "035720.KS"
+      ],
+      "published_at": "2026-12-14T05:10:00Z",
+      "sources": [
+        {
+          "url": "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/",
+          "outlet": "The Japan Times (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "South Korea to launch free homegrown AI service to challenge foreign rivals"
+        },
+        {
+          "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "South Korea's free 'AI for All' service launches Tuesday to rival ChatGPT"
+        },
+        {
+          "url": "https://koreaherald.com/article/10969022",
+          "outlet": "The Korea Herald",
+          "lang": "en",
+          "tier": "press",
+          "title": "AI agents developed under gov't-led project unveiled ahead of official release"
+        },
+        {
+          "url": "https://dataconomy.com/2026/12/14/south-korea-launches-free-ai-service-to-rival-chatgpt/",
+          "outlet": "Dataconomy",
+          "lang": "en",
+          "tier": "trade",
+          "title": "South Korea Launches Free AI Service To Rival ChatGPT"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.4,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "published_at is estimated from the Reuters wire (~05:00Z; the harvest saw Reuters/ET CIO at 05:50Z). Figures come from Reuters text in search snippets. The SK Telecom 'A.ll' agent detail is from a single Korea Herald snippet. The Reuters publication time is estimated from the Yahoo article ID (~05:10Z); one syndication (kelo.com) carries a Dec 13 US-time date. I did not verify the launch itself, since it falls after the window.",
+      "score": {
+        "total": 58.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "g20-miami-leaders-press-trump-ai-regulation-draft-superintelligence",
+      "title": "G20 leaders in Miami press Trump to regulate AI; draft declaration takes a cautious line and calls it 'SI'",
+      "summary": "On the first day of the G20 summit at Doral, Miami, several leaders pressed for AI regulation, at odds with host Donald Trump's preference for industry self-policing. Brazil's Lula called deregulation 'a recipe for disaster'. Norway's prime minister warned about unregulated frontier models, and Canada's Mark Carney urged a coordinated response to AI-enabled cyberattacks. A draft leaders' declaration reportedly refers to AI as 'SI' (superintelligence) and takes a cautious line on new rules. A dedicated AI session is set for Dec 15.",
+      "why_it_matters": "The summit shows a widening split between the US and most other G20 members on binding AI rules, just before the Trump–Xi meeting where chips and AI are on the agenda.",
+      "key_numbers": [
+        "G20 summit Dec 14–15",
+        "AI session Dec 15"
+      ],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "G20"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T20:33:00Z",
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html",
+          "outlet": "Yahoo News (AFP)",
+          "lang": "en",
+          "tier": "press",
+          "title": "G20 leaders press Trump to rein in AI"
+        },
+        {
+          "url": "https://www.aninews.in/news/world/us/world-leaders-raise-ai-safety-concerns-at-g20-warn-of-cyber-threats-potential-catastrophe20261215014503/",
+          "outlet": "ANI",
+          "lang": "en",
+          "tier": "press",
+          "title": "World leaders raise AI safety concerns at G20, warn of cyber threats, potential \"catastrophe\""
+        },
+        {
+          "url": "https://www.tokenpost.com/news/regulation/73994",
+          "outlet": "TokenPost",
+          "lang": "en",
+          "tier": "trade",
+          "title": "G20 Draft Would Label Artificial Intelligence 'Superintelligence'"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.55,
+      "novelty": 0.5,
+      "follow_up_of": "us-china-ai-dialogue-stalls-before-trump-xi-miami-meeting",
+      "confidence_note": "The wire agency behind the Yahoo piece is assumed (AFP), and the publication time is estimated from its article ID. The 'SI' wording is in a draft, not an adopted text. One search summary named the UK prime minister as 'Andy Burnham'; I could not verify that, so it is left out.",
+      "score": {
+        "total": 58.3,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.632
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "samsung-weighs-226m-stake-rebellions-ai-chip-startup-yonhap",
+      "title": "Samsung weighs a ~₩300B ($226M) stake in Korean AI chip designer Rebellions before its IPO, Yonhap says",
+      "summary": "Samsung Electronics is weighing an equity investment of about ₩265.5–300 billion (roughly $200–226M) in Rebellions, a South Korean AI inference-chip designer, Yonhap reported, citing industry sources. The deal could go through Samsung's US subsidiary, give it a stake of about 5–6%, and value Rebellions at about ₩5 trillion before an IPO planned for next year. Samsung's foundry already makes Rebellions' chips. Samsung declined to confirm the talks, and no agreement has been signed.",
+      "why_it_matters": "A direct stake would tie Samsung's foundry and memory businesses more closely to Korea's leading home-grown alternative to Nvidia inference chips, as Seoul pushes a sovereign AI stack.",
+      "key_numbers": [
+        "~₩265.5–300B (~$200–226M)",
+        "~5–6% stake",
+        "~₩5T valuation",
+        "IPO planned 2027"
+      ],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "Samsung Electronics",
+        "Rebellions"
+      ],
+      "tickers": [
+        "005930.KS"
+      ],
+      "published_at": "2026-12-14T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856",
+          "outlet": "Investing.com (Yonhap)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap"
+        },
+        {
+          "url": "https://en.sedaily.com/finance/2026/12/14/samsung-to-invest-2655-billion-won-in-rebellions",
+          "outlet": "Seoul Economic Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Samsung to Invest 265.5 Billion Won in Rebellions, Accelerating Domestic AI Chip Alliance"
+        },
+        {
+          "url": "https://chipdispatch.com/articles/samsung-weighs-226-million-stake-in-ai-chip-designer-rebellions",
+          "outlet": "Chip Dispatch",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Samsung Weighs $226M Stake in AI Chip Designer Rebellions"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.45,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Reports give the amount as either ₩265.5B or ~₩300B. The publication time is estimated as Korean morning on Dec 14, based on the Seoul Economic Daily URL date. Yahoo also linked a modest dip in Samsung shares to the report.",
+      "score": {
+        "total": 57.0,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "dola-enterprise-work-features-lark-200-markets",
+      "title": "ByteDance brings Doubao Work's enterprise agent features to Dola, its overseas assistant, via Lark",
+      "original_title": "豆包海外版Dola正式上线企业级工作能力",
+      "summary": "According to the official Doubao Work WeChat account, ByteDance's overseas assistant Dola gained enterprise work features on Dec 14. They carry over Doubao Work's complex-task execution and deliverable generation, localised for overseas office tools and multilingual collaboration. Businesses can use Dola inside Lark, Feishu's international version, or sign in to the standalone Dola app with a Lark account. ByteDance says Doubao Work serves mainland users and Dola serves more than 200 countries and regions outside mainland China and the US.",
+      "why_it_matters": "ByteDance is taking its office-agent bet (Doubao Work, launched in August, opened to all enterprises on Dec 3) abroad through Lark. This sets it against Microsoft Copilot and Google Gemini for Workspace in Southeast Asia, Japan and other markets, though not in the US.",
+      "key_numbers": [
+        "200+ countries and regions",
+        "excludes mainland China and US"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "ByteDance"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T06:29:00Z",
+      "sources": [
+        {
+          "url": "http://news.10jqka.com.cn/20261214/c682845202.shtml",
+          "outlet": "同花顺 (人民财讯)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "豆包海外版Dola正式上线企业级工作能力"
+        },
+        {
+          "url": "https://m.stnn.cc/detail/6b1f88b08f9d2b19dd6b2132.html",
+          "outlet": "星岛环球网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "豆包海外版Dola上线企业级工作能力"
+        },
+        {
+          "url": "https://www.sohu.com/a/1114582914_115433",
+          "outlet": "Sohu",
+          "lang": "zh",
+          "tier": "press",
+          "title": "豆包海外版Dola正式上线企业级工作能力"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "All reports rewrite the same official WeChat post (Renmin Caixun wire), which I did not read directly. No pricing was given. Some commentators say calling Dola 'Doubao overseas' is inaccurate because the underlying models differ. Publication time is the harvest's first-seen time.",
+      "score": {
+        "total": 55.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.826
+        },
+        "coverage": 5,
+        "mentions": 2,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "omantel-consortium-1-5b-150mw-salalah-ai-data-center-vera-rubin",
+      "title": "Omantel-led consortium plans a $1.5B, 150 MW AI data centre in Salalah built for Nvidia Vera Rubin chips",
+      "summary": "Omantel said it will lead a consortium investing more than $1.5B in a 150 MW AI data centre in Salalah, southern Oman. Partners are OQAE (part of state energy group OQ), an Omani sovereign fund and Brookfield-backed Radiant. A first 50 MW phase is targeted for the first half of 2028. The site is designed for Nvidia's Vera Rubin chips; Omantel is negotiating supply, and the project needs a US export licence. Omantel plans to sell capacity to domestic and international customers.",
+      "why_it_matters": "It adds to the Gulf build-out of Nvidia-based AI capacity that depends on US export approvals, at about $10M per MW.",
+      "key_numbers": [
+        "$1.5B+",
+        "150 MW",
+        "50 MW phase 1 in 1H 2028",
+        "~$10M per MW"
+      ],
+      "topic": "compute",
+      "region": "other",
+      "entities": [
+        "Omantel",
+        "Nvidia",
+        "Brookfield"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.zawya.com/en/special-coverage/swf/omantel-led-consortium-to-build-1.5bln-ai-data-center-designed-for-nvidia-chips-2941293",
+          "outlet": "Zawya (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Omantel-led consortium to build $1.5bln AI data center designed for Nvidia chips"
+        },
+        {
+          "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/omantel-led-consortium-to-build-$15-billion-ai-data-center-designed-for-nvidia-chips",
+          "outlet": "Forbes Middle East",
+          "lang": "en",
+          "tier": "press",
+          "title": "Omantel-Led Consortium Plans $1.5B AI Data Center Designed To Use Nvidia Chips: Report"
+        },
+        {
+          "url": "https://economymiddleeast.com/news/omantel-ai-data-center-nvidia-chips-oman/",
+          "outlet": "Economy Middle East",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Omantel-led consortium plans $1.5 billion AI data center to run on Nvidia chips"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.35,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The $10M-per-MW figure is derived ($1.5B / 150 MW) and also appears in a FourWeekMBA headline. Omantel trades in Muscat, but I am not sure of a Yahoo symbol, so tickers are left empty.",
+      "score": {
+        "total": 52.4,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "china-ai-stocks-dec14-zhipu-up-8-5pct-minimax-falls-star50-down-1-1pct",
+      "title": "China AI stocks Dec 14: Zhipu jumps 8.5% to HK$453 as MiniMax slips 3.7%; STAR 50 falls 1.1%",
+      "original_title": "港股收盘，智谱午后异动收涨 8.53%",
+      "summary": "In Hong Kong, Zhipu (2513.HK) rallied in the afternoon and closed up 8.53% at HK$453.00. Intraday it rose more than 9% and its market value passed HK$220B, on a Citic Securities note about GLM-5.4's loop-transformer design and a next-generation GLM-5.5 of about 3T parameters. MiniMax (0100.HK) fell 3.69% to HK$219.20. The two were the most-traded southbound names (HK$5.44B and HK$4.49B). The Hang Seng Tech index rose 2.04%. On the mainland, the STAR 50 was the only major index to fall, down 1.10% to 1,333.12 after dropping more than 2% intraday. Moore Threads fell more than 7% intraday and Cambricon lost almost 3%, slipping back below ¥1,000.",
+      "why_it_matters": "Money is moving within China AI: listed model makers (Zhipu) and AI applications are rising, while domestic GPU names cool off despite Huawei's Ascend shipment news.",
+      "key_numbers": [
+        "Zhipu +8.53% to HK$453",
+        "Zhipu mkt cap >HK$220B intraday",
+        "MiniMax -3.69% to HK$219.2",
+        "HS Tech +2.04%",
+        "STAR 50 -1.10% to 1,333.12",
+        "Moore Threads -7% intraday"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Zhipu AI",
+        "MiniMax",
+        "Moore Threads",
+        "Cambricon"
+      ],
+      "tickers": [
+        "2513.HK",
+        "0100.HK",
+        "688795.SS",
+        "688256.SS"
+      ],
+      "published_at": "2026-12-14T08:10:00Z",
+      "sources": [
+        {
+          "url": "https://www.odaily.news/zh-CN/newsflash/546538",
+          "outlet": "Odaily",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "港股收盘，智谱午后异动收涨 8.53%"
+        },
+        {
+          "url": "https://www.jiemian.com/article/15444270.html",
+          "outlet": "界面新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "智谱午后持续拉升，盘中一度涨超9%"
+        },
+        {
+          "url": "https://hk.investing.com/news/stock-market-news/article-1803722",
+          "outlet": "Investing.com HK (智通财经)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股收盤(12.14)"
+        },
+        {
+          "url": "https://m.21jingji.com/article/20261214/herald/d86b694b9a3ed900f59f4e863d50cd82.html",
+          "outlet": "21世纪经济报道",
+          "lang": "zh",
+          "tier": "press",
+          "title": "科创板收盘播报：科创综指跌0.51% 元器件股表现强势"
+        },
+        {
+          "url": "http://stock.10jqka.com.cn/20261214/c682843905.shtml",
+          "outlet": "同花顺",
+          "lang": "zh",
+          "tier": "press",
+          "title": "科创50指数跌幅扩大至2%"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Closing figures come from search snippets. The MiniMax close (-3.69%, HK$219.20) appeared in one source and matches the Dec 11 close of HK$227.60. Moore Threads' close was not found, so only the intraday move is given. The Citic GLM-5.5 ~3T parameter claim is broker commentary from snippets. The published_at time (~16:10 HKT close) is estimated.",
+      "score": {
+        "total": 52.1,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.442
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "openrouter-chinese-models-33-weeks-lead-narrows-3-4x-deepseek-eighth-week",
+      "title": "Chinese models lead US usage on OpenRouter for a 33rd week, but the gap narrows to 3.4x from 6.4x",
+      "original_title": "中国大模型调用量连续33周霸榜，Token价格一年下降了84%",
+      "summary": "OpenRouter's weekly data for Dec 7–13, published Dec 14 and tallied by Yicai, show the six Chinese models in the top 10 processed 130.85T tokens, or 52.3% of platform volume, against 38.35T (~15%) for US models. That is a 33rd straight week ahead, but the ratio fell to 3.4x from about 6.4x a week earlier. DeepSeek V4.1 Flash 1017 led with 83.8T tokens, its eighth week at No. 1. Yicai also cited OpenRouter's annual report finding the average token price fell 84% in a year.",
+      "why_it_matters": "Chinese models' share of the leading API router roughly halved against US models in one week, the first sign that the long Chinese lead in price-sensitive developer traffic may be eroding.",
+      "key_numbers": [
+        "33 straight weeks",
+        "130.85T tokens (52.3%)",
+        "3.4x US, from ~6.4x",
+        "DeepSeek 83.8T, 8th week #1",
+        "avg token price -84% YoY"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "OpenRouter",
+        "DeepSeek"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T05:11:00Z",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/1114730530_122512986",
+          "outlet": "第一财经 (via Sohu)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中国大模型调用量连续33周霸榜，Token价格一年下降了84%"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkeasuc1706197.shtml",
+          "outlet": "新浪科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中国大模型调用量连续33周超美国！DeepSeek连续8周霸榜第一"
+        },
+        {
+          "url": "https://udn.com/news/story/7333/9940071",
+          "outlet": "聯合新聞網",
+          "lang": "zh",
+          "tier": "press",
+          "title": "大陸AI模型用量連33周超過美國 Token需求火熱"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "deepseek-v4-1-flash-openrouter-seventh-week-top",
+      "confidence_note": "Figures are from search snippets of Yicai and its syndications. The prior-week 6.4x ratio is as Yicai reported it. The 84% price fall comes from OpenRouter's annual report as cited by Yicai, not from the weekly data.",
+      "score": {
+        "total": 52.0,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.583
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "anthropic-claude-home-screen-widgets-beta",
+      "title": "Anthropic lets Claude users ask for personal Home Screen widgets on iPhone, iPad and Android (beta)",
+      "summary": "Claude Pro, Max and Ultra subscribers can now ask Claude in a chat to build a personal Home Screen widget, such as a meeting countdown with a Join button. Once allowed, a widget can use connectors or websites and query Claude even when the app is closed. Each widget query counts toward usage limits and then draws on credits. It needs iOS 26.4+ or Android 12+. The same changelog day also brought a beta for moving chats into private projects.",
+      "why_it_matters": "It pushes Claude from a chat window onto the phone home screen, using generated mini-apps that keep spending usage in the background. That makes it a new engagement surface and a new usage sink.",
+      "key_numbers": [
+        "iOS 26.4+ / Android 12+",
+        "Pro, Max and Ultra plans"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-14T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+          "outlet": "Anthropic (Claude changelog)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Ask Claude for a Home Screen widget"
+        },
+        {
+          "url": "https://www.unite.ai/anthropic-launches-claude-built-home-screen-widgets-in-beta/",
+          "outlet": "Unite.AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Launches Claude-Built Home Screen Widgets in Beta"
+        },
+        {
+          "url": "https://tldrdailynews.com/news/technology/technology/anthropic-launches-beta-for-ai-generated-home-screen-widgets-on-ios-and-android-kngclrejhv",
+          "outlet": "TLDR Daily News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Launches Beta for AI-Generated Home Screen Widgets on iOS and Android"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The changelog entry is dated Dec 14 (fetched); the time of day is estimated.",
+      "score": {
+        "total": 51.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.775,
+          "breadth": 0.393,
+          "momentum": 0.622
+        },
+        "coverage": 3,
+        "mentions": 5,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "us-chip-stocks-dec14-nasdaq-1-2pct-nvidia-slips-sox-1pct-before-oracle",
+      "title": "US stocks fall Dec 14: Nasdaq down 1.18% and the chip index ~1.1%; Nvidia slips again before Oracle's results",
+      "summary": "US stocks fell on Monday, Dec 14, as AI financing worries and weakness in bank shares weighed. The S&P 500 lost 1.15% to 6,984.58, the Nasdaq Composite 1.18% to 23,308.75 and the Dow 494.33 points (1.01%) to 48,499.55. Nvidia gave up an early gain of more than 2% and closed down about 1–2%, near its 2026 low, while the Philadelphia semiconductor index fell about 1.1–1.2%. Oracle closed at $98.63 before its after-hours report.",
+      "why_it_matters": "Chips gave back part of Friday's rebound before a heavy week: Oracle's results, Anthropic's lockup expiry on Tuesday and Micron's Dec 17 report will each test AI spending and financing.",
+      "key_numbers": [
+        "S&P 500 -1.15% to 6,984.58",
+        "Nasdaq -1.18% to 23,308.75",
+        "Dow -494 pts to 48,499.55",
+        "Chip index ~-1.1% to -1.2%",
+        "Nvidia ~-1.1% to -1.8%"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Oracle"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-14T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Dow drops nearly 500 points as tech and bank stocks flounder"
+        },
+        {
+          "url": "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/",
+          "outlet": "Invezz",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Dow Jones falls 494 points as AI stocks and financials extend losses"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus"
+        },
+        {
+          "url": "https://www.iux24.com/news/wall-street-drops-as-nvidia-and-chip-stocks-slide-amid-mounting-artificial-intelligence-sector-concerns-20261214/",
+          "outlet": "iux24",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Wall Street Drops as Nvidia and Chip Stocks Slide"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "us-chip-stocks-dec11-sox-4pct-rebound-broadcom-9pct-micron-7pct-nvidia-lags",
+      "confidence_note": "Index closes come from CNBC and Invezz snippets and match Friday's Dow close (48,993.88 - 494.33). iux24 gives smaller drops (S&P 7,033.27, Nasdaq 23,524.39), which look intraday, so I did not use them. Nvidia's close is not confirmed: iux24 says -1.1% and another snippet says about -1.8%. I found no December 14 figures for AMD, Broadcom, Micron or ANT, so they are left out. WebFetch could not reach cnbc.com or invezz.com. The Oracle close comes from a single report. The publication time is estimated at the US close.",
+      "score": {
+        "total": 51.5,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.753
+        },
+        "coverage": 5,
+        "mentions": 7,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "h3c-halves-nvidia-chip-credit-guarantee-1b-ft",
+      "title": "Nvidia's China partner H3C halves its credit guarantee for Nvidia chip purchases to $1B, FT reports",
+      "summary": "H3C Group will cut the maximum guarantee its subsidiaries H3C Information and H3C Technologies can use to buy Nvidia chips on credit from $2B to $1B, the Financial Times reported, citing an exchange filing. The new cap applies from April 1, 2027 to May 31, 2029, after the current $2B guarantee expires on March 31, 2027. Under it, H3C Group repays Nvidia if the subsidiaries cannot. The filing does not say how much of the existing line has been used.",
+      "why_it_matters": "One of Nvidia's main Chinese server partners is planning for a smaller Nvidia supply as US export curbs tighten and Beijing pushes domestic chips.",
+      "key_numbers": [
+        "$2B → $1B guarantee cap",
+        "New period Apr 2027–May 2029"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "H3C",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T06:35:00Z",
+      "sources": [
+        {
+          "url": "https://cryptobriefing.com/h3c-cuts-financial-support-nvidia-chips/",
+          "outlet": "Crypto Briefing",
+          "lang": "en",
+          "tier": "trade",
+          "title": "H3C reportedly cuts financial support for Nvidia chip purchases"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-nvidia-partner-h3c-halves-its-china-chip-credit-to-1b-ft/",
+          "outlet": "FourWeekMBA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia Partner H3C Halves Its China Chip Credit to $1B: FT"
+        },
+        {
+          "url": "https://arbiterz.com/nvidias-chinese-partner-h3c-cuts-financial-support-for-nvidia-chip-purchases-to-1-billion-amid-us-export-restrictions",
+          "outlet": "Arbiterz",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia's Chinese Partner H3C Cuts Financial Support for Nvidia Chip Purchases to $1 Billion Amid US Export Restrictions"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "I did not see the FT article or the exchange filing URL, so the story rests on trade outlets citing the FT and is not lead-grade without a press or primary source. The filer is presumably H3C's listed parent, Unisplendour (000938.SZ), but I have not verified that, so tickers are left empty.",
+      "score": {
+        "total": 50.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.578,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "asia-chip-stocks-dec14-kospi-1-32pct-sk-hynix-2pct-nikkei-1-94pct-tsmc-2pct",
+      "title": "Asian chip stocks rebound Dec 14: KOSPI up 1.32% as SK hynix gains 2.2%; Nikkei +1.94%, TSMC +2%",
+      "summary": "Asian markets partly recovered on Monday from Friday's sell-off. The KOSPI rose 1.32% to 5,131.24 after opening up 1.95%, with foreigners net selling about ₩1.07 trillion. SK hynix gained 2.23% to ₩1,191,000, helped by its share buyback, while Samsung Electronics slipped 0.23% to ₩175,500. Taiwan's Taiex added 0.58% to 37,028.17 after a gain of nearly 1,000 points intraday faded, and TSMC rose 1.99% to NT$2,050. Japan's Nikkei 225 rose 1.94% to 58,683.56.",
+      "why_it_matters": "The bounce was shallow and faded through the day in both Seoul and Taipei, as foreign investors kept selling the memory and foundry names most exposed to doubts about financing the AI build-out.",
+      "key_numbers": [
+        "KOSPI +1.32% to 5,131.24",
+        "SK hynix +2.23% to ₩1,191,000",
+        "Samsung -0.23% to ₩175,500",
+        "Taiex +0.58% to 37,028.17",
+        "TSMC +1.99% to NT$2,050",
+        "Nikkei +1.94% to 58,683.56"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "SK hynix",
+        "Samsung Electronics",
+        "TSMC"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "2330.TW"
+      ],
+      "published_at": "2026-12-14T07:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/economy/20261214/sk-hynix-buyback-props-up-seoul-stock-market",
+          "outlet": "The Korea Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "SK hynix buyback props up Seoul stock market"
+        },
+        {
+          "url": "https://www.ajupress.com/view/20261214163755699",
+          "outlet": "Aju Press",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI rises 1.3% with mixed bets on chip giants"
+        },
+        {
+          "url": "https://www.fxbrokertrust.com/insights/taiwan-stocks-rise-058-to-reclaim-37000-as-tsmc-leads",
+          "outlet": "FXBrokerTrust",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Taiwan Stocks Rise 0.58% to Reclaim 37,000 as TSMC Leads"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-higher-tech-090319901.html",
+          "outlet": "Yahoo Finance (AP)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Asian shares mostly higher as tech stocks rebound"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "asia-chip-stocks-dec11-kospi-5-36pct-sk-hynix-8pct-taiex-5-31pct-nikkei-3-8pct",
+      "confidence_note": "KOSPI, SK hynix and Samsung figures come from search snippets of Korean outlets and agree with each other; one outlet (Pomegra) gave KOSPI +1.9%, which looks intraday. Taiex and TSMC figures come from secondary market-report sites (FXBrokerTrust, ad-hoc-news), not TWSE or Focus Taiwan. The Nikkei close is from a Yahoo snippet. One report also had SoftBank +6.66%, Advantest +4.02% and Tokyo Electron +1.46%, but I could not tie those figures to a URL, so they are left out. I did not verify what the SK hynix buyback is. The publication time is estimated after the Asian closes.",
+      "score": {
+        "total": 50.1,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.393
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "wsj-one-millisecond-ping-test-chip-security-act-foster",
+      "title": "WSJ: Rep. Bill Foster pushes a one-millisecond 'ping' test to prove where exported Nvidia AI chips are",
+      "summary": "The Wall Street Journal described a proposal from Rep. Bill Foster, a physicist, to verify the location of exported AI chips. A server near the approved site pings the chip and times the reply, and an answer within one millisecond puts it within about 93 miles (150 km) at light speed. Foster says Nvidia engineers privately told him the system would work. The Chip Security Act, bundled into the stalled FY2027 NDAA, would require location tracking but does not mandate this test. Critics say it detects diversion only after chips have moved.",
+      "why_it_matters": "It shows what the chip-tracking requirement in the stalled NDAA could look like in practice, and Nvidia's confidential-computing hardware could support it.",
+      "key_numbers": [
+        "1 ms round trip ≈ 93 miles"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "US Congress"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-13T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://nglobenews.com/en/article/us-chip-security-act-one-millisecond-test-nvidia-chips-china-2026-12-13",
+          "outlet": "N Global News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "US lawmakers push 'one-millisecond test' to track Nvidia AI chips and stop diversion to China"
+        },
+        {
+          "url": "https://www.newsbytesapp.com/news/science/one-millisecond-test-us-proposes-tracking-nvidia-chips-to-prevent-smuggling/story",
+          "outlet": "NewsBytes",
+          "lang": "en",
+          "tier": "trade",
+          "title": "'One-millisecond test': US explores way to track NVIDIA chips overseas"
+        },
+        {
+          "url": "https://chipdispatch.com/articles/one-millisecond-ping-congress-drafts-tracking-rule-for-nvidia-ai-chips",
+          "outlet": "Chip Dispatch",
+          "lang": "en",
+          "tier": "trade",
+          "title": "One-Millisecond Ping: Congress Drafts Tracking Rule for Nvidia AI Chips"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.5,
+      "follow_up_of": "house-ndaa-rule-vote-fails-197-224-chip-export-controls-stalled",
+      "confidence_note": "Published at 17:00Z Dec 13, about 4.8 h before the window start (inside the 6 h allowance). The WSJ original URL was only a news.google redirect, so it is not cited; details come from secondary write-ups. No new Rules Committee action on the NDAA turned up for Dec 14.",
+      "score": {
+        "total": 48.1,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.5,
+          "credibility": 0.578,
+          "breadth": 0.565,
+          "momentum": 0.753
+        },
+        "coverage": 5,
+        "mentions": 7,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 21
+    },
+    {
+      "id": "anthropic-claude-enterprise-auto-model-router-plugins-api-ga",
+      "title": "Anthropic adds an 'Auto' model router for Claude Enterprise and makes its Plugins API generally available",
+      "summary": "Admins at eligible Claude Enterprise organisations can turn on Auto (beta), which uses the first message of each new chat to pick among Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5 and to set an effort level. Turning it on overrides existing model and effort limits for those models. Each chat is billed at the standard rate of the model Auto picks, and members can still switch models by hand. Anthropic also made its Plugins API generally available, so Enterprise admins can manage their organisation's plugins from their own tools and release pipelines.",
+      "why_it_matters": "Routing hands Anthropic, rather than the user, the choice between cheap and expensive models. That will shape enterprise spend and usage mix, which matters more now that Anthropic reports as a public company.",
+      "key_numbers": [
+        "3 models routed: Haiku 5.5, Sonnet 5.5, Opus 5.5"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-14T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://claude.com/changelog/auto-model-router-beta",
+          "outlet": "Anthropic (Claude changelog)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Model router now available in beta"
+        },
+        {
+          "url": "https://claude.com/changelog/plugins-api-is-generally-available",
+          "outlet": "Anthropic (Claude changelog)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Plugins API is now generally available"
+        },
+        {
+          "url": "https://www.unite.ai/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/",
+          "outlet": "Unite.AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Launches Auto Model Router in Beta for Claude Enterprise"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Both changelog entries are dated Dec 14 (fetched); the time of day is estimated. The page does not define 'eligible' organisations or name the effort levels. The Plugins API GA detail comes only from the changelog list summary.",
+      "score": {
+        "total": 46.5,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.7,
+          "breadth": 0.283,
+          "momentum": 0.622
+        },
+        "coverage": 2,
+        "mentions": 5,
+        "baseline": 4.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 22
+    },
+    {
+      "id": "black-box-500m-hyperscaler-us-data-center-fiber-order",
+      "title": "India's Black Box wins a $500M+ fibre order for a US hyperscale data centre, its largest ever",
+      "summary": "Black Box Ltd told Indian exchanges on Dec 14 that it signed a deal worth more than $500M with an unnamed global hyperscaler for fibre connectivity and network services at a US data centre. About $200M turns previously booked interim orders into a definitive contract, and more than $300M is new business. The work runs over 24–36 months. It is the company's largest single-project order and lifts its backlog toward about $1.3B, from $1.04B at the end of the first half of FY27.",
+      "why_it_matters": "AI data-centre spending is reaching mid-cap Indian contractors, a sign that hyperscalers are still committing to multi-year build contracts despite the financing worries hitting neoclouds.",
+      "key_numbers": [
+        "$500M+ order",
+        "~$300M new business",
+        "24–36 months",
+        "Backlog ~$1.3B"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Black Box"
+      ],
+      "tickers": [
+        "BBOX.NS"
+      ],
+      "published_at": "2026-12-14T04:15:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "India's Black Box Announces $500 Million US Data Center Deal"
+        },
+        {
+          "url": "https://www.channelinsider.com/infrastructure/news-black-box-us-data-center-fiber-order/",
+          "outlet": "Channel Insider",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Black Box Wins $500M+ US Data Center Deal"
+        },
+        {
+          "url": "https://analyticsindiamag.com/ai-news/black-box-bags-500-million-data-centre-order-from-global-hyperscaler-in-us",
+          "outlet": "Analytics India Magazine",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Black Box Bags $500 Million Data Centre Order from Global Hyperscaler in US"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.3,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "I did not see the exchange filing URL. The ~$1.3B backlog figure comes from Startup Fortune. The ticker BBOX.NS is from my own knowledge and should be checked.",
+      "score": {
+        "total": 46.1,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.3,
+          "credibility": 0.691,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 23
+    },
+    {
+      "id": "klay-group-ebrahim-nvidia-should-cut-2027-guidance-55-60pct",
+      "title": "Klay Group analyst says Nvidia should cut its 2027 growth guidance to 55–60% to steady chip stocks",
+      "summary": "Aadil Ebrahim, head of equities at Klay Group, told CNBC that Nvidia should lower its 2027 revenue-growth outlook from about 75% to 55–60%, perhaps in the first quarter, to reset expectations across the chip sector as peers cut earnings estimates. He expects some China-bound sales routed through Southeast Asia to disappear. He argued a reset could lift Nvidia's forward multiple from 8–9x to 11–12x, even if the first reaction is negative. Nvidia has not changed its guidance.",
+      "why_it_matters": "Analysts are openly treating Nvidia's growth targets as too high after a near-50% drawdown, which keeps pressure on the stock before its next report.",
+      "key_numbers": [
+        "75% → 55–60% suggested growth",
+        "Forward P/E 8–9x → 11–12x"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Klay Group"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-14T02:55:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lower-guidance-2027-help-075544518.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.2,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "This is analyst opinion, not company news, so tickers are left empty so it does not count as an Nvidia event. The figures come from search snippets.",
+      "score": {
+        "total": 44.0,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.3,
+          "credibility": 0.698,
+          "breadth": 0.632,
+          "momentum": 0.753
+        },
+        "coverage": 6,
+        "mentions": 7,
+        "baseline": 4.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 24
+    },
+    {
+      "id": "alibaba-bailian-deepseek-off-peak-window-aligns-with-deepseek",
+      "title": "Alibaba Cloud's Bailian widens DeepSeek off-peak discount hours to match DeepSeek's own from Dec 18",
+      "original_title": "对齐原厂，阿里云百炼平台将调整DeepSeek模型闲时策略",
+      "summary": "Alibaba Cloud said on Dec 14 that its Model Studio (Bailian) platform will change the peak and off-peak billing hours for DeepSeek models from 00:00 Beijing time on Dec 18. Off-peak discounts will cover more hours, matching DeepSeek's own first-party policy. The change covers deepseek-v4.1-flash-1017, deepseek-v4.1-flash, deepseek-v4-pro-0813 and deepseek-v4-flash-0731, both pay-as-you-go API and Token Plan (personal and team), in every region where they are listed. Peak and off-peak unit prices are unchanged.",
+      "why_it_matters": "Resellers are being pushed to match DeepSeek's time-of-day pricing, a quiet price cut in practice for batch and overnight workloads. It shows how DeepSeek's first-party pricing sets the floor for Chinese cloud model marketplaces.",
+      "key_numbers": [
+        "effective Dec 18, 00:00 Beijing",
+        "4 DeepSeek models",
+        "unit prices unchanged"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Alibaba",
+        "DeepSeek"
+      ],
+      "tickers": [
+        "9988.HK"
+      ],
+      "published_at": "2026-12-14T07:55:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/041/573.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8yqoZBgagTo",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "阿里云百炼扩大DeepSeek模型闲时优惠时段 12月18日起对齐原厂策略"
+        },
+        {
+          "url": "https://www.huxiu.com/moment/1305063.html",
+          "outlet": "虎嗅",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "阿里云百炼调整DeepSeek系列模型闲忙时时段。"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.3,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "The exact new off-peak hours were not in the snippets I saw. Alibaba says the actual switch time depends on platform notices. The notice lists older model IDs and does not say whether the new V4.1-Flash-1214 is covered.",
+      "score": {
+        "total": 43.5,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.3,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.471
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 25
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-15",
+      "title": "South Korea's free government 'AI for All' service goes live at 10 a.m. KST (SKT, KT, Kakao)",
+      "kind": "launch",
+      "confidence": "confirmed",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/"
+    },
+    {
+      "date": "2027-01",
+      "title": "Google's free consumer Gemini agent expands beyond the US, Canada, Australia and South Korea",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "G20 Miami: dedicated AI session; leaders to consider a declaration that reportedly calls AI 'SI'",
+      "kind": "conference",
+      "confidence": "expected",
+      "url": "https://www.tokenpost.com/news/regulation/73994"
+    },
+    {
+      "date": "2027-04-01",
+      "title": "H3C's reduced $1B Nvidia purchase credit guarantee takes effect (runs to May 31, 2029)",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://fourweekmba.com/ai-nvidia-partner-h3c-halves-its-china-chip-credit-to-1b-ft/"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Alibaba Cloud Bailian widens off-peak billing hours for DeepSeek models to match DeepSeek's own",
+      "kind": "launch",
+      "confidence": "confirmed",
+      "url": "https://www.ithome.com/1/041/573.htm"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Deadline for Doubao phone (nubia M153 / NaviX Ultra) owners to register for compensation",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://news.mydrivers.com/1/1173/1173073.htm"
+    },
+    {
+      "date": "2026-12",
+      "title": "Moonshot AI expected to release its first Kimi Flash model, able to run inference on domestic chips (LatePost)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://tech.ifeng.com/c/8ykUbTzzOZ8"
+    }
+  ],
+  "notes": "The nightly harvest was stale (last run 2026-12-14T09:06Z); 09:06Z–21:48Z was covered with WebSearch only, and most news domains blocked WebFetch, so many facts rest on search snippets (flagged per item). The Amodei 60 Minutes interview aired just after the window opened; the WSJ ping-test story was published ~5 h before it.",
+  "learn": [
+    {
+      "id": "kv-cache-1m-context-sizing",
+      "gap": "llm-internals",
+      "title": "Size a KV cache at 1M tokens, and see why GQA and latent caches exist",
+      "item_ids": [
+        "deepseek-v4-1-flash-1214-computer-use-ascend-950dt-joint-training"
+      ],
+      "why_today": "DeepSeek's V4.1-Flash-1214 is listed on OpenRouter with a 1M-token context, and long agentic computer-use sessions are exactly where the KV cache, not the weights, dominates memory.",
+      "explanation": "During decoding each layer stores a key and a value vector per KV head for every past token, so cache memory grows linearly in context length T and does not shrink with batching tricks. With full multi-head attention, a 60-layer model with 64 heads of width 128 needs almost 2 TiB in bf16 for one 1M-token sequence. Grouped-query attention shares each KV head across several query heads and cuts this by the group factor. Multi-query attention keeps one KV head, and latent (MLA-style) caches store one compressed vector per token per layer that is up-projected at attention time. Each saving costs something: fewer KV heads can lose quality, latent caches add up-projection compute, and fp8 caches add quantisation error. Paged or offloaded caches trade memory for bandwidth. The configs in the snippet are illustrative, not DeepSeek's architecture.",
+      "math": "M_{KV} = 2\\,L\\,n_{kv}\\,d_{head}\\,T\\,b \\qquad M_{latent} = L\\,d_{c}\\,T\\,b",
+      "python": "# KV-cache memory for one sequence: M = 2 * L * n_kv * d_head * T * b  (bytes)\n# Illustrative configs only, not any real model's published architecture.\ndef kv_gib(L, n_kv, d_head, T, b=2):\n    return 2 * L * n_kv * d_head * T * b / 2**30\n\ndef latent_gib(L, d_latent, T, b=2):\n    # latent-compressed cache (MLA-style): one shared vector of width d_latent per layer per token\n    return L * d_latent * T * b / 2**30\n\nL, d_head, T = 60, 128, 1_000_000\nfor name, n_kv in [(\"MHA, 64 KV heads\", 64), (\"GQA, 8 KV heads\", 8), (\"MQA, 1 KV head\", 1)]:\n    print(f\"{name:18s}: {kv_gib(L, n_kv, d_head, T):8.1f} GiB at 1M tokens (bf16)\")\nprint(f\"{'latent, d=576':18s}: {latent_gib(L, 576, T):8.1f} GiB at 1M tokens (bf16)\")\nhbm = 141  # GiB-class accelerator, illustrative\ngqa = kv_gib(L, 8, d_head, T)\nprint(f\"GQA cache alone needs {gqa/hbm:.2f} accelerators' worth of {hbm} GiB HBM\")\nprint(\"fp8 cache halves every figure:\", round(kv_gib(L, 8, d_head, T, b=1), 1), \"GiB for GQA\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints (Ainslie et al., 2023)",
+          "url": "https://arxiv.org/abs/2305.13245"
+        },
+        {
+          "title": "DeepSeek-V2: multi-head latent attention (DeepSeek-AI, 2024)",
+          "url": "https://arxiv.org/abs/2405.04434"
+        }
+      ]
+    },
+    {
+      "id": "heterogeneous-data-parallel-load-balance",
+      "gap": "dl-training",
+      "title": "Balance synchronous data-parallel training across mixed accelerators",
+      "item_ids": [
+        "deepseek-v4-1-flash-1214-computer-use-ascend-950dt-joint-training"
+      ],
+      "why_today": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia GPUs and Huawei Ascend 950DT chips, without giving the split.",
+      "explanation": "In synchronous data parallelism every step ends with a gradient all-reduce, so the step takes as long as the slowest worker. If devices differ in throughput and get equal micro-batches, the fast ones sit idle, and utilisation falls to roughly the mean throughput divided by the maximum. Giving each device a share of the global batch proportional to its throughput equalises compute time. Gradients must then be combined as a sample-weighted average (sum of local gradient sums divided by the global batch), or the update is biased towards the smaller shards. In practice this breaks down when the interconnect, not compute, is the bottleneck, when kernels differ numerically between vendors, or when throughput depends on sequence length, which calls for dynamic rebalancing rather than a fixed split. The throughputs in the snippet are illustrative.",
+      "math": "b_i = B\\,\\frac{\\tau_i}{\\sum_j c_j \\tau_j},\\qquad g = \\frac{1}{B}\\sum_i \\sum_{x \\in \\mathcal{B}_i} \\nabla \\ell(x)",
+      "python": "# Synchronous data parallelism on a mixed cluster: each step waits for the slowest worker.\n# Throughputs are illustrative (samples/s per device), not measured figures for any chip.\ndevices = {\"gpu\": (512, 1.00), \"npu\": (512, 0.70)}  # name: (count, relative throughput)\nglobal_batch = 8192\n\ndef step_time(shares):\n    # shares[name] = samples per device of that type; time = max over device types\n    return max(shares[n] / tp for n, (_, tp) in devices.items())\n\n# 1) naive: equal split per device\nn_total = sum(c for c, _ in devices.values())\nequal = {n: global_batch / n_total for n in devices}\n# 2) balanced: split proportional to throughput, so every device finishes together\ntotal_tp = sum(c * tp for c, tp in devices.values())\nbalanced = {n: global_batch * tp / total_tp for n, (_, tp) in devices.items()}\n\nfor label, s in [(\"equal split\", equal), (\"throughput-weighted\", balanced)]:\n    t = step_time(s)\n    util = sum(c * s[n] / tp for n, (c, tp) in devices.items()) / (n_total * t)\n    print(f\"{label:20s}: step {t:6.2f} units, {global_batch/t:7.1f} samples/unit, mean busy {util:.0%}\")\n# Gradients must be averaged weighted by local batch size, or uneven shards bias the update.\nprint(\"per-device batch (gpu, npu):\", {n: round(v, 1) for n, v in balanced.items()})\n",
+      "minutes": 12,
+      "refs": [
+        {
+          "title": "PyTorch Distributed: Experiences on Accelerating Data Parallel Training (Li et al., 2020)",
+          "url": "https://arxiv.org/abs/2006.15704"
+        }
+      ]
+    }
+  ]
+}
