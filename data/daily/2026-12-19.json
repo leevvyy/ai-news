@@ -1,0 +1,1448 @@
+{
+  "date": "2026-12-19",
+  "window": {
+    "start": "2026-12-18T21:48:00Z",
+    "end": "2026-12-19T21:48:00Z"
+  },
+  "tldr": [
+    "Anthropic says Claude will refuse outside users' LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) starting with its next Opus, while its own research models stay exempt; it also delayed its next major pretraining run by at least six weeks. Critics called it a moat, with HN threads above 1,000 points and a 'MIT + NO CLAUDE' license.",
+    "OpenAI says its models, working from documentation alone, wrote a Kimi-K3 attention kernel for Etched's Sohu chip that hit 97% of roofline in 28 hours. Anthropic shares rose ~12% to a record ~$155, closing above a $2T market value for the first time before Monday's Nasdaq-100 entry. The NYT says FAA officials want AI to direct high-altitude traffic; the FAA calls replacement claims 'categorically false'.",
+    "China: the Shanghai-based World AI Cooperation Organization formally began operating, with Wang Yi announcing six support measures, including help for members training sovereign models. DeepSeek's first 3FS paper reports a 97.6% average KV-cache hit rate for V4-Pro in production, served from ~100 PiB of SSD cache."
+  ],
+  "items": [
+    {
+      "id": "anthropic-blocks-pretraining-research-next-opus-internal-exempt",
+      "title": "Anthropic will block LLM pretraining research in Claude starting with its next Opus; its own labs are exempt",
+      "summary": "In a post by co-founder and Responsible Scaling Officer Sam McCandlish, Anthropic said that starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, architectures, optimizers and scaling, at all model sizes. It also said it has been limiting pretraining, architecture and kernel know-how through training changes since the Fable 5.2 launch. Blocked requests visibly fall back to an earlier Claude model in the apps, and API developers can opt in to that fallback. Most RL and kernel work is not blocked yet, though Anthropic expects to add more blocks, possibly on RL, and non-LLM ML work (finance, recommender and fraud models) is out of scope. Anthropic's internal research models have none of these limits. The company also said it has delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using new frontier models for capabilities research.",
+      "why_it_matters": "This is the first time a frontier lab has said it will deliberately withhold capability from paying customers in a whole field of research, AI R&D itself. Outside labs, academics and open-model builders who rely on Claude for ML work are directly affected, and the exemption for Anthropic's own models raises the question of whether this is a safety measure or a competitive moat.",
+      "key_numbers": [
+        "Blocks start with next Opus (no date)",
+        "≥6-week delay to next major pretraining run",
+        "14-day wait trialled before capabilities research",
+        "Fable 5.2 honesty Elo 1,137 vs 1,118 without training changes",
+        "60–90-day statutory waiting periods backed"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-19T01:45:19Z",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Expanding our safeguards on AI research"
+        },
+        {
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs"
+        },
+        {
+          "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
+          "outlet": "Interesting Engineering",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic limits Claude's LLM research capabilities over safety risks"
+        },
+        {
+          "url": "https://www.ibtimes.com/anthropic-blocks-llm-pretraining-research-next-opus-model-3811099",
+          "outlet": "IBTimes",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Announced Expanded Safeguards On Its Next Opus Model In Apparent Attempt To Slow Dangerous AI Development"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.8,
+      "novelty": 0.9,
+      "follow_up_of": null,
+      "confidence_note": "I read the Anthropic post in full; the page dates it Dec 18 (US time) and the feed timestamp is 01:45Z Dec 19. Coverage counts outlets seen in the harvest or in search (Reuters, Anadolu, Seeking Alpha, The Decoder, TechCrunch, Interconnects, Interesting Engineering, IBTimes, Arise). I saw no Reuters URL, so none is cited. The 'Opus 5.6' name used by some outlets is speculation and Anthropic has not used it.",
+      "score": {
+        "total": 80.3,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.9,
+          "credibility": 0.835,
+          "breadth": 0.777,
+          "momentum": 0.592
+        },
+        "coverage": 9,
+        "mentions": 5,
+        "baseline": 4.571,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "waico-enters-operation-wang-yi-six-measures-chen-jie-secretary-general",
+      "title": "World AI Cooperation Organization starts operating in Shanghai; Wang Yi announces six Chinese support measures",
+      "original_title": "世界人工智能合作组织进入实体化运行新阶段 / 王毅发布中方支持世界人工智能合作组织发展务实举措",
+      "summary": "At the first council plenary of the World AI Cooperation Organization (WAICO) in Shanghai on Dec 19, Foreign Minister Wang Yi declared the Shanghai-headquartered intergovernmental body formally operational. The meeting, attended by about 300 representatives of founding members and international organisations, adopted the council's rules of procedure plus secretariat and financial regulations, named Chen Jie as first secretary-general, and had Vice Foreign Minister Ma Zhaoxu as council chair. Wang announced six Chinese measures, among them: sharing AI strategy and regulatory experience, supporting members in deploying and training sovereign large models, financing and aid, priority AI training places for members, rolling out the 'Mazu' AI weather early-warning system in member states first, and helping members handle AI safety risks. He also called for safety guardrails to avoid 'unchecked development and competition' and for WAICO to work alongside UN-led AI governance.",
+      "why_it_matters": "Beijing now has a working, staffed multilateral AI body headquartered in Shanghai. It is offering members sovereign-model support and financing, a counterweight to US-led AI export and alliance programmes aimed at the Global South.",
+      "key_numbers": [
+        "6 Chinese support measures",
+        "~300 attendees",
+        "38 founding member states (as of Nov, per CNA/press)",
+        "Founded July 2026"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "World AI Cooperation Organization",
+        "Chinese Ministry of Foreign Affairs"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T09:11:30Z",
+      "sources": [
+        {
+          "url": "https://www.mfa.gov.cn/wjbxw_new/202612/t20261219_12082991.shtml",
+          "outlet": "中华人民共和国外交部",
+          "lang": "zh",
+          "tier": "primary",
+          "title": "外交部新闻（世界人工智能合作组织理事会首次全体会议）"
+        },
+        {
+          "url": "https://www.fmprc.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261219_12082967.shtml",
+          "outlet": "中华人民共和国外交部",
+          "lang": "zh",
+          "tier": "primary",
+          "title": "王毅出席世界人工智能合作组织理事会全体会议"
+        },
+        {
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
+          "outlet": "中国新闻网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "王毅发布中方支持世界人工智能合作组织发展务实举措"
+        },
+        {
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751645.shtml",
+          "outlet": "中国新闻网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "新华社快讯：世界人工智能合作组织进入实体化运行新阶段"
+        },
+        {
+          "url": "https://www.jiemian.com/article/15466730.html",
+          "outlet": "界面新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "王毅发布中方支持世界人工智能合作组织发展务实举措"
+        },
+        {
+          "url": "http://world.people.com.cn/n1/2026/1219/c1002-40854326.html",
+          "outlet": "人民网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "世界人工智能合作组织进入实体化运行新阶段"
+        },
+        {
+          "url": "https://www.cna.com.tw/news/acn/202612190177.aspx",
+          "outlet": "中央社",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中國倡議成立 世界人工智慧合作組織投入運作"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "China's Wang Warns Against Unchecked AI Development, Competition"
+        }
+      ],
+      "coverage": 14,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": "wang-yi-waico-council-plenary-shanghai-dec-19",
+      "confidence_note": "MFA pages could not be fetched (domain blocked). Details come from search snippets of chinanews, cls.cn, jiemian, xinouzhou, people.cn and CNA, which agree with each other. The six measures are paraphrased from the snippets; no counts of training places or financing amounts were found. The 38-member figure is from CNA and a reprint, not the MFA. The Bloomberg piece was seen only as a headline in the harvest. MFA's own speech text, '为我们共同的事业不懈努力', was seen only as a Google News link, so it is not cited.",
+      "score": {
+        "total": 68.6,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.912,
+          "breadth": 0.903,
+          "momentum": 0.583
+        },
+        "coverage": 14,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "nyt-faa-ai-high-altitude-control-by-exception-faa-denies",
+      "title": "NYT: FAA officials push for AI to direct high-altitude traffic with humans stepping in; FAA calls it false",
+      "summary": "The New York Times reported that FAA officials are privately pushing for AI to take over some air-traffic duties. Deputy air traffic chief Chris Wilbanks reportedly told staff last month that the agency wants AI to direct aircraft at high altitudes, with human supervisors intervening only in emergencies ('control by exception'). The effort under Administrator Bryan Bedford is described as early-stage with no timeline. The NYT also reports that two senior officials were moved after raising concerns about the pace of AI adoption. The FAA told AFP that any suggestion it plans to replace controllers with AI is 'categorically false'.",
+      "why_it_matters": "It would be the first US move toward autonomous control of live traffic, beyond the advisory SMART tool deployed nationwide on Nov 10. It comes amid controller shortages and Democratic objections to SMART, and is likely to draw congressional and union scrutiny.",
+      "key_numbers": [
+        "SMART tool deployed nationwide Nov 10",
+        "$875M, 12-year Air Space Intelligence contract (SMART)"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Federal Aviation Administration",
+        "Air Space Intelligence"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T03:21:01Z",
+      "sources": [
+        {
+          "url": "https://abc7chicago.com/post/faa-ai-news-federal-aviation-administration-officials-push-artificial-intelligence-take-air-traffic-control-duties/20178400/",
+          "outlet": "ABC7 Chicago",
+          "lang": "en",
+          "tier": "press",
+          "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/us-mulls-ai-role-in-air-traffic-control",
+          "outlet": "Free Malaysia Today (AFP)",
+          "lang": "en",
+          "tier": "press",
+          "title": "US mulls AI role in air traffic control"
+        },
+        {
+          "url": "https://www.mediaite.com/media/news/faa-is-reportedly-pushing-for-bigger-ai-role-in-air-traffic-control/",
+          "outlet": "Mediaite",
+          "lang": "en",
+          "tier": "press",
+          "title": "FAA Is Reportedly Pushing for Bigger AI Role in Air Traffic Control"
+        },
+        {
+          "url": "https://simpleflying.com/faa-pushes-more-ai-air-traffic-control-whistleblower-crash-risk/",
+          "outlet": "Simple Flying",
+          "lang": "en",
+          "tier": "trade",
+          "title": "FAA Quietly Pushes For More AI In Air Traffic Control As Whistleblower Warns Of Crash Risk"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.5,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "The NYT original was not seen; details come from syndicated/derivative coverage in search summaries. One summary says the NYT published Friday, Dec 18; the feed first saw it at 03:21Z Dec 19, which is used as published_at. The FAA 'categorically false' quote is from AFP via tag24/FMT summaries. The $875M SMART contract figure is from earlier NPR coverage, not this story.",
+      "score": {
+        "total": 64.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.7,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "openai-models-write-etched-sohu-kernel-97pct-roofline-28h",
+      "title": "OpenAI says its models wrote a Kimi-K3 kernel for Etched's Sohu chip at 97% of roofline in 28 hours",
+      "summary": "OpenAI described a collaboration in which its models, working only from documentation, wrote a Kimi-K3 Gated MLA attention kernel for Etched's transformer-specific Sohu inference chip, an architecture not in their training data. The kernel reached 97% of the chip's estimated roofline in 28 hours, with output matching the reference at cosine similarity above 0.999. Starting from Kimi-K3 code already tuned by engineers and agents, the models added 14.2% prefill throughput per chip in about 30 hours, and coverage also reports DeepSeek-V3.1 decode gains. OpenAI said it will keep working with Etched as the first-generation system scales into mass production.",
+      "why_it_matters": "Writing kernels is a key bottleneck for new AI chips. If models can bring up software for unfamiliar hardware in days, that weakens Nvidia's CUDA software moat and shortens time-to-market for chip challengers. It is also exactly the kind of AI-for-AI-R&D work Anthropic restricted the same night.",
+      "key_numbers": [
+        "97% of estimated roofline",
+        "28 hours",
+        "+14.2% Kimi-K3 prefill per chip in ~30 h",
+        "cosine similarity >0.999"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Etched"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-18T22:28:49Z",
+      "sources": [
+        {
+          "url": "https://openai.com/index/faster-inference-with-etched/",
+          "outlet": "OpenAI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "From better models to faster inference with Etched"
+        },
+        {
+          "url": "https://fourweekmba.com/ai-openai-says-its-ai-wrote-an-etched-chip-kernel-in-28-hours/",
+          "outlet": "FourWeekMBA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Says Its AI Wrote an Etched Chip Kernel in 28 Hours"
+        },
+        {
+          "url": "https://www.startuphub.ai/ai-news/ai-research/2026/openai-s-models-wrote-a-chip-kernel-in-28-hours",
+          "outlet": "StartupHub.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's models wrote a chip kernel in 28 hours"
+        },
+        {
+          "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+          "outlet": "Interesting Engineering",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI models get unfamiliar chips to 97% of peak speed in 28 hours"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.6,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "openai.com could not be fetched; the figures come from search summaries of the OpenAI post and trade write-ups (AlphaSignal, dev.to, FourWeekMBA, StartupHub, Sulat, Kantan). All are OpenAI's own numbers and I saw no independent check. OpenAI did not say which model did the work. Some secondary reports put DeepSeek-V3.1 decode 'up to 116% faster at concurrency 256' and KDA decode +21.25%; I left these out of key_numbers because I saw them only in one secondary summary. A KuCoin flash item linking a $50B Etched valuation conflicts with other reports and is not used.",
+      "score": {
+        "total": 63.7,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.7,
+          "credibility": 0.775,
+          "breadth": 0.632,
+          "momentum": 0.373
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 3.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "anthropic-closes-above-2-trillion-market-cap-12pct-155",
+      "title": "Anthropic jumps about 12% to a record $155.07, closing above a $2 trillion market value for the first time",
+      "summary": "Anthropic (ANT) shares rose about 12% on Friday, Dec 18, to a record close of about $155.07, taking its market value to roughly $2.07 trillion from about $1.84 trillion the day before. It is reported as only the eighth US company ever to end a trading day above $2 trillion. The close came on the last session before Anthropic joins the Nasdaq-100 on Monday, Dec 21, with JPMorgan estimating about $18.7–19B of index-fund buying.",
+      "why_it_matters": "A $2T close puts Anthropic above Meta and TSMC by market value and close behind SpaceX. Index-inclusion demand is doing much of the work, so Monday's rebalance and the Jan 5 lock-up release are the next tests of the price.",
+      "key_numbers": [
+        "~+12% (one report: +12.78%)",
+        "$155.07 record close",
+        "~$2.07T market cap",
+        "$1.84T prior day",
+        "~$18.7–19B estimated Nasdaq-100 index buying",
+        "$83 IPO price (Nov 19)"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Nasdaq",
+        "JPMorgan"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-18T21:24:03Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time"
+        },
+        {
+          "url": "https://qz.com/anthropic-stock-2-trillion-market-cap-121826",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic stock soars, closing above $2 trillion market cap"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic jumps 12%, closes above $2 trillion for first time"
+        },
+        {
+          "url": "https://www.businesstoday.in/markets/story/anthropic-tops-2-trillion-valuation-ahead-of-nasdaq-100-debut-overtakes-meta-tsmc-574486-2026-12-19",
+          "outlet": "Business Today",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic tops $2 trillion valuation ahead of Nasdaq 100 debut; overtakes Meta, TSMC"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.6,
+      "novelty": 0.4,
+      "follow_up_of": "anthropic-stock-record-high-nasdaq-100-index-buying-18-7b",
+      "confidence_note": "CNBC could not be fetched; the headline comes from the feed. The $155.07 close and $2.07T/$1.84T figures come from secondary summaries in search results; one report gives +12.78% and about $2.1T. The 'eighth company' claim was seen only in a summary. Published 21:24Z Dec 18, within the 6h allowance before the window.",
+      "score": {
+        "total": 61.1,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.592
+        },
+        "coverage": 6,
+        "mentions": 5,
+        "baseline": 4.571,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "deepseek-3fs-vnext-system-paper-1-eib-kv-cache-97-6pct-hit-rate",
+      "title": "DeepSeek open-sources 3FS 'vnext' with first system paper: ~1 EiB stored, V4-Pro KV-cache hit rate averages 97.6%",
+      "original_title": "DeepSeek更新自研分布式文件系统3FS，首次公开系统论文 / 最高 97.6%：DeepSeek 披露 V4 系列 AI 大模型 KV 缓存平均命中率",
+      "summary": "DeepSeek made a 'vnext' branch of its open-source Fire-Flyer File System (3FS) the default on GitHub under an MIT licence. It also published the system's first paper, which reports runs to 15 pages. The paper says DeepSeek's training and inference clusters store about 1 EiB across several 3FS deployments, with about 100 PiB on a dedicated 300-node instance used for inference KV cache. Over a production week, the KV-cache hit rate averaged 97.6% for DeepSeek-V4-Pro (never below 96.3%) and 95.0% for V4-Flash (never below 92.0%). The cache reads at 6.3 TiB/s on average and 10.8 TiB/s at peak, with a 14.7 ms median latency to read a request's full KV cache. The vnext branch adds erasure coding (10+2 in production, per one report) and a dedicated KVCache client.",
+      "why_it_matters": "These are rare production numbers on why DeepSeek can price cache-hit tokens so low. Near-total prefix reuse served from SSDs turns long-context agent traffic into a storage problem rather than a GPU problem, and rival Chinese clouds and inference vendors can copy the open design.",
+      "key_numbers": [
+        "~1 EiB total 3FS storage",
+        "100 PiB KV cache on 300 nodes",
+        "97.6% avg KV hit rate (V4-Pro, weekly)",
+        "95.0% avg (V4-Flash)",
+        "6.3 TiB/s avg, 10.8 TiB/s peak read",
+        "14.7 ms median full-KV read latency"
+      ],
+      "topic": "research",
+      "region": "cn",
+      "entities": [
+        "DeepSeek"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T06:49:39Z",
+      "sources": [
+        {
+          "url": "https://github.com/deepseek-ai/3FS",
+          "outlet": "DeepSeek (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "deepseek-ai/3FS: A high-performance distributed file system designed to address the challenges of AI training and inference workloads"
+        },
+        {
+          "url": "https://news.17173.com/content/12192026/153152975.shtml",
+          "outlet": "17173",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文"
+        },
+        {
+          "url": "https://k.sina.cn/article_1826017320_6cd6d028040020ooe.html",
+          "outlet": "新浪新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "DeepSeek披露V4大模型KV缓存最高命中率97.6%"
+        },
+        {
+          "url": "https://post.smzdm.com/p/az8z9o0o/",
+          "outlet": "什么值得买",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "97.6% 命中率是 DeepSeek 生产周均，不是峰值"
+        },
+        {
+          "url": "https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper",
+          "outlet": "Pandaily",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/technology/78110",
+          "outlet": "TokenPost",
+          "lang": "en",
+          "tier": "trade",
+          "title": "DeepSeek Opens 3FS Design as Its Clusters Store About 1 EiB"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The GitHub repo could not be fetched (GitHub API access is blocked for this repo in the sandbox), so no arXiv ID or exact commit time was confirmed, and the figures come from consistent secondary coverage of the paper. One outlet (geekiki) dates the GitHub update to Dec 18, which may be just before the window. published_at is the first Chinese report in the harvest (Sohu/ifeng). This one item covers both harvest headlines (3FS paper and the 97.6% figure), which come from the same paper.",
+      "score": {
+        "total": 60.2,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.835,
+          "breadth": 0.736,
+          "momentum": 0.295
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 1.857,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "taiwan-moea-probe-10-firms-us-entity-list-chip-diversion",
+      "title": "Taiwan to investigate the 10 Taiwanese firms named on the new US Entity List over AI chip diversion",
+      "summary": "Taiwan's economy ministry said on Dec 19 that it will investigate and visit the Taiwanese companies on the US Commerce Department's latest Entity List update of 47 entities. That update targeted AI-chip diversion and included Megaspeed's Indonesian unit. Reports say 10 Taiwanese companies and two Taiwanese individuals are listed. The ministry will check their export data for breaches of Taiwan's trade rules, and it said some of those listed have already been indicted by Taiwanese prosecutors in related cases.",
+      "why_it_matters": "Taipei is acting directly on US chip-diversion listings, which raises compliance risk for Taiwanese server and component middlemen in the Nvidia supply chain. It fits Washington's push for allied enforcement on chip smuggling.",
+      "key_numbers": [
+        "47 entities added to US Entity List",
+        "10 Taiwanese companies, 2 individuals listed"
+      ],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "Taiwan Ministry of Economic Affairs",
+        "US Department of Commerce",
+        "Megaspeed"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T08:44:06Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion"
+        },
+        {
+          "url": "https://whtc.com/2026/12/19/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/",
+          "outlet": "WHTC (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Taiwan to investigate companies named in new US tech blacklist"
+        },
+        {
+          "url": "https://www.arabnews.com/world/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-3017073",
+          "outlet": "Arab News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Taiwan to investigate companies named in new US tech blacklist"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": "bis-entity-list-47-entities-megaspeed-indonesia",
+      "confidence_note": "Only the Bloomberg headline (from the feed) and search summaries were seen. The '10 Taiwanese companies, 2 individuals' count comes from mlq.ai and BigGo summaries, not Reuters text. The listed firms are not named.",
+      "score": {
+        "total": 55.5,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "anthropic-research-blocks-backlash-mitnc-license-sweeney",
+      "title": "Researchers push back on Anthropic's research blocks; 'MIT + NO CLAUDE' license and HN threads top 1,000 points",
+      "summary": "Within hours of Anthropic's post, critics called the research blocks a double standard because Anthropic's internal models are exempt. TechCrunch asked whether the limits are for safety or to 'kneecap' competitors, and quoted Epic CEO Tim Sweeney comparing the move to Apple degrading products to hurt rivals. An Anthropic spokesperson told TechCrunch it does not 'degrade answers about AI research at serving time.' Nathan Lambert's Interconnects argued that the guardrails against open science will increase AI risk. A GitHub group, 'the-shop', published MITNC-1.0, a source-available MIT variant that grants rights to everyone except Anthropic, its crawlers and its training and eval pipelines, and reserves EU text-and-data-mining rights.",
+      "why_it_matters": "The backlash is coming from the researchers and open-source developers whose code and papers feed model training. Licenses that exclude a single lab, if adopted, would test how far opt-outs reach and could push ML-heavy users toward OpenAI, Google or open models.",
+      "key_numbers": [
+        "HN 1,387 pts ('greatest threats to scientific freedom')",
+        "HN 1,201 pts for MITNC-1.0 license",
+        "HN 693 pts / 729 comments on Anthropic post"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Epic Games",
+        "Interconnects"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T14:06:24Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?"
+        },
+        {
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "outlet": "Interconnects",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic's guardrails against open science will rapidly increase AI risk"
+        },
+        {
+          "url": "https://github.com/the-shop/mitnc",
+          "outlet": "GitHub (the-shop)",
+          "lang": "en",
+          "tier": "social",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)"
+        },
+        {
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "outlet": "X",
+          "lang": "en",
+          "tier": "social",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "published_at is the first reaction post in the harvest (the X post on HN). The TechCrunch and Interconnects pages could not be fetched: the Sweeney comparison and the spokesperson quote come from search-result summaries of the TechCrunch article, and the Interconnects argument is from its headline only. MITNC details are from the repo README; I did not see the full LICENSE text. Merge this into the main Anthropic item if the editor prefers a single story.",
+      "score": {
+        "total": 55.3,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.629,
+          "breadth": 0.487,
+          "momentum": 0.592
+        },
+        "coverage": 4,
+        "mentions": 5,
+        "baseline": 4.571,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "meta-muse-glimmer-1-5-30b-open-weight-1m-context-video",
+      "title": "Meta releases Muse Glimmer 1.5, a 30B Apache-2.0 open-weight model with 1M-token context and video input",
+      "summary": "Meta released Muse Glimmer 1.5, an update to its August 30B dense open-weight model for local agents and coding, under Apache 2.0, with weights on Hugging Face in the meta-models collection. Version 1.5 keeps the same size (29.6B including the vision encoder) and adds video input and a context window above 1M tokens. Meta lists INT4 and NVFP4 builds at about 22 GiB at full context, aimed at 24–32 GB consumer GPUs and Macs, plus an open-source muse-inference runtime and an ExecuTorch build. Artificial Analysis calls it the highest-scoring open-weights model under 40B parameters, at 31 on its Intelligence Index v5.1.",
+      "why_it_matters": "It is a stronger US-made Apache-licensed model that runs on one GPU, in a small-model tier that Qwen and other Chinese open models dominate, and it lands the same week Mistral pitched price parity with Chinese open models.",
+      "key_numbers": [
+        "30B dense (29.6B incl. vision)",
+        "1M+ token context",
+        "AA Intelligence Index v5.1: 31",
+        "~22 GiB INT4/NVFP4 at full context",
+        "Apache 2.0"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "Meta",
+        "Hugging Face"
+      ],
+      "tickers": [
+        "META"
+      ],
+      "published_at": "2026-12-18T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://huggingface.co/collections/meta-models/muse-glimmer-15",
+          "outlet": "Meta (Hugging Face)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Muse Glimmer 1.5 - a meta-models Collection"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+          "outlet": "Artificial Analysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters"
+        },
+        {
+          "url": "https://pasqualepillitteri.it/en/news/44105/meta-muse-glimmer-1-5-30b-open-weight-1m-context",
+          "outlet": "Pasquale Pillitteri",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Meta launches Muse Glimmer 1.5, a 30B open-weight model with 1M context"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Several outlets give the release date as Dec 18, 2026, but none gives a time. 18:00Z is my estimate and could fall before the window opens; an HN thread on it was referenced Dec 19. Hugging Face and Artificial Analysis pages could not be fetched, so the details come from search snippets of the HF collection and model cards, Artificial Analysis, TestingCatalog, CASRAI, Daily AI Brief and explainx. Artificial Analysis scored 1.5 at 31 on v5.1 (34 on v5.0.2). Sources disagree on whether Meta serves it on its own API at launch. A reported 'DeepSWE 74.1' appears only in an explainx headline and is not used. This was not in recent.txt.",
+      "score": {
+        "total": 54.9,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.775,
+          "breadth": 0.632,
+          "momentum": 0.442
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "npr-former-employees-openai-anthropic-winning-over-safety-declarations",
+      "title": "NPR: former OpenAI and Anthropic staff say in sworn filings that leaders put winning over safety",
+      "summary": "NPR detailed sworn declarations from former OpenAI and Anthropic safety staff filed as exhibits in the four-state attorneys general suit (Rhode Island v. OpenAI Foundation, D.R.I. 1:26-cv-00944). Former Anthropic safeguards lead Mrinank Sharma says Anthropic loosened its ASL-3 security requirements via RSP v2.2 on May 14, 2025, eight days before Claude Opus 4 launched, and describes a determination made on 'vibes'. Former OpenAI researchers, including Tomek Korbak and Jasmine Wang, say launch teams approved their own safety cases, that staff were asked to frame model failures positively, and that a planned METR red-team exercise was cancelled the day before it started. Anthropic told NPR it disagrees and that 'safety is central'; OpenAI did not respond.",
+      "why_it_matters": "The declarations give the states first-hand evidence for their claim that labs' voluntary safety frameworks bend under competition. That strengthens the case for binding rules while Anthropic is newly public.",
+      "key_numbers": [
+        "4 states suing",
+        "ASL-3 rules revised 8 days before Opus 4 launch",
+        "Case 1:26-cv-00944 (D.R.I.)"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "METR"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-19T10:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "outlet": "NPR",
+          "lang": "en",
+          "tier": "press",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+        },
+        {
+          "url": "https://gizmodo.com/openai-and-anthropic-employees-are-reportedly-clashing-with-company-leaders-over-ai-safety-2000844953",
+          "outlet": "Gizmodo",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI and Anthropic employees are reportedly clashing with company leaders over AI safety"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": "four-states-sue-frontier-ai-labs-ultrahazardous-injunction-rhode-island",
+      "confidence_note": "NPR could not be fetched; details come from search summaries of NPR, KPCW/KUNC syndication and TechCrunch. TechCrunch first reported the declarations on Dec 16, so this may overlap the existing lawsuit item; NPR adds Anthropic's response and more detail. The claims are sworn but untested in court. Sources disagree on Sharma's tenure dates.",
+      "score": {
+        "total": 54.2,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.373
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 3.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "tencent-workbuddy-adds-alibaba-qwen4-max-built-in-model",
+      "title": "Tencent's WorkBuddy office agent adds Alibaba's Qwen4-Max as a built-in model, subscribers first",
+      "original_title": "腾讯 WorkBuddy 内置模型接入阿里 Qwen4-Max，订阅用户优先调用",
+      "summary": "Tencent's office agent WorkBuddy said on Dec 19 that it has added Alibaba's flagship Qwen4-Max (about 2.4T parameters, native vision, 1M-token context) as a built-in model. Tencent says resources are tight, so paying subscribers get it first and it will open to all users as capacity allows. The interface shows a 0.53x consumption multiplier for the model. WorkBuddy already offers DeepSeek-V4.1-Flash, MiniMax-M4, GLM-5.4, GLM-5.3 and Kimi-K3.1-Pro.",
+      "why_it_matters": "A Tencent product shipping its rival's flagship shows China's agent apps becoming model-agnostic marketplaces. It is also a distribution win for Alibaba's MaaS business, and the 'resources tight' wording points to continued compute scarcity.",
+      "key_numbers": [
+        "Qwen4-Max ~2.4T params",
+        "1M-token context",
+        "0.53x consumption multiplier"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "Tencent",
+        "Alibaba"
+      ],
+      "tickers": [
+        "0700.HK",
+        "9988.HK"
+      ],
+      "published_at": "2026-12-19T02:00:00Z",
+      "sources": [
+        {
+          "url": "https://36kr.com/newsflashes/4118772085903360",
+          "outlet": "36氪",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯WorkBuddy内置模型已接入Qwen4-Max"
+        },
+        {
+          "url": "https://www.ai-club.cn/news-article/85626",
+          "outlet": "AI Club",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放"
+        },
+        {
+          "url": "https://k.sina.cn/article_5953189932_162d6782c067056igg.html",
+          "outlet": "新浪新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯WorkBuddy内置模型已接入Qwen4-Max"
+        },
+        {
+          "url": "https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model",
+          "outlet": "Pandaily",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "published_at is an estimate. IT之家, as quoted in snippets, says Tencent announced it 'today (19th)', but the 36氪 flash may be timestamped the evening of Dec 18 China time, so it may fall just before the window. No Tencent primary post was found. Details come from search snippets.",
+      "score": {
+        "total": 52.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.541
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "wyoming-land-board-approves-google-tallgrass-cheyenne-data-center-leases",
+      "title": "Wyoming approves 70-year state-land leases for Google and Tallgrass Cheyenne data centre after Google triples its offer",
+      "summary": "Wyoming's State Board of Land Commissioners voted 4–1 at a special meeting on Friday, Dec 18, to lease about 1,700 acres of state trust land south of Cheyenne. About 1,250 acres go to Tallgrass and about 440 acres to Google subsidiary Jupiter Star Holdings, for a data-centre campus. The vote reversed a Dec 3 deferral after the upfront payment was roughly tripled to about $6.6M and the per-acre value raised from $27,000 to $32,000. The leases run up to 70 years and could bring the state more than $1B, and the land will be closed to public access. It is the first state trust land leased for a data centre in Wyoming.",
+      "why_it_matters": "It clears a land hurdle for Google's ~$17B campus, put at 2.7 GW by some outlets and 2 GW by others. It also sets a template, and a price, for siting AI campuses on public land.",
+      "key_numbers": [
+        "4–1 vote",
+        "~1,700 acres",
+        "~$6.6M upfront (tripled)",
+        "$32,000/acre (from $27,000)",
+        ">$1B to state over 70 years",
+        "~$17B campus"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Google",
+        "Tallgrass Energy",
+        "Wyoming Board of Land Commissioners"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-18T20:00:00Z",
+      "sources": [
+        {
+          "url": "https://cowboystatedaily.com/2026/12/18/google-triples-offer-and-state-land-board-oks-70-year-lease-on-state-trust-land/",
+          "outlet": "Cowboy State Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Google Triples Offer, State Land Board OKs 70-Year Lease For Cheyenne Data Center"
+        },
+        {
+          "url": "https://wyomingpublicmedia.org/natural-resources-energy/2026-12-18/wyoming-approves-first-data-center-complex-on-state-land-near-cheyenne",
+          "outlet": "Wyoming Public Media",
+          "lang": "en",
+          "tier": "press",
+          "title": "Wyoming approves first data center complex on state land near Cheyenne"
+        },
+        {
+          "url": "https://county17.com/2026/12/18/wyoming-approves-state-land-leases-for-google-and-tallgrass-data-center-campus-closing-1700-acres-to-public/",
+          "outlet": "County 17",
+          "lang": "en",
+          "tier": "press",
+          "title": "Wyoming approves state land leases for Google and Tallgrass data center campus, closing 1,700 acres to public"
+        },
+        {
+          "url": "https://capcity.news/government/2026/12/18/wyoming-approves-state-land-leases-for-google-and-tallgrass-data-center-campus-closing-1700-acres-to-public/",
+          "outlet": "Cap City News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Wyoming approves state land leases for Google and Tallgrass data center campus, closing 1,700 acres to public"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "published_at is estimated: the board met Dec 18, and the exact article time was not seen; it may fall slightly before the 6h allowance. The $32,000/acre and 4–1 figures come from lower-tier aggregators (World Today News, Memesita) in search summaries. The '$6.6M tripled' payment is attributed to Tallgrass's lease in one summary. Capacity is 2.7 GW per Cowboy State Daily and 2 GW per County 17/Cap City.",
+      "score": {
+        "total": 51.0,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.283
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 2.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "beijing-humanoid-robot-center-symbiosis-plan-3b-yuan-tianyi-3",
+      "title": "Beijing Humanoid Robot Innovation Center pledges ¥3B in ecosystem resources and shows Tianyi 3.0 wheeled humanoid",
+      "original_title": "北京人形机器人创新中心推出共生计划 五年拟投入30亿生态资源",
+      "summary": "At its Dec 19 global ecosystem-partner and brand-refresh event in Beijing, the Beijing Humanoid Robot Innovation Center launched a 'Symbiosis Plan' (共生计划). It commits ¥3B of ecosystem resources across industry, academia, developers and standards. The plan includes 1,000 robot bodies for academic co-development, 100,000 GPU-hours of compute support, scenario bounties and ¥100M-level flagship-project support. The center also showed Tianyi 3.0 (天轶3.0), its newest wheeled humanoid, and opened global recruitment for a 2027 Beijing humanoid marathon team. CEO/GM Xiong Youjun said embodied AI has reached industry consensus but is still early, citing fragmented tech stacks, missing standards and thin openness.",
+      "why_it_matters": "China's state-backed humanoid hub is moving from building robots to subsidising an ecosystem around its platform. That matters for standards, which MIIT just targeted with a guide, and for which domestic stack developers build on.",
+      "key_numbers": [
+        "¥3B ecosystem resources",
+        "1,000 robot bodies for academia",
+        "100,000 GPU-hours compute support"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Beijing Humanoid Robot Innovation Center"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T06:00:00Z",
+      "sources": [
+        {
+          "url": "http://stock.10jqka.com.cn/20261219/c683064867.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "北京人形机器人创新中心推出共生计划 五年拟投入30亿生态资源"
+        },
+        {
+          "url": "https://www.nbd.com.cn/articles/2026-12-19/4682378.html",
+          "outlet": "每日经济新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "北京人形机器人创新中心熊友军：具身行业共识已成，整体仍处起步期"
+        },
+        {
+          "url": "https://www.163.com/tech/article/LEGQTO0M00098IEO.html",
+          "outlet": "网易科技",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "北京人形发布「共生计划」，30亿资源扶持全圈层生态"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8yzOEqFLWGN",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "北京人形发布最新款轮式人形机器人天轶3.0"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The period is reported inconsistently: most outlets say five years, but 网易科技 says two years. The title therefore omits the period. published_at is estimated from Sina's 14:00 CST hourly digest. No specs for Tianyi 3.0 were found. Seen in search snippets only.",
+      "score": {
+        "total": 50.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "pax-1-judge-pauses-construction-cumberland-county-data-center",
+      "title": "Judge pauses construction of the $15B PAX-1 data centre in Pennsylvania pending a zoning appeal",
+      "summary": "Cumberland County Judge Matthew P. Smith ordered a pause on further construction and official action on the PAX-1 data centre campus in Middlesex Township until he rules on residents' appeal. The appeal comes from five sets of property owners who argue the site was spot-zoned. Township supervisors cannot consider the project's plans further meanwhile. Smith had earlier denied a stay, but reasoned that it is cheaper to pause now than to tear down buildings if the appellants win.",
+      "why_it_matters": "A court reversing course and halting a hyperscale site already under construction gives local opponents nationally a stronger tool than zoning votes alone. It adds schedule risk for AI capacity in the PJM region.",
+      "key_numbers": [
+        "~$15B, ~700-acre project (earlier reports)",
+        "16 buildings proposed",
+        "5 sets of property owners appealing"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "PAX-1",
+        "Pennsylvania Data Center Partners",
+        "Middlesex Township"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T14:31:53Z",
+      "sources": [
+        {
+          "url": "https://www.witf.org/2026/12/19/judge-pauses-construction-of-controversial-pax-1-data-center/",
+          "outlet": "WITF",
+          "lang": "en",
+          "tier": "press",
+          "title": "Judge orders pause to construction of Cumberland County data center"
+        },
+        {
+          "url": "https://local21news.com/news/politics-pa/judge-grants-pause-on-further-construction-of-controversial-data-center-project-pax-1-cumberland-county-middlesex-township-pa-pennsylvania-court-case-lawsuit-ai-data-center",
+          "outlet": "WHP CBS 21",
+          "lang": "en",
+          "tier": "press",
+          "title": "Judge grants pause on further construction of controversial data center project"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Seen only via search summaries. WITF says the order came 'Friday afternoon' (Dec 18), and the article is dated Dec 19. The $15B/700-acre figures and the 'Carlisle Development Partners' developer name come from earlier coverage; the Dec 19 summary names the developer as Pennsylvania Data Center Partners. Which hyperscaler is the tenant was not seen.",
+      "score": {
+        "total": 50.2,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.698,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "us-chip-stocks-dec18-micron-6pct-nvidia-2-5pct-sox-flat",
+      "title": "US chip stocks Dec 18: Micron falls ~6% despite record guidance; Nvidia +2.5%; chip index about flat",
+      "summary": "On Friday, Dec 18, US stocks rose for a third day: Nasdaq +1.92% to 24,888.18 and S&P 500 +1.46% to 7,301.33, per Reuters closing figures. Chips lagged. Micron fell about 6.2% to $806.37 after its record quarter and $68B guidance, as it flagged export-control, China and data-centre regulation headwinds. Reuters said that pulled the Philadelphia semiconductor index down about 0.2%. Nvidia erased early losses to close up about 2.5% at about $141.22, with AMD about +1.1% and Broadcom about +0.5%.",
+      "why_it_matters": "The selloff shows that even record memory results can't lift the stock once China and export-control risk appears in guidance. It follows the ~8% chip-index surge on Dec 17, and the Nasdaq gained 5.5% on the week.",
+      "key_numbers": [
+        "MU −6.2% to $806.37",
+        "NVDA ~+2.5% to ~$141.22",
+        "SOX ~−0.2% (Reuters)",
+        "Nasdaq +1.92% to 24,888.18",
+        "S&P 500 +1.46% to 7,301.33",
+        "Nasdaq +5.51% on the week"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Micron",
+        "Nvidia",
+        "AMD",
+        "Broadcom"
+      ],
+      "tickers": [
+        "MU"
+      ],
+      "published_at": "2026-12-18T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://kfgo.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
+          "outlet": "KFGO (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Equities climb in broad rally but Micron warning weighs on semis"
+        },
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026",
+          "outlet": "Stock Titan",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Stock Market Today, December 18, 2026: Stocks Close Higher Despite Memory Chip Losses"
+        },
+        {
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+          "outlet": "The Company Chronicle",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "No article could be fetched; all figures come from search summaries. Index levels and Micron's −6.2%/$806.37 agree across several sources, though Micron's drop also appears as 6.3% and 6.7%. Nvidia's +2.5%/$141.22 comes from two secondary recaps; Reuters said only 'last up 1%' intraday, and one direct search found no confirmation of $141.22. The SOX close conflicts between sources (Reuters −0.2%, Yahoo +0.14%, Nasdaq page −1.45%), so use 'about flat'. AMD and Broadcom moves are from an Investing.com snapshot. The timestamp is the market close, estimated.",
+      "score": {
+        "total": 49.1,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.416
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "anthropic-rattle-verified-parser-three-grammar-bugs",
+      "title": "Developer finds three bugs in Anthropic's formally verified Rattle parser; the flaws are in the grammar spec, not the proof",
+      "summary": "A day after Anthropic open-sourced Rattle, consultant Modestas Valauskas (modulovalue) published three bugs in its verified parser. The proof holds because the parser matches its executable grammar, but the grammar itself contains the mistakes. The examples involve a hint before a char literal, a supertrait named `spec`, and a `for` clause after a list of bounds. Coverage says all three cause valid-looking code to be rejected (a completeness gap) rather than invalid code to be accepted, and none touches the proof checker. Other users filed similar parser and lexer issues on Dec 19 (#245, #246, #253, #254).",
+      "why_it_matters": "It is a concrete reminder that 'verified' only means a program matches its spec. For AI-generated, proof-carrying code, the bottleneck moves to writing correct specifications.",
+      "key_numbers": [
+        "3 grammar bugs",
+        "HN 549 points",
+        "4+ parser/lexer issues filed Dec 19"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Rattle"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "outlet": "modulovalue",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Three bugs in Anthropic's verified Rattle parser"
+        },
+        {
+          "url": "https://github.com/anthropics/rattle/issues",
+          "outlet": "GitHub (anthropics/rattle)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "anthropics/rattle issues"
+        },
+        {
+          "url": "https://technewsreel.com/software-and-development/verified-but-flawed-syntax-bugs-found-in-anthropic-s-rattle-parser",
+          "outlet": "TechNewsReel",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Verified but Flawed: Syntax Bugs Found in Anthropic's Rattle Parser"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": "anthropic-rattle-verified-rust-like-language-research-preview",
+      "confidence_note": "The blog post could not be fetched; bug details come from search summaries, which partly conflict: one says Rattle accepts hints and drops them, others say valid code is rejected. The summary keeps to the consensus that this is a grammar/spec issue and not a soundness failure. published_at is an estimate because the harvest gives no time for the HN post. I saw the GitHub issues page directly: issues #245, #246, #253 and #254 were opened Dec 19 by other users, not by the blog author, and no maintainer reply was visible. Low priority.",
+      "score": {
+        "total": 47.2,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.775,
+          "breadth": 0.487,
+          "momentum": 0.592
+        },
+        "coverage": 4,
+        "mentions": 5,
+        "baseline": 4.571,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "moonshot-kimi-k3-2-flash-leak-early-testers-1m-context",
+      "title": "Moonshot's first Flash-tier model, 'Kimi K3.2 Flash', reportedly in early testing with 1M context; unconfirmed",
+      "original_title": "月之暗面首款Flash级模型：Kimi K3.2 Flash曝光",
+      "summary": "An X user (@lyraxana) posted that 'Kimi K3.2 Flash' has been deployed to early testers. The post says it is Moonshot AI's first Flash-tier model and keeps the full 1M-token context (screenshots reportedly show 1,048,576) along with vision, video and reasoning. IT之家, 凤凰网科技 and others picked up the claim on Dec 19. The same account said Kimi K3.2 hit its final internal checkpoint and could ship this month. Moonshot has not confirmed anything, and no price has leaked. LatePost reported on Dec 10 that the company's first Flash model is coming soon and can run inference on Chinese chips.",
+      "why_it_matters": "A cheap, long-context Kimi Flash that runs on domestic chips would go straight at DeepSeek V4.1-Flash on price. That would intensify the low-end price war in China's API market.",
+      "key_numbers": [
+        "1M-token context (1,048,576, per screenshots)"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Moonshot AI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T09:37:54Z",
+      "sources": [
+        {
+          "url": "https://x.com/lyraxana/status/2133894221237191048",
+          "outlet": "X (@lyraxana)",
+          "lang": "en",
+          "tier": "social",
+          "title": "Kimi K3.2 Flash has been deployed and is currently being tested by early testers."
+        },
+        {
+          "url": "https://post.smzdm.com/p/axk68kkd",
+          "outlet": "什么值得买",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "Kimi K3.2 Flash曝已部署：源头仅一名X博主，官方未确认"
+        },
+        {
+          "url": "https://panews.io/articles/01a28dcc-00de-74b2-8117-8cc2737fe0da",
+          "outlet": "PANews",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Moonshot's First Flash-Class Model Kimi K3.2 Flash Revealed, Retains 1M Context"
+        },
+        {
+          "url": "https://agihunt.info/en/p/1a2892908105ee1628dbbfcd237",
+          "outlet": "AGI Hunt",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Kimi K3.2 Flash in early testing, keeping 1M…"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Unconfirmed leak. Every report traces to one X account, and Moonshot has not commented. published_at is the first Chinese media report in the harvest (IT之家/凤凰网 cluster, Dec 19 09:37Z); the originating X post is earlier, Dec 18 11:56Z (decoded from its status ID). The IT之家 article URL was not found (only a Google News link), so it is not cited.",
+      "score": {
+        "total": 43.7,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.578,
+          "breadth": 0.632,
+          "momentum": 0.416
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.857,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "chonk-cpp-mistral-5-nano-95b-rtx-3090-108-toks",
+      "title": "chonk.cpp runs Mistral 5 Nano (95B MoE) at ~108 tok/s on one RTX 3090 by caching experts in VRAM",
+      "summary": "chonk.cpp, a set of CUDA extensions for llama.cpp shown on Show HN, runs sparse MoE models whose weights exceed GPU memory. It caches frequently used experts in VRAM, overlaps PCIe expert transfers with compute, and uses MTP-2 speculative decoding. On Mistral's NemoChonk-Nano-95B-A7B (Mistral 5 Nano) at Q8_0-MXFP4 (49.7 GiB), the author reports 108.2 tok/s decode on 4K prompts on a 24 GB RTX 3090, and 2.45x stock llama.cpp on the same host with v1.1 (91.3 vs 37.2 tok/s). The author puts perplexity within 0.17% of the BF16-MXFP4 reference.",
+      "why_it_matters": "Running a 95B MoE model at interactive speed on a used consumer GPU makes Mistral's new open model practical for local use, and the expert-caching approach could carry over to other sparse open models.",
+      "key_numbers": [
+        "108.2 tok/s 4K decode on RTX 3090",
+        "2.45x vs stock llama.cpp (91.3 vs 37.2 tok/s)",
+        "49.72 GiB Q8_0-MXFP4 weights",
+        "+0.17% PPL vs BF16-MXFP4",
+        "~79 tok/s at 16K–32K context"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "chonk.cpp",
+        "Mistral AI",
+        "llama.cpp"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "outlet": "GitHub (V3sr/chonk.cpp)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "chonk.cpp"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.3,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Only the repo README was seen, which also lists the reported benchmarks. The HN title says 107.9 tok/s, the README says 108.2. All figures are the author's own and unverified. The HN post time isn't in the harvest, so published_at is an estimate. With one primary plus HN, it may not qualify for leads, so treat it as a brief.",
+      "score": {
+        "total": 43.1,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.5,
+          "credibility": 0.6,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "huawei-ascend-650-ai-server-teardown-14u-8-npus",
+      "title": "First teardown of Huawei's Ascend 650 AI server shows a 14U, three-tier chassis with 8 NPUs",
+      "original_title": "国产算力巨无霸！华为昇腾650全网首拆：14U机身塞进8颗大芯片",
+      "summary": "Tech blogger IT绿灯侠 published an unboxing and teardown video of a Huawei Ascend 650 AI server. 快科技 says it is a 14U rack unit about 62 cm tall with a three-drawer modular layout: NPU compute modules in the top and bottom tiers and a CPU module in the middle. Reports say it carries eight Ascend 950PR chips. Huawei's official Atlas 650E page lists eight Ascend 950DT NPUs plus two Kunpeng 950 CPUs, up to 12.4 PFLOPS at mxFP4, and up to 4.0 TB/s read/write bandwidth.",
+      "why_it_matters": "It is the first hands-on look at the air-cooled Ascend 950-generation box that Chinese labs, including DeepSeek, now say they train on. It shows how Huawei packages the chips for enterprise buyers outside its supernodes.",
+      "key_numbers": [
+        "14U, ~62 cm tall",
+        "8 NPUs per server",
+        "12.4 PFLOPS mxFP4 (official Atlas 650E max)",
+        "4.0 TB/s bandwidth (official)"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Huawei"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-19T06:38:08Z",
+      "sources": [
+        {
+          "url": "https://news.mydrivers.com/1/1174/1174592.htm",
+          "outlet": "快科技",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "国产算力巨无霸！华为昇腾650全网首拆：14U机身塞进8颗大芯片"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LEH5DJKH0511CPVM.html",
+          "outlet": "网易",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "国产算力巨无霸！华为昇腾650全网首拆：14U机身塞进8颗大芯片"
+        },
+        {
+          "url": "https://www.hiascend.com/hardware/ai-server",
+          "outlet": "Huawei Ascend",
+          "lang": "zh",
+          "tier": "primary",
+          "title": "Atlas 650E 服务器"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.2,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "This is a blogger teardown, not a Huawei announcement. Press says the chips are 950PR, but Huawei's official Atlas 650E page says 950DT. It is also not confirmed that 'Ascend 650' is the Atlas 650E. Specs come from search snippets.",
+      "score": {
+        "total": 39.2,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.3,
+          "credibility": 0.775,
+          "breadth": 0.487,
+          "momentum": 0.338
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 1.429,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01",
+      "title": "Anthropic's next major pretraining run (delayed by at least six weeks)",
+      "kind": "other",
+      "confidence": "rumored",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "date": "2027-03",
+      "title": "Nscale expects financing for its paused Monarch (West Virginia) data centre for Anthropic to close in Q1 2027",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Stalled FY2027 NDAA with AI OVERWATCH and chip-export bills faces a reported Jan 3 deadline",
+      "kind": "deadline",
+      "confidence": "rumored",
+      "url": "https://www.vlsi.kr/en/ndaa-chip3-rule-197-224-factcheck-en/"
+    },
+    {
+      "date": "2026-12",
+      "title": "Moonshot AI's Kimi K3.2 (incl. a K3.2 Flash) release, per a leaker who says it hit its final checkpoint",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://x.com/lyraxana/status/2133894221237191048"
+    }
+  ],
+  "notes": "Harvest fresh (20:28Z, 29/30 feeds; Google DeepMind feed parse error). Saturday: quiet labs day, no HK/STAR trading. WebFetch was blocked for most news domains (anthropic.com and github.com worked), so many facts rest on search snippets cross-checked across >=2 results (flagged per item). Dropped: Hamel Husain's benchmark-audit post (published Dec 17, outside window); Nscale's paused Monarch data centre (Dec 9); Sichuan AI standards committee, Hangzhou AI industry association and Xiamen University AI school (no citable outlet URLs); GPT-6.3 Astra car-repair demo (minor); Google 2026 year in review (before window).",
+  "learn": [
+    {
+      "id": "prefix-cache-blended-cost",
+      "gap": "llm-internals",
+      "title": "Price a prefix KV cache: blended token cost and the storage it needs",
+      "item_ids": [
+        "deepseek-3fs-vnext-system-paper-1-eib-kv-cache-97-6pct-hit-rate"
+      ],
+      "why_today": "DeepSeek's 3FS paper reports a 97.6% average KV-cache hit rate for V4-Pro, served from about 100 PiB on a 300-node cache instance.",
+      "explanation": "When many requests share a long prefix (system prompt, repo context, an agent's history), the keys and values for that prefix can be stored once and reloaded instead of recomputed in prefill. The blended input price is linear in the hit rate h, but the saving relative to all-miss is 1/(h c_hit/c_miss + 1 - h), so it climbs steeply near h = 1: going from 92% to 97.6% saves more than going from 50% to 80%. The catch is size. KV bytes per token are 2·L·n_kv·d_head·b, so a working set of long agent prefixes reaches petabytes, which is why the cache lives on SSD and why read bandwidth and latency, not FLOPs, decide whether a hit is actually cheaper than recomputing. Attention variants that shrink n_kv·d_head (GQA, MLA) cut the storage roughly in proportion. The numbers in the snippet are illustrative, not DeepSeek's config or prices.",
+      "math": "c_{\\text{eff}} = h\\,c_{\\text{hit}} + (1-h)\\,c_{\\text{miss}},\\qquad M_{KV} = 2\\,L\\,n_{kv}\\,d_{head}\\,b\\;\\text{bytes/token}",
+      "python": "# Prefix-cache economics: blended input cost and the KV bytes you must keep warm.\n# Illustrative prices and model shape only (not any real model's config).\nL, n_kv, d_head, b = 60, 8, 128, 2          # layers, KV heads, head dim, bytes (bf16)\nkv_per_tok = 2 * L * n_kv * d_head * b       # K and V, every layer\nprint(f\"KV per token: {kv_per_tok/1024:.0f} KiB\")\n\nc_miss, c_hit = 1.00, 0.10                   # $/M input tokens on a miss vs a hit\nfor h in (0.50, 0.80, 0.92, 0.95, 0.976):\n    blended = h * c_hit + (1 - h) * c_miss\n    print(f\"hit rate {h:6.1%} -> blended ${blended:.3f}/M  ({c_miss/blended:4.1f}x cheaper than all-miss)\")\n\n# How much storage does a working set of cached prefixes need?\nsessions, prefix_tokens = 200_000, 60_000    # concurrent agent sessions, avg reusable prefix\ntotal = sessions * prefix_tokens * kv_per_tok\nprint(f\"working set: {total/2**50:.1f} PiB  -> GPU HBM is far too small; SSD tier needed\")\n\n# Read time to restore one request's full prefix at a given per-request bandwidth\nbw = 20e9                                    # bytes/s delivered to one request (illustrative)\nprint(f\"restore 60K-token prefix: {prefix_tokens*kv_per_tok/bw*1e3:.1f} ms\")\n",
+      "minutes": 12,
+      "refs": [
+        {
+          "title": "Efficient Memory Management for LLM Serving with PagedAttention (Kwon et al., 2023)",
+          "url": "https://arxiv.org/abs/2309.06180"
+        }
+      ]
+    },
+    {
+      "id": "roofline-decode-attention",
+      "gap": "ai-off-fluency",
+      "title": "Read a roofline: why decode attention is memory-bound and what '97% of roofline' means",
+      "item_ids": [
+        "openai-models-write-etched-sohu-kernel-97pct-roofline-28h"
+      ],
+      "why_today": "OpenAI says its models wrote a Gated MLA attention kernel for Etched's chip that reached 97% of the estimated roofline in 28 hours.",
+      "explanation": "The roofline model caps a kernel's throughput at min(peak FLOP/s, I·BW), where I is arithmetic intensity, the FLOPs done per byte moved from memory. Below the ridge point I* = peak/BW the kernel is memory-bound and only more reuse per byte helps. During decode each new token's query attends over the whole cached context, so every K and V byte is read for a handful of FLOPs per query head that shares it. Sharing KV heads across query heads (GQA, MQA, MLA-style latents) raises I almost linearly, which is the main reason these attention variants exist. '97% of roofline' is therefore measured against min(peak, I·BW) for that kernel, not against peak FLOP/s: a memory-bound kernel can be near-perfect and still use a quarter of the chip's compute. The chip numbers below are illustrative.",
+      "math": "P_{\\text{att}} = \\min\\left(P_{\\text{peak}},\\; I\\cdot B\\right),\\qquad I = \\frac{\\text{FLOPs}}{\\text{bytes moved}},\\qquad I^{*} = \\frac{P_{\\text{peak}}}{B}",
+      "python": "# Roofline: attainable FLOP/s = min(peak, arithmetic_intensity * bandwidth).\n# Illustrative accelerator numbers, not any real chip's spec sheet.\npeak, bw = 2.0e15, 8.0e12                    # FLOP/s, bytes/s\nridge = peak / bw                            # FLOP/byte where compute becomes the limit\nprint(f\"ridge point: {ridge:.0f} FLOP/byte\")\n\ndef decode_attention_ai(batch, ctx, d=128, heads_q=64, kv_heads=1, b=2):\n    # one decode step: each query head dots against ctx keys and mixes ctx values\n    flops = 4 * batch * heads_q * ctx * d          # QK^T and PV, 2 FLOPs per MAC\n    bytes_ = 2 * batch * kv_heads * ctx * d * b    # read K and V once per sequence\n    return flops / bytes_\n\nfor kv_heads in (64, 8, 1):                  # MHA -> GQA -> MQA/MLA-like sharing\n    ai = decode_attention_ai(batch=1, ctx=32_000, kv_heads=kv_heads)\n    att = min(peak, ai * bw)\n    print(f\"kv_heads={kv_heads:2d}: AI={ai:6.1f} FLOP/B, attainable {att/1e12:7.1f} TFLOP/s \"\n          f\"({att/peak:5.1%} of peak) -> {'memory' if ai < ridge else 'compute'}-bound\")\n\n# \"97% of roofline\" means measured / min(peak, AI*bw), not 97% of peak FLOP/s.\nmeasured = 0.97 * min(peak, decode_attention_ai(1, 32_000, kv_heads=1) * bw)\nprint(f\"a 97%-of-roofline kernel here runs at {measured/1e12:.1f} TFLOP/s = {measured/peak:.1%} of peak\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Roofline: An Insightful Visual Performance Model (Williams, Waterman & Patterson, 2009)",
+          "url": "https://doi.org/10.1145/1498765.1498785"
+        }
+      ]
+    },
+    {
+      "id": "index-inclusion-demand-days-of-volume",
+      "gap": "domain-ai",
+      "title": "Size index-inclusion demand in days of volume and estimate its price impact",
+      "item_ids": [
+        "anthropic-closes-above-2-trillion-market-cap-12pct-155"
+      ],
+      "why_today": "Anthropic closed above $2T on the last session before joining the Nasdaq-100, with JPMorgan estimating about $18.7–19B of index-fund buying.",
+      "explanation": "Passive funds tracking an index must hold each member at its index weight, so an addition creates forced, price-insensitive demand of roughly AUM × weight, concentrated around the effective date. Dividing that by average daily traded value gives days of volume. Dividing again by a realistic participation rate shows how long the buying takes to absorb without dominating the tape. The empirical square-root law says impact grows like σ·√(Q/ADV), so doubling the order raises impact by only about 41%. That is why large inclusions move prices before the event as traders pre-position, and often partly reverse afterwards. The model ignores pre-positioning, index arbitrage and float adjustments, and every number in the snippet is illustrative, not Anthropic's.",
+      "math": "D = A_{\\text{passive}}\\,w,\\qquad \\text{days} = \\frac{D}{\\text{ADV}},\\qquad \\Delta P/P \\approx Y\\,\\sigma_{d}\\sqrt{D/\\text{ADV}}",
+      "python": "# Index-inclusion demand: how many days of normal volume do index funds need to buy?\n# Illustrative numbers only; plug in real AUM, weights and volumes to use it.\npassive_aum = 1.6e12        # $ tracking the index\nweight = 0.012              # stock's weight in the index after inclusion\ndemand = passive_aum * weight\nadv = 6.0e9                 # stock's average daily traded value, $\nparticipation = 0.25        # share of daily volume you can take without moving the price much\nprint(f\"forced buying: ${demand/1e9:.1f}B = {demand/adv:.1f} days of ADV, \"\n      f\"{demand/(adv*participation):.1f} days at {participation:.0%} participation\")\n\n# Square-root impact model: impact ≈ Y * sigma_daily * sqrt(Q / ADV)\nY, sigma = 0.8, 0.045       # impact constant (order 1) and daily volatility\nfor q in (0.25, 0.5, 1.0, demand / adv):\n    print(f\"Q/ADV={q:5.2f}: expected impact ≈ {Y*sigma*(q**0.5):.1%}\")\n",
+      "minutes": 10,
+      "refs": [
+        {
+          "title": "Trades, Quotes and Prices: Financial Markets Under the Microscope (Bouchaud, Bonart, Donier & Gould, 2018)",
+          "url": "https://doi.org/10.1017/9781316659335"
+        }
+      ]
+    }
+  ]
+}
