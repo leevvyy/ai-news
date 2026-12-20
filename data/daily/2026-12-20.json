@@ -1,0 +1,785 @@
+{
+  "date": "2026-12-20",
+  "window": {
+    "start": "2026-12-19T21:48:00Z",
+    "end": "2026-12-20T21:48:00Z"
+  },
+  "tldr": [
+    "The US Senate passed a chip export-control package (AI OVERWATCH, Chip Security and MATCH Acts) by unanimous consent early Sunday, after the Nvidia diversion scandal; the House plans a two-thirds suspension vote on Dec 21.",
+    "OpenAI posted four AI-written manuscripts claiming the Birch and Swinnerton-Dyer rank conjecture over ℚ, partly checked in Lean, though its repo says the full conjecture is not settled. Separately, the FT reports lenders want OpenAI's chip-backed loans cut from five years to as few as three.",
+    "In China, the data bureau's draft infrastructure plan calls for AI-ready datasets and agent runtimes (comments due Dec 26). UBTech says its Thinker-RSI framework lifted Walker C1 pick-and-place success from 6% to 44%."
+  ],
+  "items": [
+    {
+      "id": "senate-unanimous-chip-export-package-overwatch-chip-security-match-house-vote",
+      "title": "Senate passes AI OVERWATCH, Chip Security and MATCH Acts by unanimous consent after Nvidia scandal; House next",
+      "summary": "In the early hours of Sunday, Dec 20, the US Senate passed a chip export-control package by unanimous consent, with no recorded vote. Senators' offices say it was passed as the 'Export Controls Modernization Act'. It bundles Sen. Jim Banks' AI OVERWATCH Act (an 18-month extension of the ban on advanced AI chip exports to countries of concern, Commerce licences for advanced chip exports and more congressional oversight), Sen. Tom Cotton's Chip Security Act (location verification for exported controlled chips, plus a duty to report suspected diversion) and the MATCH Act (pressure on foreign toolmakers such as ASML and Tokyo Electron to curb China sales of chipmaking equipment). The Hill counts five bills in total, adding the BLADE Act and higher civil penalties for export violations. The measures had been folded into the FY2027 NDAA, which failed. The House plans to take up amended versions under suspension of the rules (two-thirds needed) on Monday, Dec 21.",
+      "why_it_matters": "This is the first time a chamber of Congress has passed statutory limits on AI-chip exports and a chip-tracking requirement. It is a direct response to the Nvidia/Huang diversion scandal. If the House acts, these limits would be fixed in law instead of left to Commerce's discretion, and the MATCH Act would push the same rules onto allied toolmakers.",
+      "key_numbers": [
+        "Unanimous consent, no recorded vote",
+        "3 core bills (5 per The Hill)",
+        "18-month extension of advanced AI-chip export ban (AI OVERWATCH)",
+        "Max civil penalty reportedly $300K → $1.2M or 4x deal value",
+        "House suspension vote (2/3 majority) set for Dec 21"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US Senate",
+        "Nvidia",
+        "US House of Representatives",
+        "Jim Banks",
+        "Tom Cotton",
+        "Andy Kim",
+        "US Commerce Department",
+        "ASML",
+        "Tokyo Electron"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-20T14:33:00Z",
+      "sources": [
+        {
+          "url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+          "outlet": "Office of Sen. Jim Banks",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Banks' Overwatch Act Passes the Senate"
+        },
+        {
+          "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
+          "outlet": "Office of Sen. Tom Cotton",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Cotton Bill to Tighten Chip Export Controls Passes Senate"
+        },
+        {
+          "url": "https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/",
+          "outlet": "Office of Sen. Andy Kim",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Senator Kim Leads Passage of Critical Export Control Legislation"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
+        },
+        {
+          "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+          "outlet": "The Hill",
+          "lang": "en",
+          "tier": "press",
+          "title": "Senate passes chip export bills to block China's AI access"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+          "outlet": "The Washington Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "Senate passes chip export control bill in wake of Nvidia controversy"
+        },
+        {
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "US Senate passes chip export restrictions in wake of Nvidia scandal"
+        },
+        {
+          "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299",
+          "outlet": "ABC News (AP)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
+        }
+      ],
+      "coverage": 14,
+      "impact": 0.8,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "WebFetch could not reach any of these domains, so the details come from search-result snippets of the senators' releases, CNBC, The Hill and other outlets. The bill number S.6088 and the 'introduced and passed the same day' detail come only from a snippet citing congress.gov and are not verified, so they are left out of the text. The $1.2M penalty figure comes only from a low-tier trade site (Chip Dispatch). Reports disagree on whether three or five bills passed. Per snippets, the House schedule lists separate amended versions (e.g. H.R.6875) for Dec 21 under suspension, so the House text may differ from the Senate's. Reports say that if the House does not act before the new Congress convenes in early January, the bills must start over. China's MOFCOM threatened countermeasures on Dec 10 over the NDAA versions; no new Chinese reaction was found as of Dec 20. Related coverage last week: wsj-one-millisecond-ping-test-chip-security-act-foster.",
+      "score": {
+        "total": 80.1,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.7,
+          "credibility": 0.936,
+          "breadth": 0.903,
+          "momentum": 0.583
+        },
+        "coverage": 14,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "openai-bsd-rank-conjecture-proof-claim-lean-four-papers",
+      "title": "OpenAI claims a Lean-formalized proof of the Birch and Swinnerton-Dyer rank conjecture over ℚ",
+      "summary": "OpenAI added four AI-written manuscripts to its openai/math repository, dated December 19, headed by 'On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ'. It claims that for every elliptic curve over ℚ, the rank of E(ℚ) equals the order of vanishing of L(E,s) at s=1. Companion papers claim finiteness of Tate–Shafarevich groups for abelian varieties over number fields, the Riemann hypothesis for elliptic curves over ℚ and their symmetric powers, and the Tate conjecture for divisors in positive characteristic. OpenAI's Lean guide says the formalization covers the rank result, Sha finiteness and the full BSD formula over global function fields, but not the higher symmetric powers. The repo itself says the leading coefficient is still undetermined in general, so the full conjecture is not settled over ℚ.",
+      "why_it_matters": "BSD is one of the Clay Institute's seven Millennium Prize Problems. If the rank part holds up, it would be the most significant AI-generated mathematics result so far. Clay's rules require journal publication, two years and broad acceptance, so no prize decision is near.",
+      "key_numbers": [
+        "4 manuscripts (Dec 19 edition)",
+        "~896-page main paper (press reports)",
+        "1 of 7 Millennium Prize Problems",
+        "~42% of repo's top-line results formalized in Lean"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Clay Mathematics Institute",
+        "MIT"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-20T01:22:26Z",
+      "sources": [
+        {
+          "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+          "outlet": "OpenAI (GitHub openai/math)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "outlet": "The Verge",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+          "outlet": "Scientific American",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture"
+        },
+        {
+          "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.8,
+      "novelty": 0.6,
+      "follow_up_of": "openai-math-12-preprints-extended-riemann-abc-schanuel-lean",
+      "confidence_note": "I read the theorem statement, the companion list, the Lean scope and the history.md entry in the openai/math repo myself, via raw GitHub. The repo dates the release December 19; the first press report I saw is The Verge at 01:22Z on Dec 20, and one snippet says the release was Dec 20 UTC (Dec 19 Pacific). I could not get the exact commit time. The 896-page length, ~2.09M lines of Lean and 23,600 Lean files come only from search snippets of secondary sites. Reports that MIT's Andrew Sutherland independently compiled the Lean files come from secondary sites (martincid, i10x) that I could not fetch. Snippets also say the OpenAI staffer who posted the files did not run Lean or Comparator locally. A Scientific American snippet quotes Sutherland calling BSD 'the guiding light of my career'. No outside review of the mathematics has been published. Earlier AFP copy that called the Dec 16 Beal claim a 'Millennium' problem was corrected.",
+      "score": {
+        "total": 72.5,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.736,
+          "momentum": 0.383
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 3.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "ft-openai-lenders-shorter-chip-backed-loans-three-years",
+      "title": "FT: OpenAI's lenders demand tougher terms, cutting chip-backed loans from five years to as few as three",
+      "summary": "The Financial Times reported on Dec 20 that some lenders are hardening terms on OpenAI's GPU-backed debt as doubts about its creditworthiness grow. Some want chip-backed loan maturities cut from the usual five years to as few as three. Private-credit providers want full repayment before the related equipment leases expire. The concerns cited are OpenAI's widening losses, its very large compute spending and whether it can honour long-term commitments. Reuters, which carried the report, said it could not immediately verify it.",
+      "why_it_matters": "Shorter loan tenors on GPUs that depreciate quickly raise OpenAI's refinancing needs and cost of capital just as it plans an expected 2027 IPO. The report also suggests credit markets are getting more cautious about financing frontier-lab compute.",
+      "key_numbers": [
+        "Loan maturities: 5 years → as few as 3",
+        "Reported cash burn: ~$45B in 2026, ~$40B in 2027 (The Information, per coverage)",
+        "Existing revolving credit line: $5.2B"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Financial Times"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-20T11:00:01Z",
+      "sources": [
+        {
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-20/openai-faces-harsher-demands-from-lenders-ft-reports",
+          "outlet": "US News (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Faces Harsher Demands From Lenders, FT Reports"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
+          "outlet": "Investing.com (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI faces harsher demands from lenders, FT reports"
+        },
+        {
+          "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "This is one FT report; the other outlets repeat it, and Reuters could not verify it. The FT's own URL was seen only as a news.google redirect, so it is not cited. Details come from search snippets. The cash-burn numbers are The Information's estimates, as repeated in the coverage. Coverage also says Reuters reported last week that banks resisted expanding OpenAI's $5.2B revolver; that earlier report was not covered in the last 7 days.",
+      "score": {
+        "total": 61.8,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.383
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 3.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "nda-national-data-infrastructure-action-plan-draft-ai-ready-data-agents",
+      "title": "China's data bureau drafts national data-infrastructure plan with AI-ready datasets and agent frameworks",
+      "original_title": "《国家数据基础设施建设行动计划》征求意见，突破向量数据库、时序数据库、长记忆存储、异构计算协同",
+      "summary": "On Dec 20 the general office of China's National Data Administration released a draft National Data Infrastructure Construction Action Plan for public comment; reported deadline Dec 26. It lists 'empowering AI' as one of six core capabilities. Measures include an AI-oriented 'data-ready' service system, scaled-up AI-ready datasets, and stronger high-quality data production (expert annotation, chain-of-thought, long-horizon data and task trajectories). It also calls for an agent runtime framework on top of data infrastructure, with rule orchestration, dynamic authorisation and process verification, plus data pipelines that feed pre-training, post-training and inference. The plan uses a '3+6+N' architecture and two phases: lay foundations by 2028, raise quality by 2030. Named technical priorities include vector databases, time-series databases, long-memory storage and heterogeneous compute coordination.",
+      "why_it_matters": "This is the first national infrastructure blueprint of the 15th Five-Year Plan period to treat agent data access and training-data pipelines (chain-of-thought and trajectory data) as state infrastructure. That signals Beijing intends to supply data for model training as public infrastructure.",
+      "key_numbers": [
+        "Comments due Dec 26",
+        "'3+6+N' architecture",
+        "Phase 1 to 2028, phase 2 to 2030",
+        "6 core capabilities incl. empowering AI",
+        "5 action areas"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "National Data Administration"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-20T07:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/044/726.htm",
+          "outlet": "IT Home (IT之家)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "《国家数据基础设施建设行动计划》征求意见，突破向量数据库、时序数据库、长记忆存储、异构计算协同"
+        },
+        {
+          "url": "https://www.jiemian.com/article/15467362.html",
+          "outlet": "Jiemian (界面新闻)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "国家数据局：加快构建适配人工智能的数据服务能力"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8z0i2NZ19Lr",
+          "outlet": "ifeng Tech (凤凰网科技)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "《国家数据基础设施建设行动计划》征求意见，突破向量数据库、时序数据库、长记忆存储、异构计算协同"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "I did not find the official nda.gov.cn notice; all details come from search snippets of press reports. published_at is approximate: the item already appeared in Sina's 15:00 Beijing-time (07:00Z) AI hourly digest on Dec 20, and the exact release time is unknown. The 'first blueprint of the 15th Five-Year Plan period' wording in why_it_matters is my characterisation, not a quote.",
+      "score": {
+        "total": 60.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "ubtech-thinker-rsi-self-improving-humanoid-framework-walker-c1-6-to-44pct",
+      "title": "UBTech unveils Thinker-RSI self-improvement framework; Walker C1 pick-and-place success rises from 6% to 44%",
+      "original_title": "优必选发布Thinker-RSI：机器人边干边改，抓放成功率从6%到44%",
+      "summary": "UBTech released Thinker-RSI, a framework that brings recursive self-improvement to humanoid whole-body control. Before acting, the robot uses its Thinker-WM world model to predict outcomes; during the task it corrects from live camera feedback; afterwards it stores successful segments as memory and turns failed trajectories into training data. The framework has three layers (S2 agent for planning and memory, S1 skills, S0 controller) and two improvement loops: 'Harness RSI' refines checks and recovery strategies, and 'Policy RSI' retrains the S1 skills on verified sub-task clips. On a real Walker C1, adding S2 agent scheduling and online correction raised Thinker-VLA pick-and-place success from 6% to 44%. In simulation, RoboColiseum rose from 14% to 32% and DexJoCo from 55% to 65%.",
+      "why_it_matters": "Chinese humanoid makers are moving the 'agent harness plus self-improvement' approach from coding agents into robotics. UBTech says this is the first single framework covering both tabletop manipulation and bipedal whole-body mobile manipulation.",
+      "key_numbers": [
+        "Real-robot pick-and-place 6% → 44%",
+        "RoboColiseum 14% → 32%",
+        "DexJoCo 55% → 65%",
+        "~90% fewer context tokens (company claim)"
+      ],
+      "topic": "research",
+      "region": "cn",
+      "entities": [
+        "UBTech"
+      ],
+      "tickers": [
+        "9880.HK"
+      ],
+      "published_at": "2026-12-20T02:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.qbitai.com/2026/12/518015.html",
+          "outlet": "QbitAI (量子位)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式"
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuryi9606372.shtml",
+          "outlet": "Sina Finance (新浪财经)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "优必选发布Thinker-RSI：机器人边干边改，抓放成功率从6%到44%"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8z0wBdHUEaj",
+          "outlet": "ifeng Tech (凤凰网科技)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "优必选发布Thinker-RSI人形机器人自进化框架，抓放成功率从6%升至44%"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.4,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "published_at is approximate. The Sina copy is dated Dec 20, but QbitAI's article ID (518015) is lower than its Dec 20 Pangu piece (518186), so first publication may have been late Dec 19 Beijing time (flag: possibly just outside the window). Every result is UBTech's own claim and the test sets are small (reportedly 10–20 trials for some tests). Details come from search snippets; the pages could not be fetched.",
+      "score": {
+        "total": 56.3,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "huawei-openpangu-rewrites-indexer-sfa-mhc-operators-ascend-3-5x-open-source",
+      "title": "Huawei's Pangu team open-sources rewritten Indexer, SFA and mHC operators, up to 3.5x faster on Ascend",
+      "original_title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "summary": "Huawei's openPangu team has rewritten three core large-model operators for Ascend NPUs (Indexer, SFA and mHC), open-sourced the upgraded operator library and published how they were optimised. Reports say the three operators run 2–3.5x faster than their previous implementations on Atlas A3. mHC is 3.53x faster than a three-stage FP32 approach on A3 and 3.34x faster on Ascend 950. The team says Atlas A3 has no on-chip direct path between its Cube and Vector units, so it reassigned compute work and reorganised data movement to cut the extra transfers.",
+      "why_it_matters": "Kernel quality is one of the main things holding back Chinese models on Huawei hardware. Open, faster versions of these operators make it cheaper to run these attention and residual-connection designs on Ascend instead of Nvidia.",
+      "key_numbers": [
+        "3 operators: Indexer, SFA, mHC",
+        "2–3.5x speed-up on Atlas A3",
+        "mHC 3.53x on A3",
+        "mHC 3.34x on Ascend 950"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Huawei"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-20T06:25:50Z",
+      "sources": [
+        {
+          "url": "https://www.qbitai.com/2026/12/518186.html",
+          "outlet": "QbitAI (量子位)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8z0eyUX2HlU",
+          "outlet": "ifeng Tech (凤凰网科技)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了"
+        },
+        {
+          "url": "https://www.itbear.com.cn/html/2026-12/1636313.html",
+          "outlet": "ITBear",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "华为盘古算子库升级开源 昇腾A3与950双线提速"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "WebFetch could not reach qbitai.com, ifeng.com, itbear.com.cn or atomgit.com from the sandbox (DNS blocked), so all details come from search-result snippets. The snippets cite the repo as atomgit.com/openpangu/openPangu-op, which I could not open, so it is not listed as a source. According to QbitAI, parts of the code were released from November and more will follow. The speed-ups are Huawei's own measurements. Indexer/SFA (sparse attention) and mHC (manifold-constrained hyper-connections) are DeepSeek-originated architecture components; that link is background knowledge, not stated in the snippets.",
+      "score": {
+        "total": 52.3,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.691,
+          "breadth": 0.487,
+          "momentum": 0.373
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 1.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "nvidia-musk-criticize-anthropic-research-block-restrict-research-confuses-us",
+      "title": "Nvidia and Musk join criticism of Anthropic's Claude research block: 'Trying to restrict research confuses us'",
+      "summary": "On Dec 20, Nvidia's official AI account on X posted 'Trying to restrict research confuses us' with a clip of Jensen Huang. The post did not name Anthropic. Elon Musk replied 'Good point' and said Anthropic's safeguards had a 'blast radius' wider than direct competitors. Anthropic co-founder Sam McCandlish has said the block will catch some legitimate research and that the company is working to make it more accurate. As of Sunday afternoon Anthropic had not answered Nvidia's post. CNBC reported that Anthropic says it is not blocking all AI research, only work on LLM pretraining data, tokenizers, architectures, optimizers and scaling. Developer protests kept spreading: a 'Block Anthropic traffic' repo hit 1,246 points on Hacker News, and a parody 'Claudnt' chatbot and a dumpclaude.com boycott site also circulated.",
+      "why_it_matters": "Nvidia is a major investor and hardware partner of Anthropic, so its public criticism widens the dispute beyond academics and open-source developers. It raises pressure on Anthropic to narrow or explain the block before its next Opus ships.",
+      "key_numbers": [
+        "1.3M–2.9M views on Nvidia post (reports vary)",
+        "HN 1,246 points for 'Block Anthropic traffic' repo",
+        "Up to $10B Nvidia investment in Anthropic (2025 deal)"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Nvidia",
+        "Elon Musk",
+        "SpaceXSI"
+      ],
+      "tickers": [
+        "ANT",
+        "NVDA"
+      ],
+      "published_at": "2026-12-20T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+          "outlet": "Axios",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic's Claude AI research restrictions draw fire from Jensen Huang, Elon Musk"
+        },
+        {
+          "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Nvidia joins the backlash over Anthropic's research block, and Musk agrees"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models"
+        },
+        {
+          "url": "https://github.com/LEXUGE/robotic",
+          "outlet": "GitHub",
+          "lang": "en",
+          "tier": "social",
+          "title": "Block Anthropic traffic from your websites (LEXUGE/robotic)"
+        },
+        {
+          "url": "https://www.daniellitt.com/research-preview/",
+          "outlet": "Daniel Litt (personal site)",
+          "lang": "en",
+          "tier": "social",
+          "title": "Claudnt: A chatbot that refuses every request"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": "anthropic-research-blocks-backlash-mitnc-license-sweeney",
+      "confidence_note": "Every detail of the Nvidia post and Musk reply (wording, view counts, date, no Anthropic reply as of Sunday afternoon) comes from search snippets of Axios/TNW and aggregators, because those pages could not be fetched. The published_at is approximate: Dec 20, exact time unknown. I could not fetch the CNBC piece; its content comes from snippets. I could not date McCandlish's comment (Gizmodo) and it may predate the window. The LEXUGE/robotic repo showed 575 stars and the description 'Block known Anthropic source networks' when I fetched it. Adoption figures for the MIT+NO CLAUDE license (486 repos or 9,900 stars) conflict across sources and are left out.",
+      "score": {
+        "total": 52.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.154
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 5.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "beijing-first-ai-security-industrial-park-chaoyang-360-opens",
+      "title": "Beijing opens its first AI-security industrial park in Chaoyang, with 360 Group as anchor company",
+      "original_title": "北京首个人工智能安全产业园开园",
+      "summary": "The Chaoyang AI Security Industrial Park, Beijing's first industrial park focused on AI security, opened on Dec 20 at the Electronic City International Electronics HQ. It is overseen by the Zhongguancun Chaoyang Park administrative committee (Chaoyang district science and informatisation bureau). 360 Group is the 'chain leader' company providing technology, and Beijing Electronic Zone High-tech (电子城高科) runs the space and tenant services. At the opening 360 signed a co-building agreement and said it will give tenants several AI development and security tools, including its 'Nano Work' agent-building tool. Tenants get three public platforms: agent development, model services, and AI talent training and certification.",
+      "why_it_matters": "Beijing is building a dedicated cluster for AI safety and security, a line of business China's government increasingly promotes. It also gives 360 a formal role as the security partner for companies moving into the park.",
+      "key_numbers": [
+        "Beijing's 1st AI-security-themed industrial park",
+        "3 public platforms (agents, model services, AI talent certification)"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Qihoo 360",
+        "Beijing Electronic Zone High-tech",
+        "Beijing Chaoyang District"
+      ],
+      "tickers": [
+        "601360.SS",
+        "600658.SS"
+      ],
+      "published_at": "2026-12-20T08:36:21Z",
+      "sources": [
+        {
+          "url": "https://www.cs.com.cn/xwzx/01/2026/12/20/detail_2026122010060557.html",
+          "outlet": "China Securities Journal (中证网)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "北京首个人工智能安全产业园开园 360向入园企业开放多项技术能力"
+        },
+        {
+          "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+          "outlet": "Leiphone (雷峰网)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "北京市首个人工智能安全产业园在朝阳开园"
+        },
+        {
+          "url": "https://news.cnfol.com/chanyejingji/20261220/32450604.shtml",
+          "outlet": "CNFOL (中金在线)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "北京首个人工智能安全产业园开园 360向入园企业开放多项技术能力"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.3,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Details come from search snippets; the articles could not be fetched. Reports did not give the park's floor area or the number of tenant companies. The published_at time is the 新京报 harvest timestamp. Confirm that 600658.SS is Beijing Electronic Zone High-tech's listed ticker before relying on it.",
+      "score": {
+        "total": 51.8,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "nvidia-sheba-sderot-ai-health-research-centre-21m-grant",
+      "title": "Nvidia and Sheba Medical Center to build AI health research centre in Sderot with ~$21M state grant",
+      "summary": "Israel's Sheba Medical Center said on Sunday it is teaming up with Nvidia to set up an AI research centre in Sderot, in southern Israel. The centre will build models that forecast physical and mental health risks to support preventive medicine. The Israel Innovation Authority is to provide a grant of about 69 million shekels (~$21M), according to Sheba. Partners include the Sderot municipality, Sapir Academic College and the Sderot Development Foundation. The project aims to enrol about 10,000 local residents in long-term health monitoring. Globes reports that the data will be processed with Nvidia algorithms and that health funds Clalit and Leumit will share records with consent.",
+      "why_it_matters": "It extends Nvidia's healthcare-AI work in Israel, following its 2025 genomics collaboration with Sheba, into a large population-scale preventive-medicine dataset. This is a modest deal, not a major compute commitment.",
+      "key_numbers": [
+        "~ILS 69M (~$21M) Innovation Authority grant",
+        "~10,000 residents to be enrolled",
+        "Total R&D budget ILS 100M (Globes)"
+      ],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "Nvidia",
+        "Sheba Medical Center",
+        "Israel Innovation Authority",
+        "Sapir Academic College",
+        "Clalit",
+        "Leumit"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-20T18:33:50Z",
+      "sources": [
+        {
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47V05S:0-nvidia-to-help-develop-research-centre-with-israel-s-sheba-medical-center/",
+          "outlet": "Reuters (via TradingView)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia to help develop research centre with Israel's Sheba medical center"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-nvidia-teams-with-sheba-on-sderot-ai-health-project-1001568203",
+          "outlet": "Globes",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia teams with Sheba on Sderot AI health project"
+        },
+        {
+          "url": "https://vinnews.com/2026/12/20/nvidia-and-sheba-medical-center-to-establish-21-million-health-ai-lab-in-sderot",
+          "outlet": "VINnews",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia And Sheba Medical Center To Establish $21 Million Health AI Lab In Sderot"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Details come from search snippets. Budget figures differ: Reuters gives a ~69M-shekel grant, while Globes gives a total R&D budget of NIS 100M with NIS 45M from government bodies. The Times of Israel also covered it, but only via a news.google link.",
+      "score": {
+        "total": 48.6,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.393
+        },
+        "coverage": 6,
+        "mentions": 3,
+        "baseline": 5.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "chalamet-snl-goodnights-plea-ai-guardrails",
+      "title": "Timothée Chalamet ends his SNL hosting stint with an expletive-laden plea for AI guardrails",
+      "summary": "Timothée Chalamet closed his fourth stint hosting NBC's 'Saturday Night Live' (aired late Dec 19 ET) with an off-script plea to the AI industry for guardrails during the show's goodnights. He was quoted in headlines as saying 'We don't all want to f—ing die.' The remarks were widely covered by NBC News, CBS News, Variety, TheWrap, TechCrunch, CBC and the New York Post.",
+      "why_it_matters": "This is a cultural marker of how far AI-risk worries have spread into the mainstream. It comes during a week of state lawsuits against frontier labs and Congress rushing through chip-export curbs. It has no direct policy effect.",
+      "key_numbers": [
+        "4th time hosting SNL"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Timothée Chalamet",
+        "Saturday Night Live",
+        "NBC"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-20T06:07:00Z",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.2,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Only the headlines and TechCrunch's one-line feed summary were seen. A web search did not surface the articles, and the other outlets appeared only as news.google links. The quote is taken from the TheWrap and Variety headlines. The exact wording of the speech beyond that has not been verified.",
+      "score": {
+        "total": 42.0,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.4,
+          "credibility": 0.45,
+          "breadth": 0.777,
+          "momentum": 0.632
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": false
+      },
+      "placement": "brief",
+      "rank": 10
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-15",
+      "title": "OpenAI ends official ChatGPT and Codex support on Intel-based Macs",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "House suspension vote on the amended AI OVERWATCH Act (H.R.6875) and companion chip-export bills",
+      "kind": "policy",
+      "confidence": "confirmed",
+      "url": "https://docs.house.gov/billsthisweek/20261221/H6875_SUS2_xml.pdf"
+    },
+    {
+      "date": "2027-01",
+      "title": "Samsung Electronics Q4 2026 preliminary earnings guidance (last year's came Jan 8)",
+      "kind": "earnings",
+      "confidence": "expected",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-fourth-quarter-2025"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Comment deadline for China's draft National Data Infrastructure Construction Action Plan (NDA)",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://www.ithome.com/1/044/726.htm"
+    }
+  ],
+  "notes": "Quiet Sunday: three desks found 10 stories in the window. WebFetch was blocked for most news domains, so many details rest on search snippets (flagged per item).",
+  "learn": [
+    {
+      "id": "wilson-interval-success-rates",
+      "gap": "llm-eval",
+      "title": "Put a confidence interval on an agent's success rate before believing a jump",
+      "item_ids": [
+        "ubtech-thinker-rsi-self-improving-humanoid-framework-walker-c1-6-to-44pct"
+      ],
+      "why_today": "UBTech reports Walker C1 pick-and-place success rising from 6% to 44% with Thinker-RSI, but the reports give no trial counts.",
+      "explanation": "A success rate from n trials is a binomial estimate, and its uncertainty depends heavily on n: 7/16 and 88/200 are both about 44%, but the first is consistent with anything from roughly 23% to 67%. The Wald interval p ± z·sqrt(p(1-p)/n) breaks down near 0 and 1 and at small n, often dipping below zero. The Wilson interval inverts the score test, so it stays inside [0,1] and keeps close to nominal coverage. To compare two rates, a pooled two-proportion z-test (or Fisher's exact test at very small n) asks whether the gap exceeds sampling noise. That is a minimum bar: it says nothing about whether the before/after trials used the same objects, layouts and resets, which matters more in robotics. The trial counts in the snippet are illustrative, not UBTech's.",
+      "math": "\\frac{\\hat p + \\frac{z^2}{2n} \\pm z\\sqrt{\\frac{\\hat p(1-\\hat p)}{n} + \\frac{z^2}{4n^2}}}{1 + \\frac{z^2}{n}}",
+      "python": "# Wilson score interval for a success rate, and a two-proportion check.\n# Trial counts below are illustrative; the reported rates (6% -> 44%) came without n.\nfrom math import sqrt\nfrom statistics import NormalDist\n\ndef wilson(k, n, conf=0.95):\n    z = NormalDist().inv_cdf(0.5 + conf / 2)\n    p = k / n\n    centre = (p + z * z / (2 * n)) / (1 + z * z / n)\n    half = z * sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)\n    return centre - half, centre + half\n\ndef two_prop_z(k1, n1, k2, n2):\n    p = (k1 + k2) / (n1 + n2)\n    se = sqrt(p * (1 - p) * (1 / n1 + 1 / n2))\n    z = (k2 / n2 - k1 / n1) / se\n    return z, 2 * (1 - NormalDist().cdf(abs(z)))\n\nfor n in (16, 50, 200):\n    k1, k2 = round(0.06 * n), round(0.44 * n)\n    lo1, hi1 = wilson(k1, n)\n    lo2, hi2 = wilson(k2, n)\n    z, pval = two_prop_z(k1, n, k2, n)\n    print(f\"n={n:3d}  before {k1}/{n} CI [{lo1:.2f},{hi1:.2f}]  \"\n          f\"after {k2}/{n} CI [{lo2:.2f},{hi2:.2f}]  z={z:.2f} p={pval:.3g}\")\n",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Interval Estimation for a Binomial Proportion (Brown, Cai & DasGupta, 2001)",
+          "url": "https://projecteuclid.org/journals/statistical-science/volume-16/issue-2/Interval-Estimation-for-a-Binomial-Proportion/10.1214/ss/1009213286.full"
+        }
+      ]
+    },
+    {
+      "id": "step-reliability-verify-retry",
+      "gap": "agent-engineering",
+      "title": "Why long agent tasks need verification gates: per-step reliability compounds",
+      "item_ids": [
+        "nda-national-data-infrastructure-action-plan-draft-ai-ready-data-agents",
+        "ubtech-thinker-rsi-self-improving-humanoid-framework-walker-c1-6-to-44pct"
+      ],
+      "why_today": "China's draft data-infrastructure plan calls for an agent runtime with process verification, and UBTech's Thinker-RSI corrects tasks online from camera feedback.",
+      "explanation": "If each step of a task succeeds independently with probability p, an n-step task succeeds with p^n: 95% per step gives about 60% over 10 steps and under 8% over 50. A verifier that catches a failed step with recall r and triggers a retry raises the effective step success to p + (1-p)·r·p for one retry. Most of the gain comes from recall, not from extra retries, because uncaught failures still sink the task. That is why harness engineering spends effort on checks (tests, assertions, state diffs, perception) as well as the policy. Independence is the weak assumption: correlated failures, such as a misread environment, make retries less useful than the model predicts. The numbers are illustrative.",
+      "math": "P_{task} = \\Big(p + \\sum_{j=1}^{k} p\\,\\big((1-p)\\,r\\big)^{j}\\Big)^{n}",
+      "python": "# How per-step reliability compounds over a long agent task, and what a verify-and-retry gate buys.\n# Illustrative numbers only.\ndef task_success(p_step, steps, verifier_recall=0.0, retries=0):\n    # A step fails with prob 1-p. The verifier catches a failure with prob r,\n    # then the step is retried (up to `retries` times). Uncaught failures sink the task.\n    q = 1 - p_step\n    p_fixed = p_step\n    caught = q * verifier_recall\n    for _ in range(retries):\n        p_fixed += caught * p_step      # retry succeeds\n        caught *= q * verifier_recall   # retry fails and is caught again\n    return p_fixed ** steps\n\nfor p in (0.95, 0.99):\n    for r, k in ((0.0, 0), (0.8, 1), (0.8, 3), (0.95, 3)):\n        row = [task_success(p, n, r, k) for n in (10, 50, 200)]\n        print(f\"p={p} recall={r:.2f} retries={k}: \" +\n              \"  \".join(f\"{n} steps {s:6.1%}\" for n, s in zip((10, 50, 200), row)))\n",
+      "minutes": 12
+    }
+  ]
+}
