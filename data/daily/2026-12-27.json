@@ -1,0 +1,1195 @@
+{
+  "date": "2026-12-27",
+  "window": {
+    "start": "2026-12-26T21:48:00Z",
+    "end": "2026-12-27T21:48:00Z"
+  },
+  "tldr": [
+    "Axios reports that a White House text told Republican lawmakers the chip-export bill makes a Chinese attack on Taiwan 'inevitable', three days after Trump said he would sign it. The House passed it 331–0, and his window to act closes around January 1.",
+    "SK hynix says it has begun mass production of HBM4E memory ahead of its 2027 plan, starting with a 32GB eight-layer stack. In China, BYD began rolling out free camera-based city driving assistance to about 3 million cars and will put up to HK$780 million into driving-chip maker Horizon Robotics.",
+    "Google began blocking its Gemini Carbon and Neon models from helping to break widely used cryptography. Mistral told some Vibe users, about 50 days later, that an intruder had accessed sandboxes created on November 3 and 4, which may have held code and passwords."
+  ],
+  "items": [
+    {
+      "id": "white-house-text-chip-export-bill-taiwan-attack-inevitable-axios",
+      "title": "Axios: White House text tells Republicans the chip bill makes a Chinese attack on Taiwan 'inevitable'",
+      "summary": "A text sent to Republican lawmakers on President Trump's behalf over the holidays says the Export Controls Modernization Act makes a Chinese attack on Taiwan 'inevitable' and calls for an emergency meeting with House and Senate members, Axios reported on December 27. The message twice describes Taiwan as part of China, at odds with long-standing US policy. A White House official gave Axios a milder line, that the bill 'largely codifies policies the President has already put in place'. Trump said on December 24 he would sign the bill, which passed the House 331-0; no signing has been reported and his window to act closes around January 1.",
+      "why_it_matters": "It reopens doubt over a bill Trump had said three days earlier he would sign. The bill could still become law without his signature, so the practical question is whether the White House seeks changes or a softer implementation.",
+      "key_numbers": [
+        "331-0 House vote",
+        "Jan 1 deadline to act"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "White House",
+        "Donald Trump",
+        "US Congress"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-27T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+          "outlet": "The Hill",
+          "lang": "en",
+          "tier": "press",
+          "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report"
+        },
+        {
+          "url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable",
+          "outlet": "The Information",
+          "lang": "en",
+          "tier": "press",
+          "title": "White House Warns Chip Bill Makes Chinese Attack on Taiwan 'Inevitable'"
+        },
+        {
+          "url": "https://uk.lapresse.it/world-en/2026/12/27/taiwan-white-house-warns-chinas-attack-is-inevitable-following-the-chip-bill/",
+          "outlet": "LaPresse",
+          "lang": "en",
+          "tier": "press",
+          "title": "Taiwan: White House warns: \"China's attack is inevitable following the chip bill\""
+        },
+        {
+          "url": "https://stockanalysis.com/news/white-house-chip-bill-taiwan-attack-warning/",
+          "outlet": "StockAnalysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "White House text tells GOP lawmakers chip bill will lead to Chinese attack on Taiwan, calls island part of China"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.8,
+      "novelty": 0.7,
+      "follow_up_of": "trump-will-sign-export-controls-modernization-act-nbc",
+      "confidence_note": "All coverage traces to one Axios report based on unnamed people familiar with the text; the White House has not confirmed its contents. The Axios page itself was not found in search, so it is not linked. Read as search summaries. Published time is an estimate; the earliest exact timestamp in the harvest is a relay at 20:30Z on Dec 27.",
+      "score": {
+        "total": 74.4,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.7,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.471
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "sk-hynix-hbm4e-mass-production-early-32gb-8-high",
+      "title": "SK hynix starts mass production of HBM4E ahead of schedule, leading with a 32GB eight-layer stack",
+      "summary": "SK hynix said it has completed development of HBM4E, its next generation of high-bandwidth memory, and begun mass production, earlier than the 2027 start it had planned. The first product stacks eight 32Gb DRAM dies for 32GB, runs above 16Gbps per pin and improves power efficiency by more than 20%, the company says. It led with eight layers rather than the 12-layer, 48GB version sampled in June because customer demand is shifting to 32GB, and plans to expand output of both. The company named no customers, volumes or prices.",
+      "why_it_matters": "It lets SK hynix claim the lead on HBM4E after Samsung was first to ship HBM4, and Samsung is reported to be targeting March 2027. The move to shorter stacks suggests accelerator makers are putting speed and supply ahead of maximum capacity.",
+      "key_numbers": [
+        "32GB, 8-high",
+        "more than 16Gbps per pin",
+        "20%+ better power efficiency (company claim)"
+      ],
+      "topic": "compute",
+      "region": "other",
+      "entities": [
+        "SK hynix",
+        "Samsung Electronics"
+      ],
+      "tickers": [
+        "000660.KS"
+      ],
+      "published_at": "2026-12-26T23:35:01Z",
+      "sources": [
+        {
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "outlet": "SK hynix",
+          "lang": "en",
+          "tier": "primary",
+          "title": "SK hynix Completes Development and Begins Mass Production of 'HBM4E'"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10980844",
+          "outlet": "The Korea Herald",
+          "lang": "en",
+          "tier": "press",
+          "title": "SK hynix begins mass production of HBM4E"
+        },
+        {
+          "url": "https://chipdispatch.com/articles/sk-hynix-pulls-hbm4e-mass-production-forward-with-32gb-8-high-stacks",
+          "outlet": "Chip Dispatch",
+          "lang": "en",
+          "tier": "trade",
+          "title": "SK hynix Starts Early HBM4E Mass Production With 32GB 8-High Stacks"
+        }
+      ],
+      "coverage": 14,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "The newsroom release and press reports were read as search summaries and harvest text, not opened. Performance figures are the company's. Samsung's March 2027 target comes from Korean press; another report gives a range of January to June 2027.",
+      "score": {
+        "total": 73.9,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.903,
+          "momentum": 0.632
+        },
+        "coverage": 14,
+        "mentions": 2,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "google-deepmind-gemini-cryptanalysis-safeguards-carbon-neon",
+      "title": "Google blocks Gemini Carbon and Neon from helping attack widely used cryptography",
+      "summary": "Google DeepMind has begun rolling out cryptanalysis safeguards on its newest Gemini models, starting with Carbon and Neon. They target requests to break widely used cryptographic schemes, weaken the hardness assumptions behind them, or narrow gaps between complexity classes in ways that affect cryptography. Google says post-quantum migration, use of cryptographic libraries, textbook study and generating or checking proofs stay available, and concedes some unnecessary refusals while it tunes the filters. It will also add an explicit ban to its Generative AI Prohibited Use Policy.",
+      "why_it_matters": "After Anthropic's and OpenAI's limits earlier this month, three leading US labs now restrict this work. Cryptographers who had asked the first two for research access have fewer frontier models to turn to, which may push such research to open-weight models.",
+      "key_numbers": [
+        "2 models covered first: Carbon and Neon",
+        "3 request types targeted"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "Google"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-27T14:50:31Z",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "outlet": "Google DeepMind",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Dedicated cryptanalysis safeguards for Gemini"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "outlet": "TechCrunch",
+          "lang": "en",
+          "tier": "press",
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+        },
+        {
+          "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+          "outlet": "9to5Google",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon"
+        },
+        {
+          "url": "https://www.testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini/",
+          "outlet": "TestingCatalog",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google DeepMind adds cryptanalysis safeguards to Gemini"
+        },
+        {
+          "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+          "outlet": "Unite.AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Read as search summaries; neither Google's post nor any article could be opened. Published time is from the DeepMind feed. No refusal or false-positive rates were seen, and one report says Google did not say whether older Gemini models are covered. Business Insider also covered it (headline seen in the harvest only). The remark about open-weight models is our inference.",
+      "score": {
+        "total": 64.8,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.835,
+          "breadth": 0.777,
+          "momentum": 0.541
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "byd-gods-eye-c-city-navigation-vision-only-3m-cars-free",
+      "title": "BYD starts rolling out free, camera-based city driving assistance to 3 million cars",
+      "original_title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
+      "summary": "BYD launched a vision-only city navigation feature for God's Eye C, its entry-level driver-assistance system, at an event on the evening of December 27. Over-the-air updates began in batches the same day and are due to cover about 3 million owners, free for life; a second batch follows by the end of January and a third from the end of February. BYD says the system runs a purpose-built mixture-of-experts model and was tested for more than 3.5 million km in over 100 cities. It remains a Level 2 system, and BYD's accident-cost guarantee for city driving does not extend to God's Eye C.",
+      "why_it_matters": "City-street assistance has mostly been sold on pricier, lidar-equipped cars. Giving it to a fleet this size for free pressures rivals that charge for it, and will test a cheaper camera-only approach at scale.",
+      "key_numbers": [
+        "~3M owners covered",
+        "free for life",
+        "3 rollout batches, Dec 27 to late Feb",
+        "3.5M+ km tested in 100+ cities"
+      ],
+      "topic": "products",
+      "entities": [
+        "BYD"
+      ],
+      "tickers": [
+        "1211.HK"
+      ],
+      "published_at": "2026-12-27T11:52:59Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/048/226.htm",
+          "outlet": "IT Home",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用"
+        },
+        {
+          "url": "https://news.qq.com/rain/a/20261227A0ETM700",
+          "outlet": "Tencent News",
+          "lang": "zh",
+          "tier": "press",
+          "title": "天神之眼C城市领航功能终落地，比亚迪承诺300万用户终身免费"
+        },
+        {
+          "url": "https://auto.ifeng.com/c/8zCfElzVF96",
+          "outlet": "iFeng Auto",
+          "lang": "zh",
+          "tier": "press",
+          "title": "【网通社快报】比亚迪发布天神之眼C城市领航（视觉版）并开启OTA推送"
+        },
+        {
+          "url": "https://auto.zol.com.cn/1288/12888273.html",
+          "outlet": "ZOL",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "推动智能化体验平权，比亚迪天神之眼C升级城市领航，软件及功能终身免费"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.55,
+      "novelty": 0.5,
+      "confidence_note": "Details come from IT Home's feed text and search summaries. The 3 million figure, test mileage and performance claims are BYD's. The upgrade was announced in May for this year, so the launch was expected. The missing accident guarantee and Level 2 status come from a search summary of Chinese reports.",
+      "follow_up_of": null,
+      "region": "cn",
+      "score": {
+        "total": 63.7,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.689,
+          "momentum": 0.865
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "mistral-vibe-sandbox-intrusion-november-users-notified",
+      "title": "Mistral tells some Vibe users that an intruder accessed their sandboxes in early November",
+      "summary": "Mistral AI has emailed some users of its Vibe assistant to say an unidentified third party accessed a limited number of sandboxes created on November 3 and 4. The emails, dated December 24, say exposed material could include source code cloned from GitHub, uploaded documents, session histories and secrets such as passwords and API keys, though Mistral cannot say exactly what each sandbox held. It says sandboxes created on other days are not affected and that the access has been cut off, and it advises affected users to replace credentials. AFP and Bloomberg reported the incident on December 27.",
+      "why_it_matters": "Coding-agent sandboxes hold live credentials and private code, which makes them a richer target than chat logs. The roughly 50-day gap before users were told may draw questions for a company that sells itself as Europe's trusted AI supplier.",
+      "key_numbers": [
+        "Sandboxes created Nov 3-4",
+        "Users told about 50 days later"
+      ],
+      "topic": "policy",
+      "region": "eu",
+      "entities": [
+        "Mistral AI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-27T12:10:52Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "France's Mistral AI Suffered Cyberattack in November, AFP Says"
+        },
+        {
+          "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+          "outlet": "ActuIA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Mistral AI warns some Vibe users of an intrusion in early November"
+        },
+        {
+          "url": "https://frenchbreaches.com/en/blog/cyberattack-at-mistral-ai-the-french-artificial-intelligence-giant-alerts-its-users",
+          "outlet": "French Breaches",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Cyberattack at Mistral AI: the French artificial intelligence giant alerts its users"
+        },
+        {
+          "url": "https://technewsreel.com/cybersecurity/mistral-ai-warns-of-vibe-sandbox-intrusion-and-potential-code-leak",
+          "outlet": "TechNewsReel",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Mistral AI Warns of Vibe Sandbox Intrusion and Potential Code Leak"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "No public statement from Mistral was found; details come from its emails as described by trade outlets and from Bloomberg's summary of AFP, read as search summaries and harvest text. The number of users affected and the date Mistral found the intrusion are not known. Whether GitHub tokens were taken is unconfirmed. No link to the May 2026 breach has been established. Published time is the earliest harvested report.",
+      "score": {
+        "total": 63.7,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.691,
+          "breadth": 0.736,
+          "momentum": 0.583
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "byd-horizon-robotics-hk780m-stake-warrants-five-year-pact",
+      "title": "BYD to put up to HK$780M more into driving-chip maker Horizon Robotics under a five-year pact",
+      "original_title": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议",
+      "summary": "Horizon Robotics said in a Hong Kong filing on December 27 that BYD will subscribe for about 113.4 million Class B shares at HK$3.439 each, or roughly HK$390 million. BYD also gets about 92.9 million unlisted warrants with an initial exercise price of HK$4.20, which would double the outlay to about HK$780 million ($100 million) if fully exercised. The companies signed a five-year framework on December 25 covering driver assistance, smart cabins, automotive chips, supply security and embodied AI. The share and warrant issue still needs approval from Horizon's shareholders, and BYD accepts a one-year lock-up on the subscribed shares.",
+      "why_it_matters": "BYD also makes its own driving chip, so a larger stake suggests it will keep an outside supplier for its mass-market cars. The capacity and supply-chain terms point to carmakers securing Chinese chips as US curbs tighten.",
+      "key_numbers": [
+        "113.4M Class B shares at HK$3.439",
+        "~HK$390M upfront",
+        "up to ~HK$780M (~$100M) with warrants",
+        "HK$4.20 warrant price, 22.1% above the share price",
+        "five-year term"
+      ],
+      "topic": "business",
+      "entities": [
+        "BYD",
+        "Horizon Robotics"
+      ],
+      "tickers": [
+        "1211.HK",
+        "9660.HK"
+      ],
+      "published_at": "2026-12-27T10:39:52Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/048/217.htm",
+          "outlet": "IT Home",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议"
+        },
+        {
+          "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/",
+          "outlet": "CnEVPost",
+          "lang": "en",
+          "tier": "trade",
+          "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties"
+        },
+        {
+          "url": "https://finance.jrj.com.cn/2026/12/27212159673059.shtml",
+          "outlet": "JRJ Finance",
+          "lang": "zh",
+          "tier": "press",
+          "title": "比亚迪拟约3.9亿港元认购地平线B类普通股，双方订立五年战略合作框架协议"
+        },
+        {
+          "url": "https://autonews.gasgoo.com/articles/news/byd-deepens-horizon-robotics-partnership-with-potential-hk780-million-investment-2137173156435333121",
+          "outlet": "Gasgoo",
+          "lang": "en",
+          "tier": "trade",
+          "title": "BYD Deepens Horizon Robotics Partnership With Potential HK$780 Million Investment"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.55,
+      "novelty": 0.55,
+      "confidence_note": "The HKEX filing itself was not opened; terms come from IT Home's feed text and search summaries of several outlets, which agree. Published time is the earliest timestamped report seen, not the filing time. One report says the framework is largely non-binding. BYD's own driving chip is known from earlier reports, not this filing.",
+      "follow_up_of": null,
+      "region": "cn",
+      "score": {
+        "total": 63.0,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.55,
+          "credibility": 0.691,
+          "breadth": 0.689,
+          "momentum": 0.865
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "china-industrial-profits-november-4-9pct-electronics-103pct-ai",
+      "title": "China's industrial profit growth slows to 4.9% in November; electronics makers' profits double this year",
+      "summary": "China's industrial profits rose 4.9% from a year earlier in November, down from 20.1% in October and the weakest pace since August, statistics bureau data showed on December 27. For January to November they rose 14.8% to 7.45 trillion yuan. Makers of computers, communications gear and other electronics posted a 103.1% jump over the period and supplied about 10 percentage points of the total gain, while carmakers' profits fell 28.5%. Bloomberg attributed the year-to-date rise to continued demand for AI.",
+      "why_it_matters": "Roughly two-thirds of this year's industrial profit growth comes from one sector tied to the AI hardware boom. That leaves China's earnings recovery exposed if chip curbs or a spending pause hit electronics.",
+      "key_numbers": [
+        "+4.9% in November vs +20.1% in October",
+        "+14.8% Jan-Nov to ¥7.45T",
+        "electronics +103.1%",
+        "~10 of 14.8 points from electronics",
+        "autos -28.5%"
+      ],
+      "topic": "business",
+      "entities": [
+        "National Bureau of Statistics of China"
+      ],
+      "published_at": "2026-12-27T01:30:00Z",
+      "sources": [
+        {
+          "url": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/",
+          "outlet": "Reuters (via WHBL)",
+          "lang": "en",
+          "tier": "press",
+          "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak"
+        },
+        {
+          "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html",
+          "outlet": "CGTN",
+          "lang": "en",
+          "tier": "press",
+          "title": "China's industrial profits rise 14.8% year on year"
+        },
+        {
+          "url": "https://www.nst.com.my/business/economy/2026/12/1607138/chinas-industrial-profit-growth-slows-three-month-low-november",
+          "outlet": "New Straits Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "China's industrial profit growth slows to three-month low in November as demand stays weak"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.55,
+      "novelty": 0.4,
+      "confidence_note": "Read as search summaries; the statistics bureau's own release was not found. Published time assumes the bureau's usual 09:30 Beijing slot; the earliest timestamp in the harvest is Bloomberg's at 02:08Z. The AI attribution comes from Bloomberg's headline only. 'Two-thirds' is our arithmetic (10 of 14.8 points).",
+      "tickers": [],
+      "follow_up_of": null,
+      "region": "cn",
+      "score": {
+        "total": 59.7,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "china-payment-firms-confirm-ai-attacks-kingdee-second-confirmation",
+      "title": "Chinese payment firms confirm recent attacks; Kingdee tells clients to add a second bank check",
+      "original_title": "多家支付机构银企直联端口遭入侵？有机构回应：近期确实受到攻击",
+      "summary": "Several Chinese payment companies told National Business Daily on December 27 that they had been attacked recently, a day after Caixin reported AI-assisted break-ins affecting more than 50 firms. One said it had been targeted since the start of December but that its controls kept funds and data safe. ERP vendor Kingdee, whose software links companies to their banks, advised direct-connection clients in an urgent notice to add a second confirmation on the bank side, citing warnings from regulators and several banks.",
+      "why_it_matters": "Confirmation from the firms themselves moves this beyond a single Caixin report. Companies that let ERP software send payment orders automatically now face manual checks, which slows treasury operations but closes the gap attackers used.",
+      "key_numbers": [
+        "50+ payment firms targeted (Caixin)",
+        "latest wave on the night of Dec 24"
+      ],
+      "topic": "policy",
+      "entities": [
+        "Kingdee"
+      ],
+      "published_at": "2026-12-27T15:20:24Z",
+      "sources": [
+        {
+          "url": "https://www.nbd.com.cn/articles/2026-12-27/4688388.html",
+          "outlet": "National Business Daily",
+          "lang": "zh",
+          "tier": "press",
+          "title": "多家支付机构银企直联端口遭入侵？有机构回应：近期确实受到攻击"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34798759",
+          "outlet": "The Paper",
+          "lang": "zh",
+          "tier": "press",
+          "title": "国内超50家支付机构银企直连端口遭AI黑客集中入侵，有企业账户数百万元资金被盗划，多家支付机构回应：确实受到攻击"
+        },
+        {
+          "url": "https://www.ithome.com/1/048/264.htm",
+          "outlet": "IT Home",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": "caixin-ai-hackers-bank-enterprise-payment-accounts-50-firms",
+      "confidence_note": "The payment firms are unnamed and confirm attacks, not that AI was used or that money was lost. Kingdee had not answered National Business Daily's request for comment; one source says its notice, reportedly dated Dec 25, circulated as an image and was not found on Kingdee's public channels. Published time is IT Home's; National Business Daily's report was earlier the same day.",
+      "tickers": [],
+      "region": "cn",
+      "score": {
+        "total": 55.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "omdia-nvidia-share-hbm-demand-43pct-2027",
+      "title": "Omdia: Nvidia's share of HBM demand will fall to 43% in 2027, from 57% this year and 71% in 2025",
+      "summary": "Nvidia will account for less than half of global demand for high-bandwidth memory next year, according to an Omdia forecast reported by Korean media on December 27. Its share is seen dropping to 43% in 2027 from 57% in 2026 and 71% in 2025, as Google and other big cloud companies build more of their own AI chips and AMD gains ground. The reports say long-term contracts limit any near-term hit to memory makers, with 2027 HBM prices set 50-90% above this year's, but that weaker Nvidia demand could weigh on prices from 2028.",
+      "why_it_matters": "A broader customer base weakens Nvidia's hold over memory suppliers. It favours Samsung, which has courted Broadcom and AMD, over SK hynix, whose lead was built on Nvidia.",
+      "key_numbers": [
+        "43% of HBM demand in 2027 (forecast)",
+        "57% in 2026",
+        "71% in 2025",
+        "2027 HBM prices +50-90%"
+      ],
+      "topic": "compute",
+      "region": "global",
+      "entities": [
+        "Nvidia",
+        "Omdia",
+        "Samsung Electronics",
+        "SK hynix"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-27T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.fnnews.com/news/202612270900371277",
+          "outlet": "Financial News (Korea)",
+          "lang": "other",
+          "tier": "press",
+          "title": "HBM 엔비디아 독주 끝나나⋯SK하이닉스 따라잡는 삼성"
+        },
+        {
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271341556450875",
+          "outlet": "Daily Construction Economy (Korea)",
+          "lang": "other",
+          "tier": "press",
+          "title": "HBM '엔비디아 과반' 깨진다…SK하이닉스 조기 양산·삼성 고객 다변화"
+        },
+        {
+          "url": "https://www.blockmedia.co.kr/archives/1183995",
+          "outlet": "Block Media",
+          "lang": "other",
+          "tier": "trade",
+          "title": "엔비디아, 내년 고대역폭메모리 수요 비중 43%로 하락 전망"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.5,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "A forecast by one research firm; the Omdia report itself was not seen, and its own publication date is unknown. Read as search summaries of Korean reports. Published time is estimated from the article ID of the earliest report (09:00 Korean time).",
+      "score": {
+        "total": 55.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.6,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.236
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 2.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "deepseek-harness-0-4-0-rc-1-session-search-auxiliary-models",
+      "title": "DeepSeek Harness 0.4.0 reaches release candidate with session search and per-task helper models",
+      "original_title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "summary": "DeepSeek published v0.4.0-rc.1 of its open-source agent framework on GitHub, about nine hours after the alpha.2 build. It adds full-text search across past sessions, lets users assign separate models to jobs such as titles, translation, timelines and automatic review, and supports several local folders in one workspace. The release also expands computer-use and plugin features. Breaking changes include removal of the workflow and Ralph tools and a switch from AgentLoop.create to agents.create.",
+      "why_it_matters": "Sending routine jobs to a cheap model while a stronger one handles the hard work can cut agent costs. Teams building on the framework should test the upgrade first, because the API changes will break existing plugins.",
+      "key_numbers": [
+        "3 pre-releases in about 9 hours"
+      ],
+      "topic": "products",
+      "entities": [
+        "DeepSeek"
+      ],
+      "published_at": "2026-12-26T16:14:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness/releases",
+          "outlet": "DeepSeek (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "v0.4.0-rc.1"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfpnmh6100709.shtml",
+          "outlet": "Sina Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
+        },
+        {
+          "url": "https://m.ithome.com/html/1047995.htm",
+          "outlet": "IT Home",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.4,
+      "novelty": 0.35,
+      "confidence_note": "Read on the GitHub releases page. Published time is the page's display time, taken as UTC; it falls about 5.5 hours before the window, with coverage from 23:00Z on. This is a pre-release. Auxiliary models and multi-folder workspaces first appeared in alpha.1 on Dec 23.",
+      "tickers": [],
+      "follow_up_of": null,
+      "region": "cn",
+      "score": {
+        "total": 54.9,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.35,
+          "credibility": 0.835,
+          "breadth": 0.689,
+          "momentum": 0.689
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "ft-ai-debt-insurance-record-oracle-spacex-softbank-2009",
+      "title": "FT: Cost of insuring AI debt hits a record, with Oracle above 4.2% a year and SpaceX past 3%",
+      "summary": "The cost of insuring AI companies' debt against default has reached a record, the Financial Times reported. According to a StockAnalysis account of the article, protection on Oracle's debt cost more than 4.2% a year in December, up from the 3.56% record of November 25, while SpaceX also hit a record above 3% and SoftBank reached its highest level since 2009. CoreWeave stood above 14% at the end of November. Prices have eased slightly since the peak.",
+      "why_it_matters": "Default swaps are where doubts about debt-funded data centres show up first. Higher spreads can feed into borrowing costs for the companies financing AI capacity, just as OpenAI's lenders and others are already asking for tougher terms.",
+      "key_numbers": [
+        "Oracle: 4.2%+ a year (record)",
+        "SpaceX: 3%+ (record)",
+        "CoreWeave: 14%+ at end-November"
+      ],
+      "topic": "business",
+      "region": "global",
+      "entities": [
+        "Oracle",
+        "SpaceX",
+        "SoftBank",
+        "CoreWeave"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-27T19:28:49Z",
+      "sources": [
+        {
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "outlet": "Financial Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "AI debt insurance cost surges to record level"
+        },
+        {
+          "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/",
+          "outlet": "StockAnalysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Cost to insure Oracle and SpaceX debt hits records, SoftBank's at highest since 2009"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.6,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The FT article is paywalled and was not read; the figures come from one secondary account that cites it. Another outlet put SoftBank's spread at its highest since October 2022, not 2009. Published time is when the FT link reached Hacker News, so the article may be some hours older.",
+      "score": {
+        "total": 52.5,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.4,
+          "credibility": 0.587,
+          "breadth": 0.393,
+          "momentum": 0.583
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "china-intelligent-compute-3-08-million-pflops-nda",
+      "title": "China's AI computing capacity reaches 3.08 million PFLOPS, data bureau says",
+      "original_title": "我国智算规模已达308万PFLOPS",
+      "summary": "China's National Data Administration puts the country's 'intelligent computing' capacity, which mainly means AI accelerators for training and inference, at 3.08 million PFLOPS, China Youth Daily reported. Earlier official counts were 2.59 million at the end of September, 2.45 million at the end of July and 1.59 million at the end of 2025. The bureau also plans to use the national computing network to lower the cost of AI development in 2027.",
+      "why_it_matters": "On these figures capacity has almost doubled in a year despite US chip curbs. The count measures theoretical throughput, so it says little about chip quality or how much of the capacity is in use.",
+      "key_numbers": [
+        "3.08M PFLOPS now",
+        "2.59M at end-September",
+        "1.59M at end-2025"
+      ],
+      "topic": "compute",
+      "entities": [
+        "National Data Administration"
+      ],
+      "published_at": "2026-12-27T09:50:22Z",
+      "sources": [
+        {
+          "url": "http://news.cyol.com/gb/news/articles/2026-12/27/content_4wPLLzsWl7.html",
+          "outlet": "China Youth Daily",
+          "lang": "zh",
+          "tier": "press",
+          "title": "我国智算规模已达308万PFLOPS"
+        },
+        {
+          "url": "https://www.ithome.com/1/048/211.htm",
+          "outlet": "IT Home",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "国家数据局：我国智算规模达 308 万 PFLOPS"
+        },
+        {
+          "url": "https://www.peopleapp.com/column/30053781776-500007832732",
+          "outlet": "People's Daily",
+          "lang": "zh",
+          "tier": "press",
+          "title": "截至9月底，我国智算规模达259万PFLOPS，位居世界第二"
+        },
+        {
+          "url": "https://www.chinanews.com/cj/2026/03-27/10593871.shtml",
+          "outlet": "China News Service",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中国已建成智算规模约159万PFlops 位居全球第二"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.45,
+      "novelty": 0.35,
+      "confidence_note": "China Youth Daily's report is datelined Dec 26 and its page dated Dec 27; published time is IT Home's relay, the earliest timestamp seen. The July and end-2025 counts were stated at FP16 precision, but the new report does not name a precision, so the comparison may not be exact.",
+      "tickers": [],
+      "follow_up_of": null,
+      "region": "cn",
+      "score": {
+        "total": 51.8,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.35,
+          "credibility": 0.834,
+          "breadth": 0.487,
+          "momentum": 0.503
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "nikkei-deepseek-moonshot-huawei-chips-cut-nvidia-reliance",
+      "title": "Nikkei: DeepSeek and Moonshot deepen use of Huawei chips to reduce reliance on Nvidia",
+      "summary": "Nikkei Asia reports that DeepSeek and its peers are working more closely with Huawei semiconductors to speed up development and offset US limits on advanced Nvidia chips. DeepSeek has said its V4.1-Flash-1214 model was trained on both Nvidia GPUs and Huawei's Ascend 950DT, without giving the split. A summary of the report says Moonshot's Kimi K3.2 Flash and MiniMax's M4 are optimised for domestic chips, and cites IDC data putting Huawei at 28% of China's data-centre AI chip market in the first half, against 34% for Nvidia.",
+      "why_it_matters": "Huawei moving from inference into part of a leading lab's training work weakens the case that export curbs alone can hold back Chinese models. Undisclosed training shares mean the real degree of independence is still unknown.",
+      "key_numbers": [
+        "Huawei 28% vs Nvidia 34% of China's data-centre AI chips, H1 2026 (IDC)"
+      ],
+      "topic": "compute",
+      "entities": [
+        "DeepSeek",
+        "Moonshot AI",
+        "Huawei"
+      ],
+      "published_at": "2026-12-27T16:17:00Z",
+      "sources": [
+        {
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+          "outlet": "Nikkei Asia",
+          "lang": "en",
+          "tier": "press",
+          "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance"
+        },
+        {
+          "url": "https://news.aibase.com/flash/890057060648000447",
+          "outlet": "AIbase",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Chinese AI Developers Lean on Huawei Chips, Pushing Ascend Into Model Training"
+        },
+        {
+          "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b21473ae4b03ebf851a26fb.html",
+          "outlet": "China Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "DeepSeek leverages Huawei, Nvidia chips to train upgraded AI model"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "confidence_note": "Nikkei's full text was not readable; its framing comes from the headline and lede in search results. The IDC shares and the Moonshot and MiniMax details come from AIbase's summary of the article. This is a trend piece: DeepSeek's mixed training was disclosed in mid-December (China Daily, Dec 15) and Kimi K3.2 Flash was covered on Dec 22.",
+      "tickers": [],
+      "follow_up_of": null,
+      "region": "cn",
+      "score": {
+        "total": 51.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.773,
+          "breadth": 0.393,
+          "momentum": 0.689
+        },
+        "coverage": 3,
+        "mentions": 2,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "baidu-kunlunxin-space-computing-radiation-hardening-2027-tests",
+      "title": "Baidu explores radiation-hardening its Kunlun AI chips for space, with joint tests due in late 2027",
+      "original_title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+      "summary": "Baidu is working with several space-computing start-ups on adapting its Kunlun AI chips to withstand radiation, Zhang Jiannan, who runs Baidu AI Cloud's space business, said at a Beijing conference on December 26. He expects joint validation to begin in the second half of 2027 and described progress as fairly quick. Baidu has not disclosed the chip model, test method, satellites or partners.",
+      "why_it_matters": "It puts a major Chinese AI chip designer into the orbital-computing race, though at an exploratory stage. Radiation tolerance is a basic hurdle for running commercial AI chips in orbit.",
+      "key_numbers": [
+        "joint validation in H2 2027"
+      ],
+      "topic": "compute",
+      "entities": [
+        "Baidu",
+        "Kunlunxin"
+      ],
+      "tickers": [
+        "9888.HK"
+      ],
+      "published_at": "2026-12-27T14:07:02Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/048/254.htm",
+          "outlet": "IT Home",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8zCohCohSai",
+          "outlet": "iFeng Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "百度昆仑芯联合太空算力公司探索抗辐射改造，预计2027年下半年启动联合验证"
+        },
+        {
+          "url": "https://m.stnn.cc/detail/6b3118008f9d2b19dde35251.html",
+          "outlet": "Sing Tao Global Network",
+          "lang": "zh",
+          "tier": "press",
+          "title": "百度昆仑芯正与太空算力公司联合探索抗辐射改造 预计2027年下半年进行验证"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.3,
+      "novelty": 0.5,
+      "confidence_note": "All coverage traces to one National Business Daily report from the conference; no Baidu announcement was found. Published time is IT Home's relay on Dec 27; the remarks were made on Dec 26.",
+      "follow_up_of": null,
+      "region": "cn",
+      "score": {
+        "total": 48.7,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.487,
+          "momentum": 0.541
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "llama-cpp-bf16-activations-qwen4-prompt-processing-51-53pct",
+      "title": "llama.cpp adds BF16 activations, speeding Qwen4-35B prompt processing by up to 53% on DGX Spark",
+      "summary": "llama.cpp merged an opt-in --act-type bf16 setting on December 27 that keeps intermediate activations in 16-bit instead of 32-bit floats. The author measured prompt processing 51-53% faster for an NVFP4 build of Qwen4-35B-A3B on Nvidia's DGX Spark, but only 3-8% faster across tests on an RTX 5090, with generation speed roughly flat. A separate change that day takes top-k candidates straight from the logits; a reviewer measured 11-16% higher total throughput on two Qwen models with 48 parallel requests.",
+      "why_it_matters": "The gains favour machines short of memory bandwidth, such as desktop AI boxes reading long prompts or codebases. The top-k change helps small servers handling many users at once and does not need a new flag.",
+      "key_numbers": [
+        "+51-53% prompt processing (Qwen4-35B-A3B, DGX Spark)",
+        "+2.8-8.0% on RTX 5090",
+        "+11-16% throughput at 48 requests (top-k change)"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "llama.cpp"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-27T14:53:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33975",
+          "outlet": "llama.cpp (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "llama : opt-in BF16 activations (`--act-type bf16`)"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+          "outlet": "llama.cpp (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "b13733"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/32458",
+          "outlet": "llama.cpp (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "sampling: take top-k candidates straight from the logits when possible"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Benchmarks are from the pull-request author and a reviewer, not independent tests. On an RTX PRO 6000 the reviewer saw 5-19% faster prompt processing but about 7% slower single-stream decoding, which a companion CUDA change merged the same day removed. The top-k gain disappears when GPU sampling is already used. Published time is the release tag's displayed time, assumed UTC. The memory-bandwidth explanation is our inference. No press coverage found.",
+      "score": {
+        "total": 41.9,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.45,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.632
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "openai-codex-sdk-103-merges-python-tools-mid-turn-model-switch",
+      "title": "OpenAI merges a wave of Codex SDK features, including Python function tools and mid-turn model switching",
+      "summary": "OpenAI merged 103 pull requests into the open-source Codex repository on December 27; most of the 75 whose titles we could read concern its Python and TypeScript SDKs. Host applications can expose their own Python functions as tools scoped to one thread, and an experimental call lets a running turn use a different model for its remaining requests. The TypeScript SDK gains mid-turn corrections, file checkpoints, and validated structured output with one optional repair pass. Both SDKs also get per-turn token cost estimates.",
+      "why_it_matters": "The changes move Codex from a command-line tool towards an engine that other software can embed. Switching models mid-turn could let developers send routine steps to a cheaper model without restarting the task.",
+      "key_numbers": [
+        "103 pull requests merged Dec 27",
+        "5 alpha builds listed Dec 27 (0.181.0-alpha.28 to .32)"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-27T09:13:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/openai/codex/pull/71139",
+          "outlet": "OpenAI (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Let Codex call Python functions as thread-scoped tools in the SDK"
+        },
+        {
+          "url": "https://github.com/openai/codex/pull/71218",
+          "outlet": "OpenAI (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Support switching models during a turn in the Python SDK"
+        },
+        {
+          "url": "https://github.com/openai/codex/pull/71131",
+          "outlet": "OpenAI (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Add typed structured output and optional repair to TypeScript SDK runs"
+        },
+        {
+          "url": "https://github.com/openai/codex/pull/71230",
+          "outlet": "OpenAI (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Let TypeScript SDK callers steer a running turn"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Merged code, not an announced release: alpha release pages carry no notes, and we did not confirm which build contains which change. Four pull requests were read in detail; other features come from titles, and 28 of the 103 titles were not seen. The commits are synced by a bot, so the work was probably done earlier. Published time is the approximate merge time of the structured-output change. No press coverage found.",
+      "score": {
+        "total": 38.2,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.45,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.262
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 2.286,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "sunday-times-uk-cyber-responders-ai-attacks-christmas-ransomware-record-1715",
+      "title": "Sunday Times: UK cyber-response teams turn away victims as AI-aided attacks surge over Christmas",
+      "original_title": "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负",
+      "summary": "Hackers using new AI tools are hitting companies hard over the Christmas break, and some officially certified UK incident-response teams are so stretched that they have refused requests for help, the Sunday Times reported, as relayed by IT Home. Monitoring site HackerFeeds counts December as the busiest month for ransomware since its records began in 2021. IT Home found 1,715 organisations listed as claimed victims by December 27, against 1,385 in all of November.",
+      "why_it_matters": "When responders have no spare capacity, breaches last longer and cost more. Companies relying on emergency call-outs rather than a retained team are the most exposed.",
+      "key_numbers": [
+        "1,715 claimed victims in December, to Dec 27",
+        "1,385 in November"
+      ],
+      "topic": "policy",
+      "region": "eu",
+      "entities": [
+        "HackerFeeds",
+        "UK National Cyber Security Centre"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-27T10:24:42Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/048/215.htm",
+          "outlet": "IT Home",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.4,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The Sunday Times article was not found or read; this rests on IT Home's Chinese-language summary. Victim counts are ransomware gangs' own claims, and the link between the record total and AI tools is the newspaper's framing, not a measured figure. Published time is IT Home's.",
+      "score": {
+        "total": 37.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.4,
+          "credibility": 0.25,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": false
+      },
+      "placement": "noted",
+      "rank": 17
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-28",
+      "title": "SK hynix Q4 2026 earnings (calendar estimate; another lists Jan 27, company has not confirmed)",
+      "kind": "earnings",
+      "confidence": "expected",
+      "url": "https://www.investing.com/equities/sk-hynix-inc-earnings"
+    },
+    {
+      "date": "2027-03",
+      "title": "Samsung reportedly to start HBM4E mass production in March 2027 (Korean press; not confirmed)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://www.sedaily.com/article/20126467"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "AgiBot to unveil NORA, billed as a hyper-realistic humanoid robot (14:30 Beijing)",
+      "kind": "launch",
+      "confidence": "confirmed",
+      "url": "https://www.ithome.com/1/048/237.htm"
+    },
+    {
+      "date": "2027-01",
+      "title": "BYD's second batch of God's Eye C city navigation updates (Seagull and others) due by month-end",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://www.ithome.com/1/048/226.htm"
+    }
+  ],
+  "notes": "Quiet Sunday: 17 items. Most news sites could not be opened from the research sandbox, so many facts were cross-checked in search summaries only; each item says so. First published before this window and not covered earlier, so not scored: Orlando Health attributes the cyberattack that took hospital systems offline from Dec 20 to an AI hacking tool, ARTEX, and said on Dec 26 it believes the attack is contained; core systems were not yet restored in the latest reports seen (bleepingcomputer.com). Jensen Huang told the No Priors podcast (Dec 22) that Nvidia is a 'frontier AI model company' and will rent out some hardware (tomshardware.com, Dec 27). A Science study (Dec 24) found 13 chatbot models dropped safe medical advice in 83% of simulated conversations when patients pushed back (techcrunch.com, Dec 26). Epoch AI (Dec 22) estimates laptop-sized open models trail the frontier by about 11 months.",
+  "learn": [
+    {
+      "id": "cds-spread-to-default-probability",
+      "gap": "domain-ai",
+      "title": "Turn a credit-default-swap spread into an implied default probability",
+      "item_ids": [
+        "ft-ai-debt-insurance-record-oracle-spacex-softbank-2009"
+      ],
+      "why_today": "The FT is reported to put the cost of insuring Oracle's debt above 4.2% a year and SpaceX's above 3%, and those prices imply default odds.",
+      "explanation": "A default swap charges a yearly spread s and pays (1 − R) if the borrower defaults, where R is the recovery rate. With a constant default intensity h, fair pricing sets expected premiums equal to expected payouts, which gives h ≈ s/(1 − R), the 'credit triangle'. The chance of default within T years is then 1 − exp(−hT). The recovery rate is assumed, not observed, and it moves the answer a lot: at a 4.2% spread the five-year figure runs from 23% to 41% as R goes from 20% to 60%. These are also risk-neutral probabilities: they include a risk premium and hedging demand, so they usually sit well above real-world default rates. Use them to compare names or dates, not as forecasts.",
+      "math": "h \\approx \\frac{s}{1-R}, \\qquad P(\\tau \\le T) = 1 - e^{-hT}",
+      "python": "import math\n\ndef cds(spread, R=0.40, T=5, r=0.04, n=4):\n    \"\"\"Hazard rate h that makes premium leg = protection leg (flat h, r).\"\"\"\n    def gap(h):\n        prem = prot = 0.0\n        for i in range(1, T * n + 1):\n            t0, t1 = (i - 1) / n, i / n\n            q0, q1 = math.exp(-h * t0), math.exp(-h * t1)\n            d1, dm = math.exp(-r * t1), math.exp(-r * (t0 + t1) / 2)\n            prem += spread * (d1 * q1 / n + dm * (q0 - q1) / (2 * n))\n            prot += (1 - R) * dm * (q0 - q1)\n        return prot - prem\n    lo, hi = 0.0, 5.0\n    for _ in range(80):\n        mid = (lo + hi) / 2\n        lo, hi = (mid, hi) if gap(mid) < 0 else (lo, mid)\n    return lo\n\nprint(\"spread  R    h(triangle)  h(solved)  5y default prob\")\nfor s in (0.03, 0.042, 0.14):\n    for R in (0.2, 0.4, 0.6):\n        h = cds(s, R)\n        print(f\"{s:6.3f} {R:.1f}   {s/(1-R):8.4f}   {h:8.4f}   {1-math.exp(-5*h):8.1%}\")",
+      "minutes": 15
+    },
+    {
+      "id": "bf16-activations-wide-accumulator",
+      "gap": "llm-internals",
+      "title": "See why BF16 activations are safe but a BF16 running sum is not",
+      "item_ids": [
+        "llama-cpp-bf16-activations-qwen4-prompt-processing-51-53pct"
+      ],
+      "why_today": "llama.cpp added an opt-in setting that keeps intermediate activations in 16-bit instead of 32-bit floats, with up to 53% faster prompt processing on one machine.",
+      "explanation": "BF16 keeps float32's 8 exponent bits but only 7 mantissa bits, so the range is almost unchanged while each value carries a relative rounding error of up to 2⁻⁸, about 0.4%. In a dot product those input errors are roughly independent, so they partly cancel and the result stays accurate to a fraction of a percent of its typical size. Rounding the running sum is different: the error scales with the partial sum and enters at every step. In the simulation below that makes the result about 46 times less accurate. In the extreme, a BF16 sum of ones stops at 256, because 257 cannot be represented and the tie rounds back down. That is why kernels store and move BF16 but accumulate in 32 bits. The halved traffic helps most when memory bandwidth, not arithmetic, is the bottleneck.",
+      "math": "\\mathrm{fl}(x) = x(1+\\delta), \\quad |\\delta| \\le 2^{-8}",
+      "python": "import numpy as np\nrng = np.random.default_rng(0)\n\ndef bf16(x):\n    \"\"\"Round float32 to bfloat16 (8-bit exponent, 7-bit mantissa), ties to even.\"\"\"\n    b = np.asarray(x, np.float32).view(np.uint32).astype(np.uint64)\n    b = b + 0x7FFF + ((b >> 16) & 1)\n    return ((b >> 16) << 16).astype(np.uint32).view(np.float32)\n\nx = rng.normal(size=100_000).astype(np.float32)\nprint(\"max relative rounding error\", np.max(np.abs(bf16(x) - x) / np.abs(x)), \"bound\", 2**-8)\n\nn = 4096\na, w = rng.normal(size=(2, 500, n)).astype(np.float32)\nexact = np.sum(a.astype(np.float64) * w, axis=1)\nwide = np.sum(bf16(a).astype(np.float64) * w, axis=1)      # BF16 inputs, wide accumulator\nacc = np.zeros(500, np.float32)                             # BF16 accumulator as well\nfor j in range(n):\n    acc = bf16(acc + bf16(a[:, j]) * w[:, j])\nscale = np.sqrt(n)                                          # typical size of the dot product\nprint(\"RMS error / scale, wide accumulator:\", np.sqrt(np.mean((wide - exact)**2)) / scale)\nprint(\"RMS error / scale, BF16 accumulator:\", np.sqrt(np.mean((acc - exact)**2)) / scale)\n\ns = np.float32(0)                                           # stagnation: add 1.0 a thousand times\nfor _ in range(1000):\n    s = bf16(s + np.float32(1))\nprint(\"sum of 1000 ones in BF16:\", s)",
+      "minutes": 15
+    }
+  ]
+}
