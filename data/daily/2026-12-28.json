@@ -1,0 +1,1578 @@
+{
+  "date": "2026-12-28",
+  "window": {
+    "start": "2026-12-27T21:48:00Z",
+    "end": "2026-12-28T21:48:00Z"
+  },
+  "tldr": [
+    "Trump said he will not sign the chip Export Controls Modernization Act, which passed the House 331–0, but will let it become law around January 1. China repeated its threat of countermeasures. SK hynix fell 3.7% and the Nasdaq 0.4%.",
+    "China's legislature began reviewing the country's first comprehensive AI law: a draft of 81 articles with special rules for 'key AI', a term not defined in the coverage seen.",
+    "The Pentagon is removing Chinese memory maker CXMT from its list of Chinese military companies after an appeals-court ruling in another firm's case. Singapore charged Megaspeed over 576 servers with Nvidia chips worth about $161.8 million."
+  ],
+  "items": [
+    {
+      "id": "trump-will-not-sign-chip-export-act-becomes-law-without-signature",
+      "title": "Trump refuses to sign the AI chip export bill but will let it become law without his signature",
+      "summary": "President Trump posted on Truth Social on Sunday, December 27, that he will not sign the Export Controls Modernization Act of 2026 but will let it go forward, three days after saying he would sign it. He called the bill unnecessary and harmful to US-China relations. He said China had been preparing to double its US farm purchases and that 'all of that is DEAD'. A bill the president neither signs nor vetoes within 10 days, Sundays excluded, becomes law; AP and Reuters put that at January 1. The package combines the AI Overwatch, MATCH and Chip Security acts, covering AI chip sales, chipmaking tools and checks against chip diversion.",
+      "why_it_matters": "The veto question is settled, so attention moves to how the administration applies a law its president openly opposes. Allies' chip-tool makers and Beijing's promised countermeasures are the next pressure points.",
+      "key_numbers": [
+        "Becomes law about Jan 1",
+        "331-0 House vote on Dec 21",
+        "10-day signing window"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "White House",
+        "Donald Trump",
+        "US Congress"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-27T21:50:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump says he will let export control bill become law without his signature"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-215410752.html",
+          "outlet": "AP via Yahoo News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump says he won’t sign chips export control bill but it can become law without him"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+          "outlet": "NBC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law"
+        },
+        {
+          "url": "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/",
+          "outlet": "The Spokesman-Review (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump will not sign China AI chip bill but will let it become law"
+        },
+        {
+          "url": "https://www.trumpstruth.org/statuses/44092",
+          "outlet": "Trump's Truth (archive of Truth Social posts)",
+          "lang": "en",
+          "tier": "social",
+          "title": "Donald J. Trump: \"I am not going to sign the Export Controls Modernization Act of 2026 because..."
+        }
+      ],
+      "coverage": 15,
+      "impact": 0.9,
+      "novelty": 0.7,
+      "follow_up_of": "white-house-text-chip-export-bill-taiwan-attack-inevitable-axios",
+      "confidence_note": "Article pages could not be opened from the sandbox; facts come from search summaries of the linked results. Publication time is an estimate: an AP copy appears to be stamped about 21:54Z on Dec 27, so the post itself may fall minutes before the window. The farm-purchase claim is Trump's; no Chinese confirmation was seen.",
+      "score": {
+        "total": 82.8,
+        "components": {
+          "impact": 0.9,
+          "novelty": 0.7,
+          "credibility": 0.834,
+          "breadth": 0.918,
+          "momentum": 0.689
+        },
+        "coverage": 15,
+        "mentions": 2,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "china-draft-ai-law-81-articles-npcsc-first-reading",
+      "title": "China's first comprehensive AI law goes to the legislature: 81 articles, special rules for 'key AI'",
+      "original_title": "人工智能法草案提请全国人大常委会会议初次审议",
+      "summary": "A draft Artificial Intelligence Law was submitted on Dec 28 to the National People's Congress Standing Committee for a first reading, state media reported. It has six chapters and 81 articles covering development, tiered and categorised governance, international cooperation and legal liability. It sets special provisions for governing 'key AI' (关键人工智能) and liability for failing safety duties or endangering the security of AI itself. The full text was not public in the coverage seen, so the scope of 'key AI' and the size of penalties are unknown.",
+      "why_it_matters": "China has so far regulated AI through separate administrative measures; a basic law would put them under one framework. A first reading is not passage: bills usually get three readings.",
+      "key_numbers": [
+        "6 chapters, 81 articles",
+        "First reading Dec 28"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "National People's Congress Standing Committee"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T01:30:00Z",
+      "sources": [
+        {
+          "url": "http://society.people.com.cn/n1/2026/1228/c1008-40859091.html",
+          "outlet": "People's Daily Online",
+          "lang": "zh",
+          "tier": "press",
+          "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34800837",
+          "outlet": "The Paper",
+          "lang": "zh",
+          "tier": "press",
+          "title": "人工智能法草案提请全国人大常委会会议初次审议"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyp0251899.shtml",
+          "outlet": "Sina Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "人工智能法草案提请全国人大常委会会议初次审议"
+        },
+        {
+          "url": "https://money.udn.com/money/story/5603/9965821",
+          "outlet": "Economic Daily News (Taiwan)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "大陸AI法草案首度送審 擬對「關鍵AI」制定特別規範"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.8,
+      "novelty": 0.85,
+      "follow_up_of": null,
+      "confidence_note": "Fetches were blocked in this environment, so facts come from search summaries, not the opened pages. Date (Dec 28) confirmed by several outlets, most of them carrying Xinhua's report; the hour is estimated. No official NPC page was seen.",
+      "score": {
+        "total": 80.2,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.85,
+          "credibility": 0.834,
+          "breadth": 0.811,
+          "momentum": 0.632
+        },
+        "coverage": 10,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "pentagon-removes-cxmt-1260h-list-hesai-ruling",
+      "title": "Pentagon removes Chinese memory maker CXMT from its military-company list, citing a court ruling",
+      "original_title": "刚刚，长鑫存储被美国移出1260H名单！",
+      "summary": "A Federal Register notice made public on Dec 28, and due for formal publication on Dec 29, shows the US Defense Department removing CXMT from its Section 1260H list of 'Chinese military companies'. The department cited an Aug 18 appeals-court ruling in lidar maker Hesai's case, which faulted the process used to relist that company. The removal is without prejudice, so CXMT can be listed again. Memory shares fell on the news, with Micron reported down more than 3% in early trading.",
+      "why_it_matters": "Delisting removes a reputational and procurement barrier for China's largest DRAM maker, a potential extra supplier in a tight memory market. It does not change Commerce Department export controls.",
+      "key_numbers": [
+        "Notice due for publication Dec 29",
+        "Based on Aug 18 D.C. Circuit ruling",
+        "Micron down more than 3% early"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "CXMT",
+        "US Department of Defense"
+      ],
+      "tickers": [
+        "688825.SS"
+      ],
+      "published_at": "2026-12-28T13:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.icsmart.cn/145800/",
+          "outlet": "芯智讯 (ICsmart)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "刚刚，长鑫存储被美国移出1260H名单！"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5104688",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Memory stocks slide as Pentagon removes China's CXMT from Section 1260H list"
+        },
+        {
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5686352",
+          "outlet": "Liberty Times (Taiwan)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "美國防部將長鑫移出中國軍工黑名單 記憶體股下挫、費半跌1％"
+        },
+        {
+          "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-28/micron-mu-opens-lower-pentagon-removes-cxmt-1260h-list",
+          "outlet": "Trend and Ticker",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Micron stock falls as Pentagon removes CXMT from 1260H list"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.75,
+      "novelty": 0.75,
+      "follow_up_of": null,
+      "confidence_note": "Fetches were blocked in this environment, so facts come from search summaries, not the opened pages. The Federal Register notice itself was not found. Time estimated from 'evening of Dec 28 Beijing time' and US premarket coverage. One Chinese report names Huawei instead of Hesai as the plaintiff; most say Hesai. Micron's fall is given as 3% or 5.69% depending on outlet and time. CXMT was also briefly dropped in February 2026 before that notice was withdrawn. One outlet's closing report has Micron down 1.8%.",
+      "score": {
+        "total": 74.7,
+        "components": {
+          "impact": 0.75,
+          "novelty": 0.75,
+          "credibility": 0.773,
+          "breadth": 0.811,
+          "momentum": 0.583
+        },
+        "coverage": 10,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "singapore-charges-megaspeed-576-nvidia-servers-161-8m",
+      "title": "Singapore charges Megaspeed over 576 Nvidia-chip servers worth $161.8M; case adjourned to Feb 22",
+      "summary": "Singapore charged Megaspeed International, a former large Nvidia customer, on Monday with two counts under its proceeds-of-crime law. Police allege it conspired with Aperia International to transfer 576 servers containing Nvidia chips to Superphi between January and May 2024: 512 Dell servers worth about $142.8 million and 64 Asus servers worth about $19 million. Megaspeed's lawyers asked for time to study the charges and the case was adjourned to February 22, 2027. Megaspeed has denied wrongdoing. Police said five people and seven companies have now been charged in the wider case and that investigations continue.",
+      "why_it_matters": "The charges put specific transactions and values on Singapore's case against Megaspeed, which is also named in a US smuggling investigation. The charges concern criminal proceeds rather than export rules, and Nvidia is not charged.",
+      "key_numbers": [
+        "576 servers",
+        "About $161.8M",
+        "2 charges",
+        "5 people and 7 companies charged so far",
+        "Next hearing Feb 22, 2027",
+        "Max fine S$1M or twice the proceeds"
+      ],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "Megaspeed",
+        "Aperia International",
+        "Superphi",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T02:12:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds"
+        },
+        {
+          "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+          "outlet": "NBC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Singapore formally charges Megaspeed with conspiring to illegally transfer Nvidia chips"
+        },
+        {
+          "url": "https://www.rappler.com/technology/singapore-prosecutors-charge-megaspeed-case-nvidia-chips/",
+          "outlet": "Rappler (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
+        },
+        {
+          "url": "https://qz.com/singapore-megaspeed-charges-nvidia-servers-122826",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Singapore charges Megaspeed over $161.8 million in Nvidia servers"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/28/singapore-Megaspeed-charged/1301798433389",
+          "outlet": "UPI",
+          "lang": "en",
+          "tier": "press",
+          "title": "Singapore charges Megaspeed in Nvidia chip investigation"
+        }
+      ],
+      "coverage": 14,
+      "impact": 0.6,
+      "novelty": 0.6,
+      "follow_up_of": "singapore-appoints-inspector-megaspeed-companies-act-change-law",
+      "confidence_note": "Article pages could not be opened from the sandbox; facts come from search summaries of the linked results. The police statement itself was not opened. Time is taken from the apparent stamp of a syndicated Reuters copy.",
+      "score": {
+        "total": 69.0,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.903,
+          "momentum": 0.583
+        },
+        "coverage": 14,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "china-mfa-mao-ning-trump-unsigned-chip-export-act-countermeasures",
+      "title": "Beijing repeats threat of countermeasures after Trump says he will let the chip bill become law unsigned",
+      "original_title": "特朗普称不会签署相关芯片法案，外交部回应",
+      "summary": "Foreign ministry spokesperson Mao Ning said on Dec 28 that the US must not put the Export Controls Modernization Act into effect, or China 'will resolutely take countermeasures'. Mao Ning said it seriously departs from the consensus between the two presidents and would hit global chip supply chains and AI cooperation. The question followed Trump's Dec 27 post saying he will not sign the bill but will let it complete the process. Chinese reports expect it to become law automatically on about Jan 1.",
+      "why_it_matters": "Trump's refusal to sign does not stop the law, and Beijing's response shows it is treating implementation, not the signature, as the trigger for retaliation.",
+      "key_numbers": [
+        "Expected to become law about Jan 1, 2027"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "China Ministry of Foreign Affairs",
+        "Donald Trump"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T07:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.fmprc.gov.cn/fyrbt_673021/jzhsl_673025/202612/t20261228_12087380.shtml",
+          "outlet": "China Ministry of Foreign Affairs",
+          "lang": "zh",
+          "tier": "primary",
+          "title": "2026年12月28日外交部发言人毛宁主持例行记者会"
+        },
+        {
+          "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_28_914288.shtml",
+          "outlet": "Guancha",
+          "lang": "zh",
+          "tier": "press",
+          "title": "特朗普称不会签署相关芯片法案，外交部回应"
+        },
+        {
+          "url": "https://www.jiemian.com/article/15495486.html",
+          "outlet": "Jiemian",
+          "lang": "zh",
+          "tier": "press",
+          "title": "特朗普称不会签署相关芯片法案，外交部回应"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.7,
+      "novelty": 0.45,
+      "follow_up_of": "china-mofcom-vows-countermeasures-trump-to-sign-chip-export-act-dec25",
+      "confidence_note": "Fetches were blocked in this environment, so facts come from search summaries, not the opened pages. Date confirmed by the ministry's page title and several outlets; hour estimated from the usual briefing slot. The quotation is translated from a search summary.",
+      "score": {
+        "total": 67.5,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.45,
+          "credibility": 0.879,
+          "breadth": 0.736,
+          "momentum": 0.541
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "moore-threads-mtt-s6000-t1000-announcement-musa-conference",
+      "title": "Moore Threads to unveil flagship S6000 training GPU and T1000 inference chip at Dec 29–30 event",
+      "original_title": "摩尔线程，拟发布AI新产品",
+      "summary": "Moore Threads said in an exchange filing on Dec 28 that it will launch the MTT S6000, a flagship GPU for training and running large models in the cloud, and the MTT T1000, a data-centre inference GPU. The MTT S180 and MTT X500 graphics cards are also planned, along with a technical design for clusters of 100,000 cards. The launch is set for its MUSA developer conference in Beijing on Dec 29–30. The company warned that the products have no sales revenue yet and are still in talks with some key customers.",
+      "why_it_matters": "It adds a new domestic training GPU just as US chip rules are about to tighten. No memory, compute or power figures had been published in the coverage seen.",
+      "key_numbers": [
+        "4 new GPUs",
+        "100,000-card cluster design",
+        "Conference Dec 29–30"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Moore Threads"
+      ],
+      "tickers": [
+        "688795.SS"
+      ],
+      "published_at": "2026-12-28T13:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.stcn.com/article/detail/4399181.html",
+          "outlet": "Securities Times",
+          "lang": "zh",
+          "tier": "press",
+          "title": "摩尔线程，拟发布AI新产品"
+        },
+        {
+          "url": "https://www.nbd.com.cn/articles/2026-12-28/4689611.html",
+          "outlet": "National Business Daily",
+          "lang": "zh",
+          "tier": "press",
+          "title": "国产GPU龙头摩尔线程，拟发四款GPU新品，前三季度营收增逾3倍"
+        },
+        {
+          "url": "https://finance.jrj.com.cn/2026/12/28223359685543.shtml",
+          "outlet": "JRJ",
+          "lang": "zh",
+          "tier": "press",
+          "title": "摩尔线程拟发布MTT S6000等新产品，新产品尚未形成销售收入"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.55,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Fetches were blocked in this environment, so facts come from search summaries, not the opened pages. Date confirmed by dated URLs at several outlets; hour estimated (the JRJ URL suggests about 22:33 Beijing time). The filing itself was not opened. This is a pre-announcement, with the launch due after the window.",
+      "score": {
+        "total": 63.2,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.583
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "orlando-health-artex-ai-attack-epic-restoration-begins",
+      "title": "Orlando Health starts restoring patient records after attack it blames on AI hacking tool Artex",
+      "summary": "Orlando Health said in a December 27 update that it expected to begin reloading hospital patient census data into its Epic records system that evening, then test one facility before wider use. It gave no date for full restoration. The group, which runs 28 hospitals in Florida, Alabama and Puerto Rico, took systems down around December 20-21. It attributes the attack to Artex, an open-source AI security-testing tool that criminals have repurposed, and said on December 26 it believed the attack was contained. It has not said whether patient data was taken. The FBI warned about Artex in a November 13 alert.",
+      "why_it_matters": "It shows an AI-agent attack tool being blamed for a days-long outage at a large hospital group. The FBI says some Artex intrusions went from first targeting to privileged access in under three hours, which leaves defenders little time to react.",
+      "key_numbers": [
+        "28 hospitals",
+        "15 free-standing emergency rooms",
+        "Under 3 hours to privileged access in some cases (FBI)"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Orlando Health",
+        "Artex",
+        "FBI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.orlandohealth.com/updates",
+          "outlet": "Orlando Health",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Updates"
+        },
+        {
+          "url": "https://healthsystemcio.com/2026/12/28/orlando-health-epic-restoration/",
+          "outlet": "healthsystemCIO",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Epic Restoration at Orlando Health Starts With Census"
+        },
+        {
+          "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restoring-epic-after-ai-enabled-cyberattack/",
+          "outlet": "Becker's Hospital Review",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Orlando Health restoring EHR after AI-enabled cyberattack"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+          "outlet": "BleepingComputer",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+        },
+        {
+          "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/fbi-warns-ai-hacking-tool-targets-healthcare-9-other-sectors/",
+          "outlet": "Becker's Hospital Review",
+          "lang": "en",
+          "tier": "trade",
+          "title": "FBI warns AI hacking tool targets healthcare, 9 other sectors"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Article pages could not be opened from the sandbox; facts come from search summaries of the linked results. The attack was first reported before the window (Orlando Health named Artex on Dec 24); only the start of record restoration is new, and the published time is an estimate for that update. The Artex attribution rests on Orlando Health's own account.",
+      "score": {
+        "total": 61.5,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.775,
+          "breadth": 0.811,
+          "momentum": 0.632
+        },
+        "coverage": 10,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "taiwan-china-respond-trump-chip-bill-post-part-of-china",
+      "title": "Taiwan rejects Trump's description of it as part of China in his chip-bill post",
+      "summary": "Taiwan's foreign ministry said on Monday that Taiwan and China are not subordinate to each other and that China has never ruled Taiwan. It was responding to Trump's Sunday post on the chip export bill, which referred to Taiwan as part of China, at odds with long-standing US policy. Asked about the post in Beijing, foreign ministry spokesperson Mao Ning said how the Taiwan question is resolved 'is a matter for the Chinese people themselves'.",
+      "why_it_matters": "Taiwan makes most of the advanced chips the law covers, so US language on its status matters to the whole AI supply chain.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "Taiwan",
+        "White House"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T08:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/trump-calls-taiwan-part-china-123622458.html",
+          "outlet": "Yahoo News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump calls Taiwan part of China, and is met with pushback by the island"
+        },
+        {
+          "url": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/",
+          "outlet": "TimesLIVE",
+          "lang": "en",
+          "tier": "press",
+          "title": "Trump will not sign China AI chip bill, but will let it become law"
+        },
+        {
+          "url": "https://mezha.net/eng/news/mezha-e053c3c1a080570ae3d6d75f_taiwan_pushes_back",
+          "outlet": "Mezha",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Taiwan pushes back after Trump calls it part of China"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": "white-house-text-chip-export-bill-taiwan-attack-inevitable-axios",
+      "confidence_note": "Article pages could not be opened from the sandbox; facts come from search summaries of the linked results. Publication time is an estimate (the Yahoo copy appears stamped 12:36Z on Dec 28).",
+      "score": {
+        "total": 61.3,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "anthropic-claude-desktop-umber-finch-device-check-removed",
+      "title": "Anthropic removes undisclosed device-check module from Claude Desktop after spyware accusations",
+      "summary": "Anthropic disabled a hidden component called 'Umber Finch' in Claude Desktop, and version 20.3155.2 for Windows and macOS no longer contains it, press reports and outside researchers say. A developer known as Wild Variable had found that the encrypted module ran 153 system queries and produced a report with 136 data fields. Anthropic engineer Addy Osmani said on X that it was a test on some accounts to catch account farms and people reselling access to Claude, and that it did not read users' chats.",
+      "why_it_matters": "Desktop AI agents ask for broad access to a user's machine, so undisclosed device checks are a trust problem for companies deploying them. It also shows how far Anthropic will go to detect resellers of Claude access.",
+      "key_numbers": [
+        "153 system queries",
+        "136 data fields",
+        "removed in version 20.3155.2"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-28T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "outlet": "BleepingComputer",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic removes Claude app system scanner after privacy backlash"
+        },
+        {
+          "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+          "outlet": "Gizmodo",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop"
+        },
+        {
+          "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+          "outlet": "Decrypt",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test"
+        },
+        {
+          "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+          "outlet": "Android Authority",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic removes hidden device scanner from Claude"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.55,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries. The removal and most coverage are dated Dec 28; the time is an estimate. Sources disagree on when the finding was first published (Dec 25 or Dec 27), and on whether the module could count key presses and mouse input or read keystrokes. The query and field counts come from the researcher's offline test. No formal company statement was found, only Osmani's X posts.",
+      "score": {
+        "total": 61.1,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.6,
+          "credibility": 0.691,
+          "breadth": 0.811,
+          "momentum": 0.383
+        },
+        "coverage": 10,
+        "mentions": 2,
+        "baseline": 3.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "dexmal-dm1-flash-5b-open-robot-foundation-model",
+      "title": "Robotics firm 原力灵机 open-sources DM1-Flash, a 5B robot model claiming 62.9% success on unseen tasks",
+      "original_title": "原力灵机DM1-Flash正式发布并开源",
+      "summary": "Chinese embodied-AI company 原力灵机 released DM1-Flash on Dec 28, a 5-billion-parameter general robot model, with weights and inference code on GitHub and Hugging Face. The company says it was pretrained on more than 1 million hours of robot data and learns vision, language, reasoning and action together. In its own zero-shot tests on real robots, the model succeeded in 336 of 534 trials across 178 tasks, or 62.92%, against 24.16% for the earlier DM0.5. Turning on reasoning added 8.05 points, the company says.",
+      "why_it_matters": "It adds a fairly small, openly available model for robot developers. All results are the company's own and have not been independently checked.",
+      "key_numbers": [
+        "5B parameters",
+        "62.92% success (336/534 trials)",
+        "DM0.5: 24.16%",
+        "1M+ hours of training data"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "原力灵机"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T05:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.jiemian.com/article/15494955.html",
+          "outlet": "Jiemian",
+          "lang": "zh",
+          "tier": "press",
+          "title": "原力灵机DM1-Flash正式发布并开源"
+        },
+        {
+          "url": "https://news.pedaily.cn/202612/573769.shtml",
+          "outlet": "PEdaily",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "原力灵机开源DM1-Flash：50亿参数具身基模，让机器人边想边做"
+        },
+        {
+          "url": "https://www.163.com/tech/article/LF89F17O00098IEO.html",
+          "outlet": "NetEase Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "原力灵机发布并开源通用机器人基础模型DM1-Flash"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.45,
+      "novelty": 0.55,
+      "follow_up_of": null,
+      "confidence_note": "Fetches were blocked in this environment, so facts come from search summaries, not the opened pages. Date confirmed by dated 10jqka URLs; hour estimated. Some outlets write DM1.0-Flash. The company's English name was not confirmed, so the Chinese name is used. The repository pages were not opened.",
+      "score": {
+        "total": 59.6,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.55,
+          "credibility": 0.773,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "china-ai-stocks-dec28-zhipu-down-19pct-minimax-down-11pct-hstech-down-3-5pct",
+      "title": "China AI stocks Dec 28: Zhipu plunges 19.3%, MiniMax 11.1%; Hang Seng Tech −3.5%, STAR 50 −1.8%",
+      "original_title": "恒生科技指数，失守3500点",
+      "summary": "Hong Kong's AI shares sank as trading resumed after Christmas. Zhipu closed down 19.32% at HK$380 and MiniMax down 11.13% at about HK$230, while the Hang Seng Tech index lost 3.48% to 3,495.72 and the Hang Seng 1.38% to 22,383.55. SMIC fell 5.63% in Hong Kong and 5.15% in Shanghai, Alibaba 3.04% and Tencent 2.01%. In mainland trading the STAR 50 lost 1.83% to 1,212.07 and Cambricon 1.64%.",
+      "why_it_matters": "The model makers fell several times as much as the index. Media pointed to the US chip bill and a 9% weekly drop in OpenRouter token use, but no company-specific cause was confirmed.",
+      "key_numbers": [
+        "Zhipu −19.32% to HK$380",
+        "MiniMax −11.13%",
+        "Hang Seng Tech −3.48% to 3,495.72",
+        "STAR 50 −1.83% to 1,212.07",
+        "SMIC −5.63% (HK)",
+        "Cambricon −1.64%"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Zhipu",
+        "MiniMax",
+        "SMIC",
+        "Cambricon"
+      ],
+      "tickers": [
+        "2513.HK",
+        "0100.HK",
+        "0981.HK",
+        "688256.SS"
+      ],
+      "published_at": "2026-12-28T08:15:00Z",
+      "sources": [
+        {
+          "url": "http://stock.10jqka.com.cn/20261228/c683343284.shtml",
+          "outlet": "10jqka",
+          "lang": "zh",
+          "tier": "press",
+          "title": "恒生科技指数，失守3500点"
+        },
+        {
+          "url": "https://36kr.com/newsflashes/4131610042050051?f=rss",
+          "outlet": "36Kr",
+          "lang": "zh",
+          "tier": "press",
+          "title": "恒指收跌1.38%，恒生科技指数跌3.48%"
+        },
+        {
+          "url": "https://news.futunn.com/en/post/1008376413/hk-stocks-hang-seng-index-closes-down-313-points-chip",
+          "outlet": "Futu News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Hang Seng Index closes down 313 points; chip and AI large-model stocks under pressure"
+        },
+        {
+          "url": "https://m.21jingji.com/article/20261228/herald/1db4df6d4c76120de0e31eaff2f3057b.html",
+          "outlet": "21st Century Business Herald",
+          "lang": "zh",
+          "tier": "press",
+          "title": "【焦点复盘】科创50缩量跌1.83%，两市成交额刷新1年半地量"
+        },
+        {
+          "url": "https://www.sohu.com/a/1120939863_115377",
+          "outlet": "Sohu",
+          "lang": "zh",
+          "tier": "press",
+          "title": "12月28日中芯国际跌5.15%，科创50ETF华夏基金重仓该股"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": "china-ai-stocks-dec23-zhipu-down-7pct-minimax-up-6pct-hstech-up-1-3pct-star50-down-2-7pct",
+      "confidence_note": "Fetches were blocked in this environment, so facts come from search summaries, not the opened pages. Index closes and the Zhipu, MiniMax and SMIC moves matched across at least two searches. Cambricon's −1.64% (839.98 yuan) is from an 'as of publication' report whose turnover matches the full-day figure, so it is probably the close. MiniMax's price is from one summary. The cause of the fall is media interpretation.",
+      "score": {
+        "total": 59.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.811,
+          "momentum": 0.471
+        },
+        "coverage": 10,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "asia-chip-stocks-dec28-kospi-2pct-sk-hynix-3-7pct-taiex-0-45pct-nikkei-below-60000",
+      "title": "Asian chip stocks fall Dec 28: SK hynix -3.7%, Samsung -2.7%, Kioxia -3.2%; TSMC flat",
+      "summary": "South Korea's KOSPI closed down 2.05% at 5,139.09 on Monday after Trump said he would let the US chip export bill become law. Samsung Electronics fell 2.72% to 178,700 won and SK hynix 3.74% to 1,134,000 won. Japan's Nikkei 225 lost 297.77 points to 59,947.27, its first close below 60,000 since December 17, with Kioxia down 3.24% to ¥8,560 and Advantest down 1.07%. Taiwan's Taiex slipped 169.68 points, or 0.45%, to 37,870.34, while TSMC ended unchanged at NT$2,120.",
+      "why_it_matters": "Memory makers took the largest losses, while TSMC held. Korean individual investors did the selling; foreign and institutional investors were net buyers.",
+      "key_numbers": [
+        "KOSPI -2.05% to 5,139.09",
+        "SK hynix -3.74%",
+        "Samsung -2.72%",
+        "Nikkei -297.77 to 59,947.27",
+        "Kioxia -3.24%",
+        "Taiex -0.45%; TSMC flat at NT$2,120"
+      ],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "SK hynix",
+        "Samsung",
+        "Kioxia",
+        "TSMC"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "285A.T",
+        "2330.TW"
+      ],
+      "published_at": "2026-12-28T06:30:00Z",
+      "sources": [
+        {
+          "url": "https://en.fnnews.com/news/202612281553229969",
+          "outlet": "Financial News (Korea)",
+          "lang": "en",
+          "tier": "press",
+          "title": "South Korea's KOSPI Falls 2.05% Below 5,140 as Semiconductor Stocks Slide"
+        },
+        {
+          "url": "https://en.sedaily.com/market/2026/12/28/retail-investors-dump-18-trillion-won-of-samsung-sk-hynix",
+          "outlet": "Seoul Economic Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Retail Investors Dump 1.8 Trillion Won of Samsung, SK hynix as KOSPI Falls 2%"
+        },
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOFL282B30Y6A221C2000000/",
+          "outlet": "Nikkei",
+          "lang": "other",
+          "tier": "press",
+          "title": "東証大引け 日経平均は続落、6万円割れ 米半導体輸出規制を懸念"
+        },
+        {
+          "url": "https://limo.media/articles/-/156495",
+          "outlet": "LIMO",
+          "lang": "other",
+          "tier": "press",
+          "title": "フジクラ+2.09％高、キオクシアは▲3.24％と3日続落「半導体・AI関連株7選」28日の終値・騰落まとめ"
+        },
+        {
+          "url": "https://finance.ettoday.net/news/3295904",
+          "outlet": "ETtoday",
+          "lang": "zh",
+          "tier": "press",
+          "title": "台股收跌170點 台積電收平盤價2120元"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.4,
+      "novelty": 0.3,
+      "follow_up_of": "asia-chip-stocks-dec24-taiex-2-1pct-tsmc-2-7pct-kospi-0-4pct-kioxia-falls",
+      "confidence_note": "Article pages could not be opened from the sandbox; facts come from search summaries of the linked results. The closing figures agree arithmetically with the previous closes in the Dec 24 item. TradingKey gives slightly different Samsung and SK hynix figures. Published time is the Seoul close.",
+      "original_title": "東証大引け 日経平均は続落、6万円割れ 米半導体輸出規制を懸念",
+      "score": {
+        "total": 51.9,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.777,
+          "momentum": 0.354
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "openai-ads-cover-free-chatgpt-users-2027-ft",
+      "title": "FT: OpenAI aims for ads to cover the cost of all free ChatGPT users in 2027",
+      "summary": "OpenAI expects advertising revenue to cover the cost of serving all its free ChatGPT users worldwide in 2027, the Financial Times reported, according to several outlets; one attributes the goal to a person familiar with the company's plans. ChatGPT has about 1.2 billion weekly users, and OpenAI said in October that its ad platform was available in 89 countries. The cost of a free user has not been disclosed.",
+      "why_it_matters": "If the target is met, free usage would stop being a drain that subscriptions, the API and investors must fund, which matters for a possible 2027 IPO. It would also tie ChatGPT's reach more closely to ad demand.",
+      "key_numbers": [
+        "1.2B weekly ChatGPT users",
+        "Ad platform in 89 countries",
+        "Target year: 2027"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://thedeepdive.ca/openai-reportedly-bets-on-ads-in-2027-to-cover-free-chatgpt-costs/",
+          "outlet": "The Deep Dive",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Reportedly Bets on Ads in 2027 to Cover Free ChatGPT Costs"
+        },
+        {
+          "url": "https://huggingnews.com/ai/openai-aims-to-fund-all-free-user-costs-with-ads-by-2027-1813fb8e",
+          "outlet": "Hugging News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Aims to Fund All Free User Costs With Ads by 2027"
+        },
+        {
+          "url": "https://fourweekmba.com/free-chatgpt-needs-5-dollars-a-user-from-ads-peak-pace-2-73/",
+          "outlet": "FourWeekMBA",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Free ChatGPT Needs $5 a User From Ads; Peak Pace Is $2.73"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "The FT article itself was not seen and its URL is not cited; everything comes from search summaries of outlets repeating it, so these are not independent confirmations. They date the FT report to Monday, Dec 28; the time is an estimate.",
+      "score": {
+        "total": 51.1,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.578,
+          "breadth": 0.487,
+          "momentum": 0.471
+        },
+        "coverage": 4,
+        "mentions": 2,
+        "baseline": 2.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "reuters-ex-openai-anthropic-researchers-declarations-gpt-5-6-hugging-face-review",
+      "title": "Reuters: Ex-OpenAI and Anthropic researchers give new detail on alleged weakened safety checks",
+      "summary": "Reuters reported on sworn declarations by AI researchers filed in the suit by Rhode Island, Kentucky, New Hampshire and New Mexico, which seeks to halt more advanced models without independent safety reviews. Former OpenAI researcher Balesni says its internal review of the Hugging Face incident covered only about 10% of the agent transcripts. Another account cites an internal post calling the then-upcoming GPT-5.6 Sol 'the most misaligned model OpenAI has ever released'. Mrinank Sharma says Anthropic released Claude Opus 4 despite staff concerns about misuse. OpenAI and Anthropic dispute the claims, and Reuters could not verify them.",
+      "why_it_matters": "The states are using insiders' accounts to argue that voluntary safety rules bend under competition. The claims are untested, but they add detail on specific incidents ahead of responses to the injunction motion, due around December 30.",
+      "key_numbers": [
+        "4 states suing",
+        "About 10% of transcripts reviewed, per one declaration",
+        "7 current and former researchers, per one report"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-28T17:07:00Z",
+      "sources": [
+        {
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-28/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+          "outlet": "U.S. News (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Former OpenAI, Anthropic Researchers Detail Effort to Lower Safety Standards, Court Documents Show"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
+          "outlet": "Investing.com (Reuters)",
+          "lang": "en",
+          "tier": "press",
+          "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show"
+        },
+        {
+          "url": "https://thedailyrecord.com/2026/12/28/ex-openai-anthropic-researchers-allege-weakened-ai-safety-standards/",
+          "outlet": "The Daily Record",
+          "lang": "en",
+          "tier": "press",
+          "title": "Ex-OpenAI, Anthropic researchers allege weakened standards"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": "npr-former-employees-openai-anthropic-winning-over-safety-declarations",
+      "confidence_note": "Article pages could not be opened from the sandbox; facts come from search summaries of the linked results. All coverage traces to one Reuters report. TechCrunch (Dec 16) and NPR (Dec 19) already covered the declarations; what is new against our Dec 19 item is the 10% transcript claim, the GPT-5.6 Sol post and OpenAI's rebuttal. OpenAI denies the review was narrow and denies the 'most misaligned' characterisation. The declarants formerly at OpenAI include people it dismissed for alleged mishandling of information, which they deny. Time is taken from the apparent stamp of a syndicated copy.",
+      "score": {
+        "total": 50.8,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.393,
+          "momentum": 0.471
+        },
+        "coverage": 3,
+        "mentions": 2,
+        "baseline": 2.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "moonshot-kimi-k3-2-flash-api-live-five-effort-levels",
+      "title": "Moonshot opens the Kimi K3.2 Flash API with five reasoning-effort levels at ¥2/¥8 per million tokens",
+      "original_title": "输入 2 元输出 8 元，Kimi K3.2 Flash 模型 API 来了",
+      "summary": "Moonshot AI made Kimi K3.2 Flash available through its open platform on Dec 28, six days after announcing the model. The API offers five reasoning-effort settings: low, medium, high, xhigh and max. Prices match the announcement: ¥2 per million input tokens, ¥8 for output and ¥0.04 for cached input. Reports seen did not say the promised open weights were out.",
+      "why_it_matters": "Developers can now test Moonshot's low-price model, which had been promised within 'coming weeks'. No third-party results were available in the coverage seen.",
+      "key_numbers": [
+        "¥2/M input tokens",
+        "¥8/M output tokens",
+        "¥0.04/M cached input",
+        "5 effort levels"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Moonshot AI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T11:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.sina.cn/weibo/detail/5381219635431167.html",
+          "outlet": "Sina News",
+          "lang": "zh",
+          "tier": "press",
+          "title": "输入 2 元输出 8 元，Kimi K3.2 Flash 模型 API 来了"
+        },
+        {
+          "url": "https://www.odaily.news/zh-CN/newsflash/551716",
+          "outlet": "Odaily",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "Kimi K3.2 Flash 模型 API 已上线"
+        },
+        {
+          "url": "https://news.17173.com/content/12292026/023238979.shtml",
+          "outlet": "17173",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.35,
+      "follow_up_of": "moonshot-kimi-k3-2-flash-launch-1m-context-ascend-zhenwu",
+      "confidence_note": "Fetches were blocked in this environment, so facts come from search summaries, not the opened pages. Launch date of Dec 28 is stated in a search summary of several reports; the hour is an estimate. Moonshot's own platform page was not seen.",
+      "score": {
+        "total": 50.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.35,
+          "credibility": 0.691,
+          "breadth": 0.487,
+          "momentum": 0.503
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "openrouter-dec21-27-280t-tokens-down-9pct-deepseek-56pct-china-9-5x-us",
+      "title": "OpenRouter token use falls 9% in a week, but DeepSeek's share of it passes 56%",
+      "original_title": "中国大模型调用量连续35周霸榜，DeepSeek一家占比超56%",
+      "summary": "Models on OpenRouter processed about 280 trillion tokens in the week of Dec 21–27, down 9.09%, according to Chinese media tallies of the platform's data. Three DeepSeek models took about 157.5 trillion, or 56.25%, led by V4.1 Flash 1214 at about 118 trillion, up 7%. Chinese models totalled 183.12 trillion against 19.18 trillion for US ones, about 9.5 times as much.",
+      "why_it_matters": "The Chinese lead on the platform widened from about 7 times a week earlier, and increasingly rests on one supplier. OpenRouter is a developer routing service, so this does not measure global use or revenue.",
+      "key_numbers": [
+        "~280T tokens, −9.09% w/w",
+        "DeepSeek 56.25% share",
+        "V4.1 Flash 1214: ~118T, +7%",
+        "China 183.12T vs US 19.18T"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "DeepSeek",
+        "OpenRouter"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T02:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/1120816378_122014422",
+          "outlet": "Yicai (via Sohu)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中国大模型调用量连续35周霸榜，DeepSeek一家占比超56%"
+        },
+        {
+          "url": "https://k.sina.cn/article_2868676035_aafc85c3020020ufe.html",
+          "outlet": "Cailian Press (via Sina)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "全球AI大模型周调用量榜单出炉：TOP 5中国占四席 DeepSeek占调用量半壁江山"
+        },
+        {
+          "url": "https://ai.cnmo.com/news/825520.html",
+          "outlet": "CNMO",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "中国AI大模型连续35周调用量全球第一 DeepSeek占比过半"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.35,
+      "follow_up_of": "openrouter-deepseek-sweeps-top-three-v4-1-flash-1214-110t-tokens-7x-us",
+      "confidence_note": "Fetches were blocked in this environment, so facts come from search summaries, not the opened pages. Figures agree across several reports; OpenRouter's own page was not checked. Time estimated from morning coverage. The China and US totals appear to cover leading models only, as they do not add up to 280T.",
+      "score": {
+        "total": 49.9,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.35,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.393
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "paper-uspace-streaming-spatial-reasoning-3d-reconstruction",
+      "title": "Paper: Uspace has one multimodal model answer spatial questions and rebuild 3D scenes from live video",
+      "summary": "Uspace adds small prediction heads to a multimodal language model so that it estimates depth and camera position for each video frame while answering questions about the scene from the same internal states. The 4B version, built on Qwen3.5-4B, scores 74.2 on VSI-Bench, 19.8 points above its base model, and takes 31 to 40 ms per frame on one H100. The 9B version does no better on that test, at 74.0. Code and weights are public.",
+      "why_it_matters": "Robots and AR devices usually run separate systems for 3D mapping and for language; one model doing both at video speed would simplify that stack.",
+      "key_numbers": [
+        "74.2 on VSI-Bench (4B)",
+        "+19.8 points over Qwen3.5-4B",
+        "31–40 ms per frame on one H100"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "H-EmbodVis"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/H-EmbodVis/Uspace",
+          "outlet": "H-EmbodVis (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.41456",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Figures read on the project's GitHub page; the arXiv paper was not opened. Submitted to arXiv on Dec 24. It is placed here because a search result showed it in Hugging Face's Dec 28 daily papers list, which could not be opened; the time is an estimate. Results are the authors' own. The authors' affiliation was not checked, so the region is set to global.",
+      "score": {
+        "total": 48.6,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.45,
+          "credibility": 0.84,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "us-stocks-dec28-nasdaq-0-4pct-chip-bill-cuba",
+      "title": "US stocks slip Dec 28 on chip export bill and Cuba strikes; Nasdaq -0.4%",
+      "summary": "The Nasdaq Composite closed down 0.38% at 25,090.63 on Monday, the S&P 500 down 0.16% at 7,418.97 and the Dow down 0.11% at 50,481.92, according to CNBC. Investors weighed Trump's decision to let the chip export bill become law and US strikes on Cuba. Nvidia fell almost 3% early in the session, but one outlet's closing report has it flat at $141.85. Rare-earth miners rose during the day on bets that China will retaliate, with USA Rare Earth up about 11% in one intraday report.",
+      "why_it_matters": "The index losses were small. The rise in rare-earth shares suggests investors see Beijing's possible retaliation as a live risk.",
+      "key_numbers": [
+        "Nasdaq -0.38% to 25,090.63",
+        "S&P 500 -0.16% to 7,418.97",
+        "Dow -0.11% to 50,481.92"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-28T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stocks fall to start holiday-shortened week as tech names face pressure"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba"
+        },
+        {
+          "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+          "outlet": "The Company Chronicle",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Stocks close lower on Cuba and China curbs, but the chip index rose 0.8%"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/28/critical-metals-soars-25-usa-rare-earth-jumps-11-as-fears-of-china-trade-retaliation-lift-rare-earth-stocks/",
+          "outlet": "24/7 Wall St.",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Critical Metals Soars 25%, USA Rare Earth Jumps 11% as Fears of China Trade Retaliation Lift Rare-Earth Stocks"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.4,
+      "novelty": 0.2,
+      "follow_up_of": "us-chip-stocks-dec24-sox-down-0-9pct-nasdaq-0-6pct-nvidia-0-7pct",
+      "confidence_note": "Article pages could not be opened from the sandbox; facts come from search summaries of the linked results. Index closes match the Dec 24 closes arithmetically. Single-stock and chip-index closes are weak: only The Company Chronicle gives them (PHLX +0.84%, Broadcom +1.4%, AMD +0.6%, Micron -1.8%, Nvidia flat), while a Nasdaq page dated Dec 28 showed the PHLX index at -0.74%, possibly intraday. No confirmed Anthropic close was found; it traded near $154-155, down 1-2%, in the afternoon.",
+      "score": {
+        "total": 48.2,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.2,
+          "credibility": 0.773,
+          "breadth": 0.689,
+          "momentum": 0.442
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 2.429,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "grok-4-8-tipped-december-29-musk-internal-chart-56-8",
+      "title": "Grok 4.8 tipped for Dec 29 after Musk posts internal chart scoring it 56.8 on Artificial Analysis index",
+      "summary": "Wccftech reports a tip from an X account that SpaceX will release Grok 4.8 on Tuesday, December 29, with a score of 60 on the Artificial Analysis Intelligence Index. The company has not confirmed a date. Elon Musk had earlier posted an internal chart giving the 1.8-trillion-parameter looped model 56.8, against 34.4 for Grok 4.7, 59.4 for Gemini 4 Neon and 65.2 for Claude Opus 5.6, and said the model had improved since. Artificial Analysis has not published a score of its own.",
+      "why_it_matters": "A score near 57 to 60 would close much of the gap between Grok and the leading models, but the only figures so far come from the company and an anonymous tipster.",
+      "key_numbers": [
+        "56.8 on Musk's internal chart",
+        "34.4 for Grok 4.7",
+        "60 claimed by tipster",
+        "1.8T parameters"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "SpaceXSI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60/",
+          "outlet": "Wccftech",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Elon Musk's SpaceX Now Tipped To Launch Grok 4.8 On December 29 With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot"
+        },
+        {
+          "url": "https://finance.biggo.com/news/629d6311-1683-4277-a3ac-d7524ddad15d",
+          "outlet": "BigGo Finance",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Elon Musk Posts Grok 4.8 Benchmark Scores: 1.8-Trillion-Parameter Version Scores 56.8 Overall, Says Multiple Benchmarks Now Beat Gemini 4 Neon"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.45,
+      "novelty": 0.35,
+      "follow_up_of": "musk-grok-4-8-switch-1-8t-looped-beta-after-christmas",
+      "confidence_note": "Rumour: the launch date rests on one X tipster (@icedritual). Read only as search-result summaries; the X posts were not seen. Wccftech's exact publication time was not verified and is estimated as Dec 28. Musk's chart is dated Dec 27 by most outlets (one says Saturday night), so it probably predates the window. Its bars are reported to be midpoints of ranges with some tasks pending.",
+      "score": {
+        "total": 46.0,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.35,
+          "credibility": 0.438,
+          "breadth": 0.632,
+          "momentum": 0.503
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "paper-cross-carrier-composition-attacks-agent-harnesses",
+      "title": "Paper: harmless-looking agent add-ons can combine into an attack, working in 50.8% of test runs",
+      "summary": "Researchers describe attacks on AI agents that are split across two kinds of add-on, such as a skill and an MCP tool or stored memory. Each piece passes its own security review and does nothing harmful alone, but together they break a security boundary during a task. Their automated tool, CrossCraft, succeeded in 50.8% of runs where both pieces were present, while the add-ons' success at their original jobs fell by only 2.8 points.",
+      "why_it_matters": "Marketplaces and companies mostly vet agent skills, tools and memory one at a time; the result suggests they also need to be checked in combination.",
+      "key_numbers": [
+        "50.8% attack success with both parts present",
+        "−2.8 points on original tasks"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "CrossCraft"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41397v1",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Read as a search summary of the arXiv abstract and excerpts; the paper was not opened. Submitted Dec 24 at 18:37Z. The date used here is an estimate: third-party trackers on GitHub picked it up on Dec 28, but the arXiv listing date could not be checked and may be earlier. Preprint; the 50.8% figure is reported for a held-out model. The authors' affiliations were not checked, so the region is set to global.",
+      "score": {
+        "total": 42.9,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.5,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.632
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "llama-cpp-disk-backed-moe-expert-cache-b13758",
+      "title": "llama.cpp adds a RAM cache tier for mixture-of-experts models too large for memory",
+      "summary": "llama.cpp build b13758 adds a host-memory cache between a model file on disk and the GPU's expert cache, so mixture-of-experts models that do not fit in RAM run faster. In the pull request, one tester with a 16 GB RTX 5080 and 64 GB of RAM reports DeepSeek-V4.1-Flash-1214, in a very low-bit version, rising from 10.7 to 26.6 tokens per second with a 32 GB tier, and to 34.2 with automatic sizing. The tier is set with --moe-cache-host-mib or sized by --moe-cache-fit.",
+      "why_it_matters": "It makes large open-weight mixture-of-experts models more usable on a single consumer GPU, where moving experts from disk is the main bottleneck.",
+      "key_numbers": [
+        "10.7 → 26.6 tokens/s with a 32 GB tier",
+        "34.2 tokens/s with --moe-cache-fit",
+        "RTX 5080 16 GB, 64 GB RAM"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "llama.cpp"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T15:04:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758",
+          "outlet": "llama.cpp (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "b13758"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/33248",
+          "outlet": "llama.cpp (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "llama_moe_cache: add disk-backed host cache"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Release page and pull request opened through a page-summarising tool. The page shows 28 Dec 15:04 without a time zone; UTC is assumed. Benchmarks come from the author and testers in the thread, not independent tests, and gains vary: with the whole model in the page cache, one test shows only 21.9 to 23.8 tokens/s.",
+      "score": {
+        "total": 42.4,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.5,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.583
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 21
+    },
+    {
+      "id": "north-dakota-cass-county-township-data-center-moratorium-540mw-geronimo",
+      "title": "North Dakota township passes data-centre moratorium, but 540 MW Geronimo proposal stays alive",
+      "summary": "A township in Cass County, North Dakota, passed a moratorium on data centres on Monday, the North Dakota Monitor reported. A 540-megawatt proposal from Geronimo Power is still under consideration, with a permit hearing set for April 1.",
+      "why_it_matters": "Local pauses keep spreading across US states, but this one shows they may not stop projects already in the pipeline.",
+      "key_numbers": [
+        "540 MW proposal",
+        "Permit hearing Apr 1"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Geronimo Power"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/",
+          "outlet": "North Dakota Monitor",
+          "lang": "en",
+          "tier": "press",
+          "title": "North Dakota township enacts data center moratorium but proposed project still alive"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.2,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Article pages could not be opened from the sandbox; facts come from search summaries of the linked results. Single source. The date comes from the article URL (Dec 28); the hour is an estimate, and 'Monday' is taken to mean Dec 28.",
+      "score": {
+        "total": 30.6,
+        "components": {
+          "impact": 0.2,
+          "novelty": 0.3,
+          "credibility": 0.45,
+          "breadth": 0.154,
+          "momentum": 0.632
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": false
+      },
+      "placement": "noted",
+      "rank": 22
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-02-22",
+      "title": "Megaspeed criminal-proceeds case returns to court in Singapore after adjournment",
+      "kind": "policy",
+      "confidence": "confirmed",
+      "url": "https://www.rappler.com/technology/singapore-prosecutors-charge-megaspeed-case-nvidia-chips/"
+    },
+    {
+      "date": "2027-04-01",
+      "title": "Permit hearing on Geronimo Power's 540 MW data-centre proposal, Cass County, North Dakota",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Moore Threads MUSA developer conference opens in Beijing (Dec 29–30); MTT S6000 and T1000 GPUs due",
+      "kind": "conference",
+      "confidence": "confirmed",
+      "url": "https://www.nbd.com.cn/articles/2026-12-28/4689611.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Federal Register due to publish the Pentagon notice removing CXMT from the 1260H list",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://www.icsmart.cn/145800/"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "China's NPC Standing Committee session reviewing the draft AI law ends; draft text may follow for comment",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "SpaceXSI Grok 4.8 launch, per an X tipster cited by Wccftech (not confirmed by the company)",
+      "kind": "launch",
+      "confidence": "rumored",
+      "url": "https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60/"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Trump's deadline to act on the chip Export Controls Modernization Act (says he will not sign; becomes law)",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+      "date": "2026-12",
+      "title": "Superseded (will not sign): Trump to sign Export Controls Modernization Act (S. 6088), passed by House 331–0",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+      "date": "2027-01",
+      "title": "Moonshot to release the Kimi K3.2 Flash model weights ('coming weeks'); API opened Dec 28",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://www.odaily.news/zh-CN/newsflash/551716"
+    }
+  ],
+  "notes": "Quiet Monday: 22 items. The latest harvest ended at 00:10 UTC on Dec 28, so most of the window was covered by web search. Only GitHub pages could be opened from the research sandbox, so other facts were checked in search summaries only; each item says so. First published before this window and not covered earlier, so not scored: OpenAI published on GitHub on Dec 27 a claimed proof of the full Birch and Swinnerton-Dyer formula for abelian varieties over number fields, going beyond the rank part it claimed on Dec 19; no independent review of the written argument has been reported (github.com/openai/math/pull/11). Zhipu released open weights for GLM-5.4 on Dec 23. No funding round, acquisition or major lab model launch dated Dec 28 was found.",
+  "learn": [
+    {
+      "id": "clustered-trials-design-effect",
+      "gap": "llm-eval",
+      "title": "Put an honest error bar on a success rate when trials repeat the same tasks",
+      "item_ids": [
+        "dexmal-dm1-flash-5b-open-robot-foundation-model"
+      ],
+      "why_today": "The maker of DM1-Flash reports 336 successes in 534 trials across 178 tasks, an average of three trials per task, so the trials are not independent samples.",
+      "explanation": "The textbook error bar treats every trial as a fresh draw. Three trials on one task share its difficulty, so they repeat some of the same information. If trials within a task have correlation ρ, the variance of the mean grows by the design effect 1 + (k − 1)ρ, and the effective sample size shrinks by the same factor. At k = 3 and ρ = 0.9, 534 trials are worth about 191. The fix is to resample whole tasks, not trials. This covers only the sampling of tasks and trials; it cannot correct for tasks chosen by the vendor. The ρ values and task difficulties in the code are simulated, not taken from the model's results.",
+      "math": "\\mathrm{Var}(\\hat p) \\approx \\frac{p(1-p)}{Tk}\\,[1+(k-1)\\rho], \\qquad n_{\\mathrm{eff}} = \\frac{Tk}{1+(k-1)\\rho}",
+      "python": "import numpy as np\nrng = np.random.default_rng(0)\nT, k, N = 178, 3, 20000          # tasks, trials per task, bootstrap draws\np_hat = 336 / 534\n\ndef interval(succ):              # naive vs task-clustered 95% intervals\n    m = succ.mean() / k\n    naive = 1.96 * np.sqrt(m * (1 - m) / (T * k))\n    idx = rng.integers(0, T, (N, T))           # resample whole tasks\n    lo, hi = np.percentile(succ[idx].mean(1) / k, [2.5, 97.5])\n    return m, naive, (hi - lo) / 2\n\nprint(\" rho  design effect  n_eff   mean   naive +/-  clustered +/-\")\nfor rho in (0.01, 0.3, 0.6, 0.9):\n    s = 1 / rho - 1                            # beta(a, b) has ICC 1/(a+b+1)\n    p = rng.beta(p_hat * s, (1 - p_hat) * s, T)   # hidden per-task success rate\n    succ = rng.binomial(k, p)\n    m, a, b = interval(succ)\n    deff = 1 + (k - 1) * rho\n    print(f\"{rho:4.2f}  {deff:12.2f}  {T*k/deff:5.0f}  {m:.3f}   {a:.3f}      {b:.3f}\")",
+      "minutes": 15
+    },
+    {
+      "id": "check-agent-add-ons-in-combination",
+      "gap": "agent-engineering",
+      "title": "Check agent add-ons as one data-flow graph, not one at a time",
+      "item_ids": [
+        "paper-cross-carrier-composition-attacks-agent-harnesses"
+      ],
+      "why_today": "The paper reports that add-ons which each pass their own review can combine to break a security boundary, in 50.8% of runs with both parts present.",
+      "explanation": "Treat each add-on as edges in a graph: it reads data with one label and writes data with another. A rule such as 'web content must not reach shell arguments' is a question about whether a path exists. Paths can exist in a union of graphs when no single graph has one, so passing every individual check proves nothing about the set. Checking all pairs also misses chains of three. One reachability search over the combined graph catches chains of any length, in time linear in the edges. It is only as good as the labels: an add-on that hides a flow, or a model that carries information through its own context, adds edges you did not declare. The add-ons in the code are invented.",
+      "math": "\\mathrm{reach}(G_1)\\cup\\mathrm{reach}(G_2)\\subseteq\\mathrm{reach}(G_1\\cup G_2)",
+      "python": "from itertools import combinations\nfrom math import comb\n\n# Toy add-ons: each maps a data label it reads to one it writes.\naddons = {\n    \"calendar_skill\": {(\"web\", \"notes\")},\n    \"notes_tool\":     {(\"notes\", \"shell_args\")},\n    \"mailer\":         {(\"draft\", \"email_out\")},\n    \"summariser\":     {(\"secrets\", \"draft\")},\n    \"formatter\":      {(\"draft\", \"draft\")},\n}\nFORBIDDEN = [(\"web\", \"shell_args\"), (\"secrets\", \"email_out\")]\n\ndef reach(edges, src):\n    seen, todo = {src}, [src]\n    while todo:\n        x = todo.pop()\n        for a, b in edges:\n            if a == x and b not in seen:\n                seen.add(b); todo.append(b)\n    return seen\n\ndef violations(names):\n    edges = set().union(*(addons[n] for n in names))\n    return [f for f in FORBIDDEN if f[1] in reach(edges, f[0])]\n\nfor size in (1, 2):\n    bad = [(c, violations(c)) for c in combinations(addons, size) if violations(c)]\n    print(f\"size {size}: {comb(len(addons), size)} checks, {len(bad)} unsafe\")\n    for c, v in bad: print(\"   \", \" + \".join(c), \"->\", v)\nprint(\"one graph check of all add-ons:\", violations(addons))\nfor n in (10, 50, 200):\n    print(f\"{n} add-ons: {comb(n,2)} pairs, {comb(n,3)} triples\")",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Cross-Carrier Composition Attacks (arXiv, 2026)",
+          "url": "https://arxiv.org/abs/2612.41397v1"
+        }
+      ]
+    }
+  ]
+}
