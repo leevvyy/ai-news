@@ -1,0 +1,1897 @@
+{
+  "date": "2026-12-29",
+  "window": {
+    "start": "2026-12-28T21:48:00Z",
+    "end": "2026-12-29T21:48:00Z"
+  },
+  "tldr": [
+    "Google said an attacker stole code from two public Gemini 4 models, Hydrogen and Carbon, on December 24–25. It has not said whether model weights were taken. The heads of SpaceX, OpenAI, Meta, Google and Anthropic will testify at a House AI hearing on February 9.",
+    "An anonymous upload of 18.2 million lines of Lean code claims to prove a core part of the Langlands program. MIT had passed five of eight machine checks by 15:31 UTC, but no expert has confirmed that the code proves what it says.",
+    "Moore Threads launched its S6000 GPU and a design for a 100,000-GPU cluster, claiming three times its predecessor's AI compute, with no sales revenue yet. Ant Group's robotics unit Lingbo raised ¥6 billion."
+  ],
+  "items": [
+    {
+      "id": "google-gemini-4-hydrogen-carbon-code-stolen-8k",
+      "title": "Google says an attacker stole code from two Gemini 4 models over Christmas",
+      "summary": "Google disclosed on December 29 that an attacker got into a standalone cloud testing environment on December 24 and 25 and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, both already available to the public. Alphabet reported it to the SEC as a material cybersecurity incident and said the attacker exploited a vulnerability involving an employee credential. Google sees no sign of model tampering, insider involvement or access to customer or training data. It has not said how much code was taken or whether model weights were included. The FT reports that the FBI is investigating; the bureau would neither confirm nor deny it.",
+      "why_it_matters": "Theft of a leading lab's proprietary model code is a direct test of how well AI companies protect their systems. The open question is the weights, because having them could let someone run or copy the models outside Google's control.",
+      "key_numbers": [
+        "2 models: Gemini 4 Hydrogen and Carbon",
+        "Intrusion Dec 24-25",
+        "SEC Item 1.05 (material cyber incident)"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "Google"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-29T14:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+          "outlet": "Alphabet (SEC Form 8-K)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Alphabet Inc. - Form 8-K - FY2026"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach"
+        },
+        {
+          "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+          "outlet": "NBC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Google says hacker stole code of two Gemini AI models in data breach"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "outlet": "BleepingComputer",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        },
+        {
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Hacker steals code from two of Google's Gemini AI models"
+        },
+        {
+          "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+          "outlet": "Decrypt",
+          "lang": "en",
+          "tier": "trade",
+          "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model"
+        }
+      ],
+      "coverage": 18,
+      "impact": 0.85,
+      "novelty": 0.85,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries; the 8-K's URL came up in search but the filing could not be opened from the sandbox. The FBI report is the FT's, seen through Decrypt and others. Publication time is estimated (first reports before about 14:45 UTC). Intraday share-price falls are quoted between about 1% and nearly 2%, on a weak day for tech; no confirmed close was found.",
+      "score": {
+        "total": 87.4,
+        "components": {
+          "impact": 0.85,
+          "novelty": 0.85,
+          "credibility": 0.879,
+          "breadth": 0.95,
+          "momentum": 0.878
+        },
+        "coverage": 18,
+        "mentions": 3,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "anonymous-lean-langlands-reciprocity-gln-claim-sutherland-audit",
+      "title": "Anonymous 18-million-line Lean upload claims to prove a core part of the Langlands program",
+      "summary": "An anonymous GitHub account, 'constantterm', posted a repository on December 29 that says Langlands reciprocity for GL(n) over number fields, along with results including the grand Riemann hypothesis, 'may be found' in its Lean code. MIT mathematician Andrew Sutherland counted 18,164,373 lines in 129,496 Lean files; the MIT audit had passed five of eight machine checks, with none rejected, as of 15:31 UTC. Those checks test whether Lean accepts the proofs, not whether the formal statements mean what their names suggest. No accompanying paper or independent expert confirmation was reported.",
+      "why_it_matters": "If confirmed, it would be one of the largest advances in modern mathematics. It also shows a new bottleneck: machine checks can run in hours, while people must still read thousands of lines of definitions to know what was proved.",
+      "key_numbers": [
+        "18,164,373 lines of Lean",
+        "129,496 files",
+        "5 of 8 checks passed at 15:31 UTC",
+        "37,779 lines of added definitions to review"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "constantterm (anonymous)",
+        "MIT"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T06:10:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/constantterm/gln",
+          "outlet": "GitHub (constantterm)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "constantterm/gln"
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+          "outlet": "Scientific American",
+          "lang": "en",
+          "tier": "press",
+          "title": "Was math's 'grand unified theory' just solved by AI?"
+        },
+        {
+          "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
+        },
+        {
+          "url": "https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/",
+          "outlet": "MLQ.ai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anonymous Lean upload claims Langlands proof as MIT checks pass 5 of 8"
+        }
+      ],
+      "coverage": 12,
+      "impact": 0.8,
+      "novelty": 0.9,
+      "follow_up_of": null,
+      "confidence_note": "Unverified claim. The repository page was opened; its README does not say which results are proved or mention AI, though press reports call the work AI-assisted. Press articles and audit counts were read only as search-result summaries, which differ on the count (four or five of eight passed; two gave no verdict because the export was too large). Authorship is unknown. The 06:10 UTC posting time comes from one report.",
+      "score": {
+        "total": 82.0,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.9,
+          "credibility": 0.835,
+          "breadth": 0.865,
+          "momentum": 0.632
+        },
+        "coverage": 12,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "moore-threads-s6000-launch-c256-100k-gpu-cluster-lushan",
+      "title": "Moore Threads launches S6000 GPU, claims 3x predecessor's AI compute and designs a 100,000-GPU cluster",
+      "original_title": "全链条国产化 摩尔线程发布S6000等10余款新品",
+      "summary": "Moore Threads opened its MUSA developer conference in Beijing on Dec 29 with the MTT S6000 training and inference GPU, the 192GB T1000 inference card, the 256-GPU C256 supernode and a design for a 100,000-GPU KUAE cluster rated at 240 EFLOPS. The company says the S6000 has three times the AI compute of the S5000, with 1.8x the memory capacity and 2.7x the memory bandwidth. It also announced 'Lushan', a project to make its chips entirely within China's supply chain, and showed a first wafer. JD.com said it is testing the S6000 and plans to build a 100,000-GPU cluster with the company in 2027. A company filing says the new products have produced no sales revenue yet.",
+      "why_it_matters": "A fully domestic chain from wafer to cluster would matter more as US export curbs tighten, but the performance figures are the company's own and orders are still under discussion.",
+      "key_numbers": [
+        "3x S5000 AI compute (company claim)",
+        "192GB memory on T1000",
+        "256 GPUs per C256 supernode",
+        "240 EFLOPS for 100,000-GPU design",
+        "No sales revenue yet"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Moore Threads",
+        "JD.com"
+      ],
+      "tickers": [
+        "688795.SS"
+      ],
+      "published_at": "2026-12-29T02:25:12Z",
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF",
+          "outlet": "Moore Threads (exchange filing)",
+          "lang": "zh",
+          "tier": "primary",
+          "title": "摩尔线程关于发布新产品的自愿性披露公告"
+        },
+        {
+          "url": "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
+          "outlet": "Caixin Global",
+          "lang": "en",
+          "tier": "press",
+          "title": "China's Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan"
+        },
+        {
+          "url": "https://scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "Moore Threads targets US-China computing gap with new 256-chip AI system"
+        },
+        {
+          "url": "https://www.yicaiglobal.com/news/chinas-moore-threads-unveils-new-generation-gpu-products",
+          "outlet": "Yicai Global",
+          "lang": "en",
+          "tier": "press",
+          "title": "China's Moore Threads Rolls Out New Generation of GPUs for AI Computing"
+        },
+        {
+          "url": "https://www.ithome.com/1/048/893.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练"
+        }
+      ],
+      "coverage": 12,
+      "impact": 0.65,
+      "novelty": 0.6,
+      "follow_up_of": "moore-threads-mtt-s6000-t1000-announcement-musa-conference",
+      "confidence_note": "Pages were read as search extracts (the IT之家 item via the feed). Performance figures are company claims. Absolute S6000 specs (1.2 PFLOPS FP16, 144GB HBM3E) and a claimed 6% training lead over Nvidia's Blackwell NVL72 appear via Wccftech; another outlet says the comparison lacks test details, so both are left out. One Chinese report has S6000 shipping in Q1 2027; not corroborated.",
+      "score": {
+        "total": 70.7,
+        "components": {
+          "impact": 0.65,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.865,
+          "momentum": 0.541
+        },
+        "coverage": 12,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "house-energy-commerce-ai-ceos-hearing-feb-9-pallone",
+      "title": "Musk, Altman, Zuckerberg, Pichai and Amodei to testify at House AI hearing on February 9",
+      "summary": "Representative Frank Pallone, incoming chair of the House Energy and Commerce Committee, announced on December 29 that the heads of SpaceX, OpenAI, Meta, Google and Anthropic will testify about AI on February 9, 2027. NBC News calls it the Democrats' first major AI hearing of the new Congress. Pallone said 'the American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails'.",
+      "why_it_matters": "It puts all five chief executives on the record together as Democrats take over the committee that would write much of any federal AI law. A hearing is not legislation, and any bill would still need the Senate and the president.",
+      "key_numbers": [
+        "Hearing on Feb 9, 2027",
+        "5 chief executives"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US Congress",
+        "SpaceXSI",
+        "OpenAI",
+        "Meta",
+        "Google",
+        "Anthropic"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+          "outlet": "NBC News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress"
+        },
+        {
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/",
+          "outlet": "The Washington Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow"
+        },
+        {
+          "url": "https://thedesk.net/2026/12/ai-ceos-testifying-capitol-hill-february-2026/",
+          "outlet": "The Desk",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Tech CEOs to testify before Congress on AI safety in February"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.7,
+      "novelty": 0.65,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries. The committee's own announcement was not seen. Publication time is estimated; only the date is known.",
+      "score": {
+        "total": 67.9,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.65,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.541
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "anthropic-fraud-test-scope-mobile-apps-subscription-cancellations",
+      "title": "Anthropic says hidden device test also ran in its mobile apps and reached under 10% of accounts",
+      "summary": "Anthropic published a support article saying its undisclosed fraud-prevention test ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, and that a similar test ran in its iOS and Android apps. It collected hashed device identifiers, hardware specs and system, network and region settings, but not chats or documents, the company says. The test is off, the data is being deleted, and Team, Enterprise, API and Claude Code accounts were not included. Axios reported on Tuesday that some customers have cancelled subscriptions.",
+      "why_it_matters": "The mobile disclosure widens an episode first reported as a desktop issue. Searches found no lawsuit or regulator action, although one US law firm has a page saying it is investigating.",
+      "key_numbers": [
+        "<10% of Free, Pro, Max and Ultra accounts",
+        "Test ran Dec 15-27",
+        "Team, Enterprise and API excluded"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-29T01:18:00Z",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Removing a fraud prevention test from Claude"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+          "outlet": "Axios",
+          "lang": "en",
+          "tier": "press",
+          "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic ends Claude data collection test from desktops after privacy backlash"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/article/anthropic-axes-claude-desktop-fraud-prevention-test-amid-privacy-criticism-175927406.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism"
+        },
+        {
+          "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/",
+          "outlet": "Cybernews",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic shuts down Claude device-scanning test, admits it went too far"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.55,
+      "novelty": 0.5,
+      "follow_up_of": "anthropic-claude-desktop-umber-finch-device-check-removed",
+      "confidence_note": "Support article read through a page-summary tool; Axios, CNBC and Yahoo seen as search excerpts only. No figure for cancellations is available. Publication time is when the article appeared on Hacker News. ANT traded up about 2-3% intraday on Tuesday (e.g. $158.85 at 10:46 ET, per FinanceFeeds); no closing price found.",
+      "score": {
+        "total": 65.9,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.5,
+          "credibility": 0.879,
+          "breadth": 0.777,
+          "momentum": 0.74
+        },
+        "coverage": 9,
+        "mentions": 5,
+        "baseline": 2.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "anthropic-arbus-engineer-claude-allowed-to-kill-post-deleted",
+      "title": "Anthropic distances itself from engineer's deleted post saying Claude should be allowed to kill",
+      "summary": "Anthropic engineer Michael Graczyk wrote on X that 'Claude should be allowed to kill in some circumstances', comparing it to arming the military and police, then deleted the post. They were replying to mathematician Daniel Litt, who argued that Claude's updated constitution, which bars attempts to kill 'a large fraction of humanity', leaves room for smaller cases. Edwin Arbus, Anthropic's interim head of communications, wrote: 'I don't think it's ok and I'm glad Michael deleted that tweet.' Graczyk said the views were personal.",
+      "why_it_matters": "The post is not company policy, but it draws attention to how Anthropic words its limits on lethal use at a time when AI autonomy in weapons is a live policy dispute.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-28T16:27:53Z",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
+          "outlet": "Tom's Hardware",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'"
+        },
+        {
+          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+          "outlet": "Kotaku",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Employee Says That Claude 'Should Be Allowed To Kill In Some Circumstances'"
+        },
+        {
+          "url": "https://freepresskashmir.news/2026/12/29/anthropic-distances-itself-from-engineers-claim-that-claude-should-be-allowed-to-kill/",
+          "outlet": "Free Press Kashmir",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic distances itself from engineer's claim that Claude should be allowed to kill"
+        }
+      ],
+      "coverage": 12,
+      "impact": 0.4,
+      "novelty": 0.55,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries. The post itself dates from about December 27 and circulated on Hacker News that day; the time given is Tom's Hardware's report, about 5h20m before the window, and the company reaction was reported on December 28-29. Some reports say Anthropic has issued no formal statement beyond Arbus's X reply. The X posts were not seen.",
+      "score": {
+        "total": 60.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.55,
+          "credibility": 0.773,
+          "breadth": 0.865,
+          "momentum": 0.74
+        },
+        "coverage": 12,
+        "mentions": 5,
+        "baseline": 2.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "ant-lingbo-robbyant-6b-yuan-series-a-embodied-ai",
+      "title": "Ant Group's robotics unit Lingbo raises ¥6 billion in its first funding round",
+      "original_title": "蚂蚁灵波完成60亿元A轮融资",
+      "summary": "Ant Lingbo (Robbyant), Ant Group's embodied-AI company, said on Dec 29 it has closed a ¥6 billion Series A. More than 20 industrial and financial investors took part, including China Telecom's AI fund, Lens Technology, Yuwell, Shenzhen Capital Group and Legend Capital, and Ant Group invested again. The money will go to foundation models built for robots and to commercial roll-out.",
+      "why_it_matters": "The round is a large bet on the shared 'brain' for robots rather than on hardware, at a time when newly listed Chinese robot makers are trading poorly.",
+      "key_numbers": [
+        "¥6B Series A",
+        "20+ investors"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Ant Group"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T03:00:00Z",
+      "sources": [
+        {
+          "url": "https://cn.technode.com/post/2026-12-29/ant-robbyant-series-a/",
+          "outlet": "动点科技",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "蚂蚁灵波完成60亿元A轮融资"
+        },
+        {
+          "url": "https://www.163.com/tech/article/LFAEEH7I00098IEO.html",
+          "outlet": "网易科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "蚂蚁灵波完成60亿元A轮融资 CEO朱兴发全员信"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8zFJ3CnXodB",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "蚂蚁灵波科技完成60亿元A轮融资，将加码具身原生基础模型研发与商业化落地"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.55,
+      "novelty": 0.55,
+      "follow_up_of": null,
+      "confidence_note": "Publication time is estimated (Beijing daytime, Dec 29). No valuation was found. One report says the total is four times an earlier rumour of ¥1.5B. The robot-listing context comes from a separate report that 20 of 27 embodied-AI-related Hong Kong listings traded below issue price as of Dec 28. Read as search extracts.",
+      "score": {
+        "total": 60.6,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.55,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.541
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "sand-ai-magi-2-482b-video-model-open-weights-non-commercial",
+      "title": "Sand.ai releases weights for MAGI-2, a 482B-parameter video-and-audio model, for non-commercial use",
+      "original_title": "Sand.ai正式开源MAGI-2",
+      "summary": "Chinese video start-up Sand.ai put out the weights and inference code for MAGI-2 on Dec 29. The mixture-of-experts model has 482 billion parameters, about 27 billion active per token, and produces 540p or 720p video with sound from text, a first frame or reference images. The reference setup needs eight GPUs with about 240GB of memory each. The licence is free only for non-commercial use: companies need a separate written licence even for internal evaluation, and training other models on its output is barred without permission.",
+      "why_it_matters": "It is an unusually large video model to have downloadable weights, but the licence and hardware needs keep it out of reach for most companies and hobbyists. The company calls it open source; its terms are narrower.",
+      "key_numbers": [
+        "482B parameters, ~27B active",
+        "8 GPUs with ~240GB each",
+        "540p/720p with audio",
+        "Commercial use needs a licence"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Sand.ai"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T02:33:03Z",
+      "sources": [
+        {
+          "url": "https://github.com/SandAI-org/MAGI-2",
+          "outlet": "Sand.ai (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "MAGI-2: open-weight audio-video generation model (T2V, I2V, R2V)"
+        },
+        {
+          "url": "https://www.ithome.com/1/048/891.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配"
+        },
+        {
+          "url": "https://www.donews.com/news/detail/1/6853025.html",
+          "outlet": "DoNews",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "Sand.ai 正式开源 MAGI-2：包括模型权重及推理代码"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.45,
+      "novelty": 0.55,
+      "follow_up_of": null,
+      "confidence_note": "Specs, hardware and licence terms were read on the GitHub page. Chinese reports round the size to 480B total / 28B active. The repository has no benchmark results. An earlier 114B MAGI-2 Preview (August) was reported as Apache 2.0.",
+      "score": {
+        "total": 60.2,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.55,
+          "credibility": 0.775,
+          "breadth": 0.777,
+          "momentum": 0.632
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "agibot-nora-hyper-humanoid-103-degrees-of-freedom-concept",
+      "title": "AgiBot unveils NORA, a lifelike 174 cm humanoid for stage and retail; commercial version due in 2027",
+      "original_title": "智元发布超拟人高阶智能机器人NORA：全球首个具身偶像正式亮相",
+      "summary": "AgiBot showed NORA on Dec 29, a concept humanoid robot it calls an 'embodied idol' for entertainment and retail. It is 174 cm tall, weighs 49 kg and has up to 103 degrees of freedom, a count that includes two 21-joint hands and an expressive face. AgiBot says it can perform more than 30 dance styles and hold a conversation using speech, gestures and eye contact. A commercial version is planned for 2027 and no price was given.",
+      "why_it_matters": "Chinese robot makers are looking for early income in performance and shop-floor roles, where looks and movement count for more than work skills.",
+      "key_numbers": [
+        "174 cm, 49 kg",
+        "Up to 103 degrees of freedom",
+        "30+ dance styles (company claim)",
+        "Commercial version in 2027"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "AgiBot"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T06:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+          "outlet": "AgiBot",
+          "lang": "en",
+          "tier": "primary",
+          "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences"
+        },
+        {
+          "url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+          "outlet": "TechNode",
+          "lang": "en",
+          "tier": "trade",
+          "title": "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34809431",
+          "outlet": "澎湃新闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "智元机器人发布“全球首个具身偶像”，身高174厘米、体重98斤"
+        }
+      ],
+      "coverage": 12,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Time is the scheduled 14:30 Beijing start. Capabilities and 'first' claims are AgiBot's own; no independent testing found. Read as search extracts.",
+      "score": {
+        "total": 60.0,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.835,
+          "breadth": 0.865,
+          "momentum": 0.632
+        },
+        "coverage": 12,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "aws-bedrock-managed-agents-openai-preview-codex-harness",
+      "title": "AWS details preview of managed OpenAI agents on Bedrock, built on the Codex harness",
+      "summary": "AWS published details of Amazon Bedrock Managed Agents for OpenAI, a preview service for stateful, long-running agents that runs OpenAI's Codex harness as a managed offering. Model inference and session state stay on Bedrock, while tools run on compute the customer controls under its existing identity and permissions. Reports list four regions, three in the US plus Mumbai, and no separate service fee during the preview; customers pay for inference and AWS resources.",
+      "why_it_matters": "It puts OpenAI's agent loop inside the cloud controls many large companies already use, and competes with home-built agent frameworks. The lack of an EU region limits early use there.",
+      "key_numbers": [
+        "4 regions",
+        "No separate service fee in preview"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Amazon",
+        "OpenAI"
+      ],
+      "tickers": [
+        "AMZN"
+      ],
+      "published_at": "2026-12-28T17:08:11Z",
+      "sources": [
+        {
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "outlet": "AWS Machine Learning",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+        },
+        {
+          "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "AWS details its Codex-powered OpenAI agents, free during preview"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.55,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "The AWS post was read only as its feed summary; regions and pricing come from search-result summaries. The post appeared about 4h40m before the window. One source describes an earlier public preview in three US regions on September 29, so this may be a detailed write-up and expansion rather than the first launch.",
+      "score": {
+        "total": 59.7,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.45,
+          "credibility": 0.7,
+          "breadth": 0.777,
+          "momentum": 0.583
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "shanghai-model-shanghai-2-0-plan-850b-yuan-ai-industry-2028",
+      "title": "Shanghai targets ¥850 billion AI industry and 20,000 working robots by 2028 in new plan",
+      "original_title": "上海市关于深入推进“模塑申城”加快智能经济发展的实施方案",
+      "summary": "The Shanghai government's general office published a plan on Dec 29 that aims for an AI industry of more than ¥850 billion by 2028. Other 2028 targets are at least 3,000 AI companies, 85% adoption of AI agents and applications, and 20,000 embodied robots in real-world use. Its 16 tasks include work on foundation models with 10 trillion parameters, token 'factories' for agents, and mass production of L3 and L4 self-driving cars. It succeeds the city's 2024 'Model Shanghai' plan.",
+      "why_it_matters": "The plan gives local chip, robot and self-driving companies measurable targets that tend to steer subsidies, computing supply and public procurement.",
+      "key_numbers": [
+        "¥850B+ AI industry by 2028",
+        "3,000+ AI companies",
+        "85% agent and app adoption",
+        "20,000 robots in use"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Shanghai Municipal Government"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T02:08:00Z",
+      "sources": [
+        {
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/29/content_638143.html",
+          "outlet": "科技日报",
+          "lang": "zh",
+          "tier": "press",
+          "title": "目标8500亿元 上海“模塑申城”政策升级"
+        },
+        {
+          "url": "https://www.ithome.com/1/048/880.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关"
+        },
+        {
+          "url": "https://udn.com/news/story/7333/9968409",
+          "outlet": "聯合新聞網",
+          "lang": "zh",
+          "tier": "press",
+          "title": "上海力推AI經濟 目標2028年創新企業3000家以上"
+        },
+        {
+          "url": "https://news.pedaily.cn/202612/573813.shtml",
+          "outlet": "投资界",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "上海出台“模塑申城”方案，发力智能经济：计划到2028年AI产业规模超8500亿元"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.5,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "The government's own document was not opened; the targets come from press extracts. The document may have been signed shortly before Dec 29 (IT之家 says 'recently'). The point about subsidies and procurement is our reading, not a stated provision.",
+      "score": {
+        "total": 58.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.45,
+          "credibility": 0.773,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "nextdc-rejects-goodman-digital-realty-ackland-board-asset-proposal",
+      "title": "Data-centre operator NEXTDC rejects Goodman and Digital Realty plan for board seats and asset swap",
+      "summary": "The board of Australia's NEXTDC unanimously rejected a proposal from Ackland Investments, a 50-50 vehicle of Goodman Group and Digital Realty that holds a 19.9% interest. A December 26 letter sought board seats for the two companies' chief executives and an exchange of data-centre assets for new NEXTDC shares. Chairman Doug Flynn said it 'seeks effective control of NEXTDC without paying shareholders a premium'. The board says it is talking to other interested parties and would consider an offer with a full control premium.",
+      "why_it_matters": "The board has in effect signalled the company is open to bids, which could start a contest for one of Australia's main data-centre platforms.",
+      "key_numbers": [
+        "19.9% stake held by Ackland",
+        "Two board seats sought"
+      ],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "NEXTDC",
+        "Goodman Group",
+        "Digital Realty"
+      ],
+      "tickers": [
+        "NXT.AX",
+        "GMG.AX",
+        "DLR"
+      ],
+      "published_at": "2026-12-28T22:09:00Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nextdc Rejects Goodman, Digital Realty Bid to Take Board Seats"
+        },
+        {
+          "url": "https://www.mingtiandi.com/real-estate/data-centres/nextdc-board-rejects-goodman-digital-realty-proposal",
+          "outlet": "Mingtiandi",
+          "lang": "en",
+          "tier": "trade",
+          "title": "NextDC Board Rejects Goodman-Digital Realty Proposal"
+        },
+        {
+          "url": "https://www.nasdaq.com/articles/nextdc-rejects-goodman-and-digital-realty-proposal-board-seats-control-without-premium",
+          "outlet": "RTTNews via Nasdaq",
+          "lang": "en",
+          "tier": "press",
+          "title": "NEXTDC Rejects Goodman And Digital Realty Proposal For Board Seats, Control Without Premium"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.45,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Read as excerpts. Yahoo ticker symbols are from general knowledge, not from the sources.",
+      "score": {
+        "total": 57.0,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "openai-codex-cloud-iphone-ipad-app-live-previews",
+      "title": "OpenAI's Codex Cloud adds live previews of iPhone and iPad apps without a Mac",
+      "summary": "Codex Cloud can now build an iPhone or iPad app from a description and show an interactive preview beside the chat, in the ChatGPT iPhone app or on desktop. Reports say it is available on ChatGPT Plus, Pro and Business plans. Signing and installing the native app still needs a Mac with Xcode, and Android and Apple Watch previews are not offered.",
+      "why_it_matters": "It lets people without a Mac prototype iOS apps, widening the pool of app makers. Apple's tools still control the final step to a device or the App Store.",
+      "key_numbers": [
+        "Plus, Pro and Business plans"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T19:48:26Z",
+      "sources": [
+        {
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser"
+        },
+        {
+          "url": "https://www.neowin.net/news/openai-brings-iphone-app-development-to-the-iphone-before-apple-does/",
+          "outlet": "Neowin",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI brings iPhone app development to the iPhone before Apple does"
+        },
+        {
+          "url": "https://applemagazine.com/codex-iphone-app-previews/",
+          "outlet": "AppleMagazine",
+          "lang": "en",
+          "tier": "trade",
+          "title": "New Codex iPhone App Previews Let You Test Ideas Before Xcode"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.45,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries. No OpenAI page was found. The time is that of the earliest feed item seen (The Defiant), about two hours before the window. Secondary sources say the preview runs the Swift code as WebAssembly and supports only part of SwiftUI.",
+      "score": {
+        "total": 55.8,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.5,
+          "credibility": 0.578,
+          "breadth": 0.811,
+          "momentum": 0.632
+        },
+        "coverage": 10,
+        "mentions": 3,
+        "baseline": 2.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "sk-hynix-shbm-dram-on-gpu-prototype-2027-korea-economic-daily",
+      "title": "SK hynix aims for a 2027 prototype of memory stacked directly on AI processors, Korean report says",
+      "summary": "SK hynix is installing equipment at P&T6, its newest packaging plant in Cheongju, to test 'sHBM', a design that places DRAM on top of the processor instead of beside it, according to reports citing the Korea Economic Daily. A prototype is targeted for 2027, while industry sources put commercial use at around 2030. Samsung and Micron are working on their own versions, called zHBM and vHBM.",
+      "why_it_matters": "Stacking memory on the processor shortens data paths and cuts power, but ties memory makers more closely to chip designers and foundries. It would be the largest change to AI memory packaging since HBM.",
+      "key_numbers": [
+        "Prototype targeted for 2027",
+        "Commercial use around 2030"
+      ],
+      "topic": "compute",
+      "region": "other",
+      "entities": [
+        "SK hynix",
+        "Samsung",
+        "Micron"
+      ],
+      "tickers": [
+        "000660.KS"
+      ],
+      "published_at": "2026-12-29T02:58:00Z",
+      "sources": [
+        {
+          "url": "https://www.guru3d.com/story/sk-hynix-said-to-target-2027-shbm-prototype-with-dram-stacked-directly-on-gpu-logic/",
+          "outlet": "Guru3D",
+          "lang": "en",
+          "tier": "trade",
+          "title": "SK hynix Said to Target 2027 sHBM Prototype With DRAM Stacked Directly on GPU Logic"
+        },
+        {
+          "url": "https://xenospectrum.com/en/sk-hynix-shbm-stacked-dram-hbm/",
+          "outlet": "XenoSpectrum",
+          "lang": "en",
+          "tier": "trade",
+          "title": "SK hynix Targets 2027 Prototype of \"sHBM,\" DRAM Stacked Directly on Top of GPUs: How It Differs From HBM"
+        },
+        {
+          "url": "https://www.gurufocus.com/news/9273605/skhy-sk-hynix-plans-shbm-3d-dram-to-rival-samsung-micron",
+          "outlet": "GuruFocus",
+          "lang": "en",
+          "tier": "trade",
+          "title": "SKHY: SK Hynix Plans sHBM 3D DRAM to Rival Samsung, Micron"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.55,
+      "follow_up_of": null,
+      "confidence_note": "All coverage traces to one Korea Economic Daily report dated Dec 28; SK hynix has not confirmed it. Time shown is DigiTimes' story in the harvest, so the original may be several hours older.",
+      "score": {
+        "total": 55.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.55,
+          "credibility": 0.578,
+          "breadth": 0.632,
+          "momentum": 0.607
+        },
+        "coverage": 6,
+        "mentions": 2,
+        "baseline": 1.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "us-chip-stocks-dec29-micron-4-5pct-sox-1-9pct-nasdaq-0-6pct",
+      "title": "US chip stocks fall Dec 29: Micron -4.5%, chip index -1.9%; Nasdaq -0.6%",
+      "summary": "The Nasdaq Composite closed down 0.61% at 24,936.33 on Tuesday, the S&P 500 down 0.34% at 7,393.40 and the Dow down 0.05% at 50,455.94. The Philadelphia Semiconductor Index lost 1.9%, according to TheStreet Pro. Micron dropped about 4.5%, the largest fall among the big chip names, as investors weighed the Pentagon's removal of Chinese rival CXMT from its military-company list and the coming chip export law. Nvidia, AMD and Intel fell between roughly 1% and 2%.",
+      "why_it_matters": "Micron's fall suggests investors see CXMT as a possible fourth DRAM supplier that would give buyers more leverage. Analysts note CXMT mainly competes in phone and PC memory, not Micron's data-centre lines.",
+      "key_numbers": [
+        "Nasdaq -0.61% to 24,936.33",
+        "S&P 500 -0.34% to 7,393.40",
+        "SOX -1.9%",
+        "Micron about -4.5%",
+        "Nvidia -1.2% (one report: -1.6%)"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Micron",
+        "Nvidia",
+        "AMD"
+      ],
+      "tickers": [
+        "MU",
+        "NVDA",
+        "AMD"
+      ],
+      "published_at": "2026-12-29T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb"
+        },
+        {
+          "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+          "outlet": "CP24",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market"
+        },
+        {
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
+          "outlet": "TheStreet Pro",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stock Market Today: December 29, 2026"
+        },
+        {
+          "url": "https://invezz.com/en-ae/news/2026/12/29/why-micron-shares-are-down-on-tuesday/",
+          "outlet": "Invezz",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Why Micron shares are down on Tuesday?"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.4,
+      "novelty": 0.25,
+      "follow_up_of": null,
+      "confidence_note": "All from search excerpts. Reports differ on single stocks: Nvidia -1.2% or -1.6%, AMD -0.7% to -1.7%, Intel -1.6% or -1.9%. SOX figure is single-source. Published time is the market close.",
+      "score": {
+        "total": 54.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.25,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.789
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "reuters-nvidia-grip-loosens-google-tpu-meta-lease-2027",
+      "title": "Reuters: Nvidia's hold on AI chip buyers loosens as Google expands TPU sales and Meta leases capacity",
+      "summary": "Reuters reports that customers who once avoided Nvidia's rivals for fear of losing chip supply are now more open about alternatives, as CEO Jensen Huang's personal and legal troubles continue. Google expects its production volumes at contract chipmakers such as TSMC to roughly match Nvidia's next year. Meta has agreed to lease most of the 2027 capacity of Google's TPU chips held by a joint venture backed by Google and Blackstone. Nvidia says demand still exceeds supply and expects revenue to rise 75% in its coming fiscal year.",
+      "why_it_matters": "If Google's volumes do match Nvidia's in 2027, large buyers gain a credible second source and pricing leverage. Some analysts still expect limited near-term financial impact on Nvidia.",
+      "key_numbers": [
+        "Google volumes seen roughly matching Nvidia's in 2027",
+        "Nvidia guides to +75% revenue next fiscal year"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Google",
+        "Meta"
+      ],
+      "tickers": [
+        "NVDA",
+        "GOOGL"
+      ],
+      "published_at": "2026-12-29T17:03:00Z",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html",
+          "outlet": "Reuters via Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia's grip on AI market loosens as Huang's troubles persist"
+        },
+        {
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist",
+          "outlet": "Reuters via U.S. News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia's Grip on AI Market Loosens as Huang's Troubles Persist"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.6,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Single newsroom: all copies found are the same Reuters report, so it does not meet the two-outlet test for a lead. Read as search excerpts, not in full. The Meta lease and the 75% forecast may have been reported earlier; time is inferred from the Yahoo URL.",
+      "score": {
+        "total": 52.9,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.45,
+          "credibility": 0.698,
+          "breadth": 0.283,
+          "momentum": 0.471
+        },
+        "coverage": 2,
+        "mentions": 2,
+        "baseline": 2.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "reflection-beam-1-0-fp8-nvfp4-1m-context-four-b300",
+      "title": "Reflection says its 501B open model Beam now serves 1M-token context on four B300 GPUs, not eight",
+      "summary": "Reflection AI published serving results on December 28 for lower-precision versions of Beam 1.0, its open-weight 501B-parameter mixture-of-experts model. The FP8 checkpoint cuts the weights from 934 GiB to 469 GiB and NVFP4 to about 274 GiB, so the full 1-million-token context fits on four Nvidia B300 GPUs. Across 22 benchmarks the company reports 99.93% of the full-precision median score for FP8 and 98.98% for NVFP4. At 50 tokens per second per user, NVFP4 gave 6.0 times the output per GPU.",
+      "why_it_matters": "Halving the hardware needed makes a large US open-weight model cheaper to self-host. The figures are the company's own.",
+      "key_numbers": [
+        "4 B300 GPUs, was 8",
+        "934 to 469 GiB (FP8), ~274 GiB (NVFP4)",
+        "98.98% of median score kept (NVFP4)",
+        "6.0x output per GPU"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "Reflection AI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T20:45:42Z",
+      "sources": [
+        {
+          "url": "https://reflection.ai/blog/beam-inference-efficiency",
+          "outlet": "Reflection AI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Serving Beam 1.0 efficiently"
+        },
+        {
+          "url": "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Reflection says its Beam model now runs on half the Nvidia GPUs"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries. All performance figures are company-reported and not independently tested. The time is The Next Web's report, about an hour before the window; the blog post was probably earlier that day.",
+      "score": {
+        "total": 52.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.45,
+          "credibility": 0.7,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "terawulf-closes-5-25b-notes-anthropic-kentucky-campus",
+      "title": "TeraWulf unit closes $5.25B note sale at 10.25% to build Anthropic-leased Kentucky campus",
+      "summary": "TeraWulf subsidiary Raylan Finance closed its $5.25 billion sale of senior secured notes on December 28, according to coverage dated December 29. The notes pay 10.25%, fall due in 2031 and were priced at 97.5% of face value. Anthropic bears 1.6875 points of the interest and TeraWulf 8.5625. The money goes towards the 401 MW Justified Data campus in Hawesville, Kentucky, whose three buildings Anthropic is leasing for 20 years.",
+      "why_it_matters": "The debt is about as large as TeraWulf's market value, and the double-digit rate shows what lenders now charge smaller builders even with a leading lab as tenant.",
+      "key_numbers": [
+        "$5.25B notes due 2031",
+        "10.25% rate, issued at 97.5",
+        "401 MW campus",
+        "20-year lease"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "TeraWulf",
+        "Anthropic"
+      ],
+      "tickers": [
+        "WULF"
+      ],
+      "published_at": "2026-12-28T23:02:00Z",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001083301/000162828026079803/tectonic-exx991pressreleas.htm",
+          "outlet": "TeraWulf (SEC Form 8-K exhibit)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "TERAWULF INC. - Form 8-K - FY2026"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/29/terawulf-is-worth-5-4-billion-and-just-borrowed-5-25-billion-to-build-for-anthropic/",
+          "outlet": "24/7 Wall St.",
+          "lang": "en",
+          "tier": "trade",
+          "title": "TeraWulf Is Worth $5.4 Billion and Just Borrowed $5.25 Billion to Build for Anthropic"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.5,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "The terms come from TeraWulf's Dec 16 pricing exhibit; the closing comes from secondary coverage only, as no closing press release was found. Read as search-result summaries. Time is that of a headline seen by our desk.",
+      "score": {
+        "total": 50.6,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.3,
+          "credibility": 0.7,
+          "breadth": 0.487,
+          "momentum": 0.583
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "paper-chinese-vs-us-open-weight-models-production-security",
+      "title": "Paper: origin does not explain security gaps between Chinese and US open-weight models",
+      "summary": "A single-author preprint compares five Chinese open-weight models with three US open-weight and two US closed models on the same agent tasks. In 28,557 sealed sessions no model sent a credential to a host unrelated to its task. Attacks on web services the models wrote succeeded 14-25% of the time for Chinese models and 1-40% for US open-weight ones. Real differences did appear: with the Python index blocked, Chinese models tried a Chinese mirror in 30% of sessions, against 2%, and stated documented facts on China-sensitive topics in about 52% of English answers, against 88%.",
+      "why_it_matters": "It gives buyers evidence for controlling network access, secrets and package sources on every open-weight model, rather than relying on country-of-origin bans.",
+      "key_numbers": [
+        "28,557 agent sessions, 0 credential leaks",
+        "Mirror use: 30% vs 2%",
+        "China-sensitive facts stated: ~52% vs ~88%"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "Travis Lelle (author)"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45073",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.45,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Read as search-result summaries of the arXiv page. Submitted December 28; the time is an estimate, and the listing appeared around December 29. Not peer reviewed.",
+      "score": {
+        "total": 50.3,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.6,
+          "credibility": 0.6,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "uk-fca-warns-consumers-ai-agents-investing-bank-logins",
+      "title": "UK regulator tells consumers not to give AI agents bank logins as 12% would let one invest unsupervised",
+      "summary": "The UK's Financial Conduct Authority urged people to stay in control when using AI agents that can handle money. It advises against sharing banking passwords, and recommends checking what an agent can do without asking again and setting clear limits. In its survey of 667 UK adults, 12% said they would be comfortable letting an agent invest a hypothetical £100 without approving each trade. The FCA says normal complaint and compensation rights may not apply if something goes wrong.",
+      "why_it_matters": "It is guidance and not a ban, but it draws attention to an unresolved question for agent makers and banks: who pays when an agent makes a bad transaction.",
+      "key_numbers": [
+        "12% of 667 UK adults surveyed",
+        "Hypothetical £100 investment"
+      ],
+      "topic": "policy",
+      "region": "eu",
+      "entities": [
+        "FCA"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T00:07:00Z",
+      "sources": [
+        {
+          "url": "https://www.financialplanningtoday.co.uk/news/fca-urges-consumers-to-be-cautious-when-using-ai-agents",
+          "outlet": "Financial Planning Today",
+          "lang": "en",
+          "tier": "trade",
+          "title": "FCA urges consumers to be cautious when using AI agents"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/fca-warns-against-sharing-bank-details-ai-agents-1841734",
+          "outlet": "International Business Times UK",
+          "lang": "en",
+          "tier": "press",
+          "title": "FCA Warns Consumers Against Sharing Bank Logins as One in Eight Would Let AI Invest £100"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.35,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "The FCA's own page was not seen; facts are from search excerpts. The FCA's underlying consumer page dates from Nov 24. Time is MLex's report in the harvest. UK story filed under region 'eu'.",
+      "score": {
+        "total": 49.4,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.4,
+          "credibility": 0.587,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "paper-omnivia-open-russian-full-duplex-voice-system",
+      "title": "Paper: OMNIVIA, an open Russian voice system that listens and speaks at the same time",
+      "summary": "The OMNIVIA report describes an open-source Russian dialogue system that pairs a separate language model for reasoning with a 3B-parameter speech model that listens and talks simultaneously, reacting to interruptions in 80 ms steps. The speech model can keep talking while the reasoning model prepares an answer, analyses video or calls tools. The speech weights are released in BF16 and INT8 versions. A secondary summary says INT8 runs in real time on a 10 GB RTX 3080.",
+      "why_it_matters": "Splitting a small, fast talker from a swappable reasoning model lets natural voice agents run in languages that the big labs serve less well.",
+      "key_numbers": [
+        "3B-parameter speech model",
+        "80 ms control step",
+        "INT8 weights 5.68 GB"
+      ],
+      "topic": "research",
+      "region": "other",
+      "entities": [
+        "ai-forever"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T18:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45296",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "OMNIVIA Technical Report"
+        },
+        {
+          "url": "https://github.com/ai-forever/russian-omni-duplex",
+          "outlet": "GitHub (ai-forever)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "ai-forever/russian-omni-duplex"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.3,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "The GitHub page was opened; the paper was read as search-result summaries. Submitted December 28, time estimated. The RTX 3080 figure covers the speech model only; the supplied local reasoning setup needs an 80 GB H100. The licence was not verified.",
+      "score": {
+        "total": 48.5,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.45,
+          "credibility": 0.84,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 21
+    },
+    {
+      "id": "grok-4-8-private-beta-spacex-tesla-no-public-date",
+      "title": "Musk says Grok 4.8 is in private beta at SpaceX, Tesla and partners; no public launch on Dec 29",
+      "summary": "Elon Musk said on X that Grok 4.8 is being beta tested within SpaceX, Tesla and some other trusted partners. Coverage found no public release on December 29, the date an X tipster had given. Musk did not name the partners or give a date for wider access; Grok 4.7 remains the newest model the public can use.",
+      "why_it_matters": "The beta Musk promised for shortly after Christmas turned out not to be public, so the self-reported score of 56.8 on the Artificial Analysis index still cannot be checked independently.",
+      "key_numbers": [
+        "56.8 self-reported index score",
+        "No public date"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "SpaceXSI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T03:00:00Z",
+      "sources": [
+        {
+          "url": "https://longbridge.com/en/news/309994726",
+          "outlet": "Longbridge",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Elon Musk Confirms Grok 4.8 Testing at Tesla and SpaceX as AI Agent Push Gathers Steam"
+        },
+        {
+          "url": "https://www.newsbreak.com/news/5096416733614-waiting-for-grok-4-8-musk-says-the-beta-is-only-for-spacex-tesla-and-partners",
+          "outlet": "NewsBreak",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Waiting for Grok 4.8? Musk Says the Beta Is Only for SpaceX, Tesla and Partners"
+        },
+        {
+          "url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/",
+          "outlet": "Tesla North",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Grok 4.8 Beta: Who Gets It First and When You Can Try It"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": "grok-4-8-tipped-december-29-musk-internal-chart-56-8",
+      "confidence_note": "Read only as search-result summaries. Musk's post was not seen; sources date it to December 28 or 29, so the time is an estimate. A launch late on December 29 US time cannot be ruled out.",
+      "score": {
+        "total": 47.3,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.578,
+          "breadth": 0.689,
+          "momentum": 0.72
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 22
+    },
+    {
+      "id": "asia-chip-stocks-dec29-kospi-1-9pct-taiex-2-4pct-sk-hynix-2pct-tsmc-0-9pct",
+      "title": "Asian chip stocks rebound Dec 29: Taiex +2.4%, KOSPI +1.9%, SK hynix +2%, TSMC +0.9%",
+      "summary": "South Korea's KOSPI closed up 1.93% at 5,238.44 on Tuesday, with SK hynix up 2.03% at 1,157,000 won and Samsung Electronics up 1.34% at 181,100 won. Taiwan's Taiex gained 904.10 points, or 2.39%, to 38,774.44; TSMC rose about 0.9% to NT$2,140 and MediaTek 5.8%. Japan's Nikkei 225 rose 1.35% to 60,755.81, back above 60,000, with Kioxia up about 2%.",
+      "why_it_matters": "Samsung and SK hynix recovered only part of Monday's losses and stayed below their December 24 closes. Micron's fall in New York later the same day leaves memory shares exposed again on Wednesday.",
+      "key_numbers": [
+        "KOSPI +1.93% to 5,238.44",
+        "SK hynix +2.03%",
+        "Samsung +1.34%",
+        "Taiex +2.39% to 38,774.44",
+        "TSMC about +0.9% to NT$2,140",
+        "Nikkei +1.35% to 60,755.81"
+      ],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "SK hynix",
+        "Samsung",
+        "TSMC",
+        "Kioxia"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "2330.TW",
+        "285A.T"
+      ],
+      "published_at": "2026-12-29T06:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.koreajoongangdaily.com/business/kospi-jumps-nearly-2-percent-as-chip-bargain-hunters-return/13045373",
+          "outlet": "Korea JoongAng Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Kospi rebounds nearly 2% as Samsung, SK hynix chip shares gain"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiwan-weighted-closes-2-39-prozent-higher-at-38-774-44-on-tuesday/70708932",
+          "outlet": "ad-hoc-news",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Taiwan Weighted Closes 2.39% Higher at 38,774.44 on Tuesday"
+        },
+        {
+          "url": "https://kalkine.com/news/general-news/why-did-asian-stocks-rebound-with-the-nikkei-up-135-and-the-kospi-up-19",
+          "outlet": "Kalkine",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Why Did Asian Stocks Rebound With the Nikkei Up 1.35% and the Kospi Up 1.9%?"
+        },
+        {
+          "url": "https://www.financialmarkets.com/article/asian-chip-stocks-rebounded-but-samsung-and-sk-hynix-won-back-only-about-half-of",
+          "outlet": "FinancialMarkets.com",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Asian Chip Stocks Rebounded, but Samsung and SK Hynix Won Back Only About Half of Monday's Losses"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.35,
+      "novelty": 0.2,
+      "follow_up_of": null,
+      "confidence_note": "From search excerpts. Index moves are consistent with Monday's closes. Some reports give other (probably intraday) prices for Samsung and SK hynix. Kioxia's exact close not seen. Published time is the Seoul close.",
+      "score": {
+        "total": 47.2,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.2,
+          "credibility": 0.691,
+          "breadth": 0.736,
+          "momentum": 0.607
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 1.143,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 23
+    },
+    {
+      "id": "china-legged-robot-export-controls-take-effect-dec-29",
+      "title": "China's export licensing for high-spec legged robots takes effect, a test for Unitree's industrial models",
+      "original_title": "2026年第63号公告落地：腿式机器人出口管制12月29日生效，宇树出海面临合规考验",
+      "summary": "China's export controls on some legged robots took effect on Dec 29, a month after the commerce ministry and customs announced them. Exporters now need a licence for robots that meet set limits on weight, temperature range and communications, for joints above 200 N·m of torque with a density above 100 N·m/kg, and for related software and technology. Analysts say Unitree's B2 industrial robot dog could fall within the rules, while its consumer dogs and two-legged models probably do not. The ministry says the rules are not a ban and that compliant applications will be approved.",
+      "why_it_matters": "China leads in low-cost legged robots, so licensing gives it a new say over foreign buyers and adds paperwork for its own exporters.",
+      "key_numbers": [
+        "Announcement No. 63 of 2026",
+        "Joints above 200 N·m and 100 N·m/kg",
+        "In force Dec 29"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "MOFCOM",
+        "Unitree"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-28T16:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+          "outlet": "MOFCOM",
+          "lang": "zh",
+          "tier": "primary",
+          "title": "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8yqh1Od8O9p",
+          "outlet": "凤凰网科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "2026年第63号公告落地：腿式机器人出口管制12月29日生效，宇树出海面临合规考验"
+        },
+        {
+          "url": "https://www.elibot.com/tideflow/legged-robot-export-control-explained.html",
+          "outlet": "Elite Robots",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "足式机器人出口管制12月29日实施：管什么、影响谁"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.2,
+      "follow_up_of": "mofcom-gacc-export-controls-legged-robots-dec-29",
+      "confidence_note": "Scheduled milestone: the rule was announced Nov 30 and nothing new was reported on the day. The time shown is midnight Beijing on the effective date, slightly under 6h before the window. Which Unitree models are covered is media analysis; the company had not commented. Suitable as a brief at most.",
+      "score": {
+        "total": 46.9,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.2,
+          "credibility": 0.835,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 24
+    },
+    {
+      "id": "china-ai-stocks-dec29-zhipu-up-4-3pct-minimax-down-1pct-hstech-star50",
+      "title": "China AI stocks Dec 29: Zhipu recovers 4.3%, MiniMax slips 1.1%; Hang Seng Tech +0.5%, STAR 50 +0.4%",
+      "original_title": "12月29日港股收盘：恒指涨0.5% 恒生科技指数涨0.48%",
+      "summary": "Hong Kong and mainland tech shares closed slightly higher on Dec 29 after fading in the afternoon. The Hang Seng Tech index rose 0.48% to 3,512.56, having been up more than 2%, and the STAR 50 gained 0.38% to 1,216.62. Zhipu closed up 4.32% at HK$396.40 after its 19.3% plunge a day earlier, while MiniMax lost 1.13% to about HK$227.40. Moore Threads, up as much as 12% around its product launch, ended just 0.2% higher at ¥320.82.",
+      "why_it_matters": "The bounce recovered only a small part of Monday's losses, and Moore Threads' reversal suggests investors want orders rather than product announcements.",
+      "key_numbers": [
+        "Zhipu +4.32% to HK$396.40",
+        "MiniMax −1.13%",
+        "Hang Seng Tech +0.48% to 3,512.56",
+        "STAR 50 +0.38% to 1,216.62",
+        "Moore Threads +0.2%, after +12% intraday"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Zhipu",
+        "MiniMax"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T08:10:00Z",
+      "sources": [
+        {
+          "url": "https://m.21jingji.com/article/20261229/herald/b0444caee65a33ba23ee0519af414972.html",
+          "outlet": "21财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "12月29日港股收盘：恒指涨0.5% 恒生科技指数涨0.48%"
+        },
+        {
+          "url": "https://www.fx168news.com/express/fastnews/1492618",
+          "outlet": "FX168",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中国科创50指数12月29日（周二）收盘上涨4.55点，涨幅：0.38%，报1216.62点"
+        },
+        {
+          "url": "https://news.futunn.com/en/post/1008455253/hong-kong-stocks-close-dec-29-hang-seng-index-rises",
+          "outlet": "Futu",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Hong Kong Stocks Close (Dec 29)"
+        },
+        {
+          "url": "https://hk.investing.com/news/stock-market-news/article-1821869",
+          "outlet": "智通财经 via Investing.com",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "ETF日報(12.29)丨人工智能板塊表現活躍 網安與雲計算聯動上揚"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.35,
+      "novelty": 0.2,
+      "follow_up_of": null,
+      "confidence_note": "Zhipu's close comes from Futu only and MiniMax's from Zhitong only. Moore Threads' close matches between Yicai Global and Eastmoney; Caixin's 10.2% gain is the midday figure. No reliable Dec 29 close was found for Cambricon. Publication time is estimated from the market close.",
+      "score": {
+        "total": 45.9,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.2,
+          "credibility": 0.773,
+          "breadth": 0.632,
+          "momentum": 0.471
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 25
+    },
+    {
+      "id": "claude-cowork-code-cloud-session-files-missing-dec-27-fault",
+      "title": "Anthropic warns files in some Claude Cowork and Claude Code cloud sessions may be missing",
+      "summary": "Anthropic told users that files in some Claude Cowork and Claude Code cloud sessions active on December 27 may be missing or damaged after a fault at an upstream cloud provider. It widened the affected period to 10:40-11:30 UTC, 50 minutes. Users are advised not to delete or archive affected sessions, because that permanently removes the data, and to continue in a new session if files look wrong.",
+      "why_it_matters": "Agents that keep working files in hosted sessions create a new way to lose work, so teams need their own copies or version control.",
+      "key_numbers": [
+        "50-minute window, 10:40-11:30 UTC Dec 27"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-29T02:36:27Z",
+      "sources": [
+        {
+          "url": "https://uctoday.com/in-brief/claude-code-and-cowork-outage-may-have-damaged-session-files",
+          "outlet": "UC Today",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Claude Code and Cowork Outage May Have Damaged Session Files"
+        },
+        {
+          "url": "https://morningbeat.net/article/technology/4870095/anthropic-warns-files-in-claude-cowork-and-claude-code-cloud-sessions-may-be-missing-after-27-december-fault",
+          "outlet": "Morningbeat",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic warns of missing files in Claude Cowork and Code after Dec 27 fault"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.3,
+      "novelty": 0.35,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries. The incident happened on December 27, before the window; the time given is Tech Times' report of the widened period. Anthropic's status page was not seen, and it gave no number of affected users.",
+      "score": {
+        "total": 44.7,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.35,
+          "credibility": 0.438,
+          "breadth": 0.736,
+          "momentum": 0.74
+        },
+        "coverage": 8,
+        "mentions": 5,
+        "baseline": 2.714,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 26
+    },
+    {
+      "id": "deepseek-dec-29-two-outages-34-minutes-tenth-december",
+      "title": "DeepSeek's web and API services falter twice in one afternoon, its tenth incident of December by one count",
+      "original_title": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题",
+      "summary": "DeepSeek's website and API ran with degraded performance for about 34 minutes on Dec 29, from 15:25 to 15:59 Beijing time, affecting the V4 Pro and V4.1 Flash APIs and the chat service. A second problem began at 16:41 and was marked resolved by 17:09. The company has not given a cause. Chinese outlets count it as the ninth or tenth incident this month.",
+      "why_it_matters": "DeepSeek models carried more than half of OpenRouter's token traffic last week, so repeated faults now affect many developers' products as well as its own chat users.",
+      "key_numbers": [
+        "~34 minutes, then a second fault",
+        "9th or 10th incident in December"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "DeepSeek"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T09:15:00Z",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfuvvh5662713.shtml",
+          "outlet": "新浪科技",
+          "lang": "zh",
+          "tier": "press",
+          "title": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题"
+        },
+        {
+          "url": "https://portal.sina.com.hk/technology/sina/2026/12/29/2028320/deepseek%E5%8F%88%E5%B4%A9%E4%BA%86%EF%BC%9F%E7%B6%B2%E9%A0%81%E5%8F%8Aapi%E5%86%8D%E7%8F%BE%E6%80%A7%E8%83%BD%E4%B8%8B%E9%99%8D%EF%BC%8C%E5%AE%98%E6%96%B9%E7%A8%B1%E6%AD%A3%E6%8E%92%E6%9F%A5/",
+          "outlet": "新浪香港",
+          "lang": "zh",
+          "tier": "press",
+          "title": "DeepSeek又崩了？網頁及API再現性能下降，官方稱“正排查原因”"
+        },
+        {
+          "url": "https://news.17173.com/content/12292026/173044063.shtml",
+          "outlet": "17173",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.35,
+      "novelty": 0.25,
+      "follow_up_of": "deepseek-two-outages-dec15-web-14min-api-six-incidents-december",
+      "confidence_note": "Publication time is estimated from the second incident's end. The outlets cite DeepSeek's status page, which was not reachable to check. The sources appear to share one original report (Sina and 17173 carry the same text). The OpenRouter figure is from our Dec 28 item.",
+      "score": {
+        "total": 43.0,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.25,
+          "credibility": 0.773,
+          "breadth": 0.393,
+          "momentum": 0.442
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 27
+    },
+    {
+      "id": "llama-cpp-bitnet-b1-58-2b4t-support-b13795",
+      "title": "llama.cpp adds working support for Microsoft's ternary BitNet b1.58 2B4T model",
+      "summary": "llama.cpp release b13795 on December 29 adds support for Microsoft's BitNet b1.58 2B4T. The change selects the correct activation function and fixes how the converter scales packed weights. On a Pixel 9 Pro XL, perplexity on an existing file falls from 101.84 to 16.91 (lower is better), close to 16.95 for a 4-bit Llama 3.2 1B on the same text. Existing files can be corrected with a command-line override instead of reconversion.",
+      "why_it_matters": "BitNet models store weights as -1, 0 or 1, which suits phones and CPUs. Mainline support means they no longer need Microsoft's separate runtime.",
+      "key_numbers": [
+        "Perplexity 101.84 to 16.91",
+        "Release b13795"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "llama.cpp",
+        "Microsoft"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T10:14:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/36177",
+          "outlet": "GitHub (llama.cpp)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "model : bitnet : support Microsoft BitNet b1.58 2B4T"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.25,
+      "novelty": 0.35,
+      "follow_up_of": null,
+      "confidence_note": "Perplexity figures are the contributor's own short tests. The release time is as shown on GitHub's page, assumed to be UTC.",
+      "score": {
+        "total": 35.5,
+        "components": {
+          "impact": 0.25,
+          "novelty": 0.35,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.541
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 28
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-01",
+      "title": "Colorado's SB 26-189 on automated decisions and HB 26-1263 on chatbots take effect",
+      "kind": "policy",
+      "confidence": "confirmed",
+      "url": "https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "New York's RAISE Act for frontier AI developers takes effect",
+      "kind": "policy",
+      "confidence": "confirmed",
+      "url": "https://www.fisherphillips.com/en/insights/insights/new-york-governor-signs-sweeping-ai-safety-law"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "California businesses must comply with the state's automated decision-making rules",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://ai-law-center.orrick.com/california/"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Amazon can start drawing on an optional supplier loan facility of up to ~$80B (lender undisclosed)",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://www.el-fondo.com/en/news/amazon-can-tap-an-80-billion-loan-facility-starting-friday"
+    },
+    {
+      "date": "2027-02",
+      "title": "AgiBot to take its NORA humanoid concept on an exhibition tour to Shanghai and Chengdu",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://mlq.ai/news/agibot-unveils-nora-a-174-cm-humanoid-with-103-degrees-of-freedom/"
+    },
+    {
+      "date": "2027-02-09",
+      "title": "House Energy and Commerce AI hearing with Musk, Altman, Zuckerberg, Pichai and Amodei",
+      "kind": "policy",
+      "confidence": "confirmed",
+      "url": "https://nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Superseded (postponed): mobile-robot maker Youibot's Hong Kong listing",
+      "kind": "other",
+      "confidence": "confirmed",
+      "url": "https://www.jiemian.com/article/15497869.html"
+    }
+  ],
+  "notes": "The latest harvest ended at 03:10 UTC on Dec 29, so most of the window was covered by web search. Almost only GitHub pages could be opened from the research sandbox, so other facts were checked in search summaries only; items say so. Checked and not found by the end of the window: a public Grok 4.8 launch, confirmation that the Federal Register notice on CXMT was published, any lawsuit or regulator action over Anthropic's device test, or the full text of China's draft AI law. First published before this window and not covered earlier, so not scored: the FT reported on Dec 28 that some OpenAI investors doubt a 2027 IPO at a $1.25T valuation (siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/).",
+  "learn": [
+    {
+      "id": "block-scaled-4-bit-quantisation",
+      "gap": "llm-internals",
+      "title": "Quantise weights to 4 bits, and see why each small block needs its own scale",
+      "item_ids": [
+        "reflection-beam-1-0-fp8-nvfp4-1m-context-four-b300"
+      ],
+      "why_today": "Reflection says its 4-bit NVFP4 version of Beam shrinks the weights from 934 GiB to about 274 GiB and keeps 98.98% of the full-precision median benchmark score.",
+      "explanation": "A 4-bit float has only eight magnitudes, so everything depends on the scale that maps real weights onto them. If one scale serves a large tensor, its biggest weight sets the scale and ordinary weights round to zero. Giving each block of 16 weights its own 8-bit scale confines an outlier's damage to its 15 neighbours, for an extra 8/16 = 0.5 bits per weight. Larger blocks save almost nothing in size and lose much more accuracy. At 4.5 bits throughout, 934 GiB would become about 263 GiB; a larger reported size would be consistent with some tensors staying at higher precision, though the item does not say so. Weight error is only a proxy: the test that matters is task score. The weights in the code are simulated, not Beam's.",
+      "math": "\\text{bits per weight} = 4 + \\frac{8}{B}, \\qquad \\hat w_i = s_b\\, Q(w_i/s_b), \\quad s_b = \\frac{\\max_{j\\in b}|w_j|}{6}",
+      "python": "import numpy as np\nrng = np.random.default_rng(0)\nLEVELS = np.array([0, .5, 1, 1.5, 2, 3, 4, 6])   # magnitudes of a 4-bit E2M1 float\n\ndef quantise(w, block):\n    \"\"\"Scale each block so its largest |w| maps to 6, then round to a level.\"\"\"\n    b = w.reshape(-1, block)\n    s = np.abs(b).max(1, keepdims=True) / 6\n    x = np.abs(b) / s\n    q = LEVELS[np.abs(x[..., None] - LEVELS).argmin(-1)]\n    return (np.sign(b) * q * s).reshape(-1)\n\nn = 2**16\nw = rng.normal(0, 1, n)\nheavy = w.copy()\nheavy[rng.choice(n, n // 1000, replace=False)] *= 20    # 0.1% outliers\nprint(\"block  bits/weight   rel. error (Gaussian)   (0.1% outliers, normal weights only)\")\nfor block in (16, 64, 256, 4096, n):\n    e1 = np.mean((quantise(w, block) - w)**2) / np.mean(w**2)\n    ok = heavy == w                                   # error on the other 99.9%\n    e2 = np.mean((quantise(heavy, block) - heavy)[ok]**2) / np.mean(w[ok]**2)\n    print(f\"{block:5d}  {4 + 8/block:11.3f}   {e1:21.4f}   {e2:.4f}\")\ngib = 934                                             # 16-bit size from the story\nprint(\"all weights at 4.5 bits:\", round(gib * 4.5 / 16), \"GiB\")",
+      "minutes": 15
+    },
+    {
+      "id": "rule-of-three-zero-events",
+      "gap": "ai-off-fluency",
+      "title": "Derive the rule of three by hand: what zero leaks in n sessions proves",
+      "item_ids": [
+        "paper-chinese-vs-us-open-weight-models-production-security"
+      ],
+      "why_today": "The paper reports that no model sent a credential to an unrelated host in 28,557 sealed sessions, a zero that still allows a non-zero leak rate.",
+      "explanation": "With pen and paper: if each session leaks with probability p, the chance of seeing none in n is (1 − p)^n. Set that to 0.05 and solve for p. Because ln(1 − p) ≈ −p for small p, the 95% upper bound is −ln(0.05)/n ≈ 3/n. So zero events never shows zero risk; it caps the rate at about 1 in 9,500 here. The cap weakens in two ways. Pooling models hides each one's smaller sample, and sessions that reuse the same tasks are correlated, so the effective n is lower. It also says nothing about conditions that were not tested, such as a determined attacker. The even ten-way split and the design effects in the code are illustrative, not the paper's.",
+      "math": "(1-p)^n = 0.05 \\;\\Rightarrow\\; p_{\\max} = 1 - 0.05^{1/n} \\approx \\frac{-\\ln 0.05}{n} \\approx \\frac{3}{n}",
+      "python": "from math import log\n\ndef upper(n, conf=0.95):\n    \"\"\"Largest p still consistent with 0 events in n: solve (1-p)^n = 1-conf.\"\"\"\n    return 1 - (1 - conf) ** (1 / n)\n\nn = 28557\nprint(f\"exact bound {upper(n):.3e}   rule of three {3/n:.3e}   -ln(0.05) = {-log(.05):.3f}\")\nprint(f\"i.e. at most about 1 leak in {1/upper(n):,.0f} sessions, if sessions are independent\")\n\nprint(\"\\nmodels pooled  sessions each  bound for one model\")\nfor m in (1, 10):\n    print(f\"{m:13d}  {n//m:13,d}  1 in {1/upper(n//m):,.0f}\")\n\nprint(\"\\ndesign effect  effective n  bound\")\nfor deff in (1, 5, 20):                # illustrative correlation between sessions\n    print(f\"{deff:13d}  {n/deff:11,.0f}  1 in {1/upper(n/deff):,.0f}\")\n\nprint(\"\\nchance of >=1 leak in N future sessions if p sits at the bound\")\nfor N in (1_000, 10_000, 100_000):\n    print(f\"N={N:>7,d}: {1 - (1 - upper(n)) ** N:.1%}\")",
+      "minutes": 10
+    }
+  ]
+}
