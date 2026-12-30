@@ -1,0 +1,1713 @@
+{
+  "date": "2026-12-30",
+  "window": {
+    "start": "2026-12-29T21:48:00Z",
+    "end": "2026-12-30T21:48:00Z"
+  },
+  "tldr": [
+    "The New York Times reports that SpaceX engineers used Anthropic's Claude for more than a year to help train Grok, against Anthropic's terms. Elon Musk says he cut Anthropic off over 'tainted data', not the reverse.",
+    "Oracle has reportedly arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's Jalapeño chips. New Mexico's Supreme Court temporarily blocked bonds of up to $130 billion for Google's Project Rancho data centre.",
+    "Xiaomi unveiled Robotics-2, a robot model with more than 10 billion parameters that it plans to open-source. Chinese police warned companies about AI-assisted thefts through direct bank links; one case involved losses above ¥18 million."
+  ],
+  "items": [
+    {
+      "id": "nyt-spacex-trained-grok-on-claude-access-cut-musk-disputes",
+      "title": "NYT: SpaceX engineers used Claude to train Grok for over a year; Musk disputes who cut access",
+      "summary": "The New York Times, citing current and former employees, reports that SpaceX engineers used Anthropic's Claude for more than a year to help train Grok, sometimes feeding it Claude's answers, which Anthropic's terms do not allow. After Anthropic complained in November, SpaceX cut staff access and closed projects involving hundreds of workers, the paper says; Anthropic also gained a right to audit SpaceX's use. Elon Musk replied on X that he cut Anthropic off, not the reverse, over 'tainted data', and called its coding examples a 'microscopic number' beside about 130 trillion training tokens. He also said Tesla signed a long-term Anthropic deal last week.",
+      "why_it_matters": "Labs have mostly aimed distillation complaints at Chinese rivals; this one concerns a large US competitor that also rents computing power to Anthropic under a deal worth up to $120.5B through 2029. It raises questions about how independent Grok's gains are.",
+      "key_numbers": [
+        "More than 1 year of reported use",
+        "Hundreds of workers on closed projects",
+        "~130T training tokens, per Musk",
+        "Up to $120.5B compute deal through 2029"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "SpaceX",
+        "Anthropic",
+        "Tesla"
+      ],
+      "tickers": [
+        "SPCX",
+        "ANT"
+      ],
+      "published_at": "2026-12-30T15:00:00Z",
+      "sources": [
+        {
+          "url": "https://whbl.com/2026/12/30/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports/",
+          "outlet": "Reuters via WHBL",
+          "lang": "en",
+          "tier": "press",
+          "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute"
+        },
+        {
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/",
+          "outlet": "Forbes",
+          "lang": "en",
+          "tier": "press",
+          "title": "SpaceX Engineers Caught Secretly Training Grok On Anthropic's Claude, Report Says"
+        },
+        {
+          "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+          "outlet": "Electrek",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Tesla lost Claude AI for days after SpaceX used it to train Grok: report"
+        },
+        {
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report",
+          "outlet": "Seeking Alpha",
+          "lang": "en",
+          "tier": "press",
+          "title": "SpaceX, Tesla employees briefly cut off from Anthropic AI models over Grok training: report (ANT)"
+        },
+        {
+          "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Musk disputes report SpaceX used Anthropic AI to train Grok"
+        }
+      ],
+      "coverage": 14,
+      "impact": 0.7,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries; the NYT article itself was not opened. The training allegations rest on its unnamed sources. Musk called the report half-truths and lies but, per several outlets, did not explicitly deny the training. How much of Grok's data came from Claude is unknown, and accounts differ on the sequence of access cuts (January or November). The Tesla deal is Musk's statement only; no announcement by Tesla or Anthropic was seen. Publication time is estimated.",
+      "score": {
+        "total": 73.4,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.7,
+          "credibility": 0.834,
+          "breadth": 0.903,
+          "momentum": 0.471
+        },
+        "coverage": 14,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "new-mexico-supreme-court-halts-google-project-rancho-lea-county-bonds",
+      "title": "New Mexico's top court freezes $130B bond deal for Google's Project Rancho data centre",
+      "summary": "The New Mexico Supreme Court on Dec 29 temporarily blocked Lea County from closing or issuing bonds for Google's Project Rancho data centre, at the state attorney general's request. The order covers county ordinances 113, 114 and 115 and stands until the court rules further; responses are due by Jan 5. Commissioners had approved the deal 4-1 on Nov 19. The state argues that county ownership of the site under the bond structure would exempt it from property tax.",
+      "why_it_matters": "The case tests a tax structure used to attract data centres, and a loss would alter the project's economics. The $130B is a ceiling on bonds, not the project's price or county debt.",
+      "key_numbers": [
+        "$130B bond ceiling ($135B per Source NM)",
+        "4-1 county vote on Nov 19",
+        "responses due Jan 5"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Google",
+        "New Mexico Department of Justice",
+        "Lea County"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2026-12-29T23:10:00Z",
+      "sources": [
+        {
+          "url": "https://nmdoj.gov/press-release/media-alert-new-mexico-supreme-court-grants-the-nmdojs-request-to-halt-lea-county-data-center-deal/",
+          "outlet": "New Mexico Department of Justice",
+          "lang": "en",
+          "tier": "primary",
+          "title": "New Mexico Supreme Court Grants the NMDOJ's Request to Halt Lea County Data Center Deal"
+        },
+        {
+          "url": "https://sourcenm.com/2026/12/30/new-mexico-supreme-court-grants-halt-on-lea-county-data-center-deal/",
+          "outlet": "Source New Mexico",
+          "lang": "en",
+          "tier": "press",
+          "title": "New Mexico Supreme Court grants halt on Lea County data center deal"
+        },
+        {
+          "url": "https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040",
+          "outlet": "Albuquerque Journal",
+          "lang": "en",
+          "tier": "press",
+          "title": "New Mexico Supreme Court hits pause on $130 billion Google data center deal in Lea County"
+        },
+        {
+          "url": "https://www.krqe.com/news/new-mexico/new-mexico-supreme-court-grants-request-to-halt-lea-co-data-center-deal/",
+          "outlet": "KRQE",
+          "lang": "en",
+          "tier": "press",
+          "title": "New Mexico Supreme Court grants request to halt Lea Co. data center deal"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.55,
+      "novelty": 0.55,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. The stay is temporary and the court has not ruled on the restraining-order request. Outlets differ on the ceiling, $130B or $135B.",
+      "score": {
+        "total": 66.4,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.55,
+          "credibility": 0.879,
+          "breadth": 0.777,
+          "momentum": 0.689
+        },
+        "coverage": 9,
+        "mentions": 2,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "oracle-15-7b-broadcom-supplier-loan-openai-jalapeno-chips",
+      "title": "Oracle lines up a loan of up to $15.7B from Broadcom to buy OpenAI's Jalapeño chips, report says",
+      "summary": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, which it could then lease to OpenAI, The Information reported. Filings by Oracle and Broadcom carry matching terms but name neither the counterparty nor the chips. Oracle's filing reportedly shows a supplier loan at a fixed 5.50%, with nothing drawn as of Nov 30.",
+      "why_it_matters": "The chip designer is lending its customer the money to buy its product, spreading supplier financing beyond Nvidia. It also gives OpenAI a route to non-Nvidia inference capacity while leaving credit exposure with Oracle and Broadcom.",
+      "key_numbers": [
+        "up to $15.7B supplier loan",
+        "5.50% fixed rate",
+        "$0 drawn as of Nov 30"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Oracle",
+        "Broadcom",
+        "OpenAI"
+      ],
+      "tickers": [
+        "ORCL",
+        "AVGO"
+      ],
+      "published_at": "2026-12-30T02:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
+        },
+        {
+          "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "Oracle arranges up to $15.7 billion Broadcom loan for chips"
+        },
+        {
+          "url": "https://www.techzine.com/news/infrastructure/146878/oracle-borrows-15-7-billion-from-broadcom-for-openai-chip/",
+          "outlet": "Techzine Global",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Oracle borrows 15.7 billion from Broadcom for OpenAI chip"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.65,
+      "novelty": 0.55,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Publish time is estimated. The loan itself was already visible in Oracle's earlier filing; what is new is the report identifying Broadcom as lender and Jalapeño as the purchase. That link rests on The Information's sources. No comment from Oracle, Broadcom or OpenAI was seen.",
+      "score": {
+        "total": 66.3,
+        "components": {
+          "impact": 0.65,
+          "novelty": 0.55,
+          "credibility": 0.773,
+          "breadth": 0.777,
+          "momentum": 0.541
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "xiaomi-robotics-2-robot-foundation-model-200-tasks-open-source-planned",
+      "title": "Xiaomi unveils Robotics-2, a 10B+ parameter robot model it plans to open-source soon",
+      "original_title": "小米发布新一代机器人基座模型 Xiaomi-Robotics-2：支持200余项开放任务",
+      "summary": "Xiaomi released Xiaomi-Robotics-2 on Dec 30, a general robot foundation model with more than 10 billion parameters that pairs a vision-language backbone with a diffusion-transformer action decoder. Xiaomi says one set of weights completes over 200 open tasks from language instructions in environments not seen in training. It says the model worked 20 hours straight in its car factory, folding 3,294 crates. Lei Jun said the company plans to fully open-source it in the near term, and an API is also planned.",
+      "why_it_matters": "An open model tested on a real production line would give robot makers a strong free base to build on and add pressure on startups selling proprietary robot models. The results are Xiaomi's own until the weights are out.",
+      "key_numbers": [
+        "200+ open tasks",
+        ">10B parameters",
+        "20 hours of continuous factory work",
+        "3,294 crates folded",
+        "<2 hours of fine-tuning data per task on six tasks"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Xiaomi"
+      ],
+      "tickers": [
+        "1810.HK"
+      ],
+      "published_at": "2026-12-30T10:00:00Z",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/tech/discovery/2026-12-30/doc-inkfxrse1345644.shtml",
+          "outlet": "Sina Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "雷军宣布小米近期开源Xiaomi-Robotics-2模型：推动机器人从演示走向干活"
+        },
+        {
+          "url": "https://i.ifeng.com/c/8zHFajioMdB",
+          "outlet": "iFeng",
+          "lang": "zh",
+          "tier": "press",
+          "title": "小米发布机器人基座模型Xiaomi-Robotics-2，称可完成200余项开放任务"
+        },
+        {
+          "url": "https://www.donews.com/news/detail/1/6855581.html",
+          "outlet": "DoNews",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "小米发布 Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LFDH1VB20519QIKK.html",
+          "outlet": "NetEase",
+          "lang": "zh",
+          "tier": "press",
+          "title": "小米发布新一代机器人基座模型 Xiaomi-Robotics-2：支持200余项开放任务"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.55,
+      "novelty": 0.55,
+      "confidence_note": "Publish time estimated. All performance figures are Xiaomi's claims; weights were not yet released. Read through search results only; the article pages could not be opened from this environment.",
+      "follow_up_of": null,
+      "score": {
+        "total": 62.7,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.55,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "china-police-ai-attacks-bank-enterprise-links-spread-beyond-finance-scmp",
+      "title": "China tells firms to cut off breached networks as AI-assisted payment thefts spread",
+      "original_title": "公安部刑侦局：银企直联遭AI攻击，已有企业账户资金被盗，请企事业单位立即排查安全风险",
+      "summary": "China's Ministry of Public Security has told organisations to check their systems at once after hackers used AI tools to scan office and ERP software, take control and forge payment orders through direct bank links. Firms that suspect a breach should disconnect the network, have banks freeze payments and keep machines running to preserve evidence. SCMP reported on Dec 30 that security firm Qi An Xin has seen similar attacks beyond ERP software and a surge in emergency requests. Shanghai police described one case with more than 400 unauthorised transfers and losses above ¥18 million.",
+      "why_it_matters": "The police warning moves this from a payments-industry incident to a national alert covering any company with automated bank payments. ERP vendors and banks may have to add manual checks that slow those payments.",
+      "key_numbers": [
+        "400+ unauthorised transfers in one case",
+        ">¥18M lost in that case"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Ministry of Public Security",
+        "Qi An Xin"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T10:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "China races to contain widening AI cyberattacks as businesses struggle to keep pace"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34809822",
+          "outlet": "The Paper",
+          "lang": "zh",
+          "tier": "press",
+          "title": "公安部刑侦局：银企直联遭AI攻击，已有企业账户资金被盗，请企事业单位立即排查安全风险"
+        },
+        {
+          "url": "https://www.guancha.cn/GuanJinRong/2026_12_29_914472.shtml",
+          "outlet": "Guancha",
+          "lang": "zh",
+          "tier": "press",
+          "title": "公安部发布提示：AI黑客盯上企业银企直联"
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfvnte1761542.shtml",
+          "outlet": "Sina Finance",
+          "lang": "zh",
+          "tier": "press",
+          "title": "公安部刑侦局紧急预警：AI黑客批量打穿银企直联 紧急自查"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.55,
+      "novelty": 0.45,
+      "follow_up_of": "china-payment-firms-confirm-ai-attacks-kingdee-second-confirmation",
+      "confidence_note": "The ministry's warning itself dates from Dec 29 (probably before this window); the in-window development is the wider spread reported Dec 30. SCMP publish time estimated. Loss figures are as reported by police. Read through search results only; the article pages could not be opened from this environment.",
+      "score": {
+        "total": 61.6,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.45,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "meta-alexandr-wang-leaked-recording-humans-stupid-apology",
+      "title": "Meta AI chief Alexandr Wang apologises after leaked recording in which he called humans 'so stupid'",
+      "summary": "The New York Times published excerpts from a 45-minute recording of Meta's chief AI officer at a private founders' retreat last summer. Wang said 'humans are so stupid', used a slur for disabled people, and predicted that AI will 'definitely be better at building businesses than humans' and that people will stop working. He apologised on X, calling his language 'totally dumb and wrong and that's on me', while saying the excerpts were taken out of context.",
+      "why_it_matters": "Meta's chief executive is due before a House committee on AI on February 9, and the remarks give critics of the industry a ready quote on job losses. The effect is on reputation and politics, not on Meta's products.",
+      "key_numbers": [
+        "45-minute recording"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Meta"
+      ],
+      "tickers": [
+        "META"
+      ],
+      "published_at": "2026-12-29T22:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "outlet": "The Verge",
+          "lang": "en",
+          "tier": "press",
+          "title": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work"
+        },
+        {
+          "url": "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/",
+          "outlet": "Fortune",
+          "lang": "en",
+          "tier": "press",
+          "title": "Meta AI chief Alexandr Wang apologizes for leaked 'Humans are so stupid' remarks"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/meta-ai-chief-apologizes-for-using-a-slur-at-private-event",
+          "outlet": "PBS NewsHour",
+          "lang": "en",
+          "tier": "press",
+          "title": "Meta AI chief apologizes for using a slur at private event"
+        },
+        {
+          "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+          "outlet": "Fox Business",
+          "lang": "en",
+          "tier": "press",
+          "title": "Meta AI chief apologizes for leaked remarks on humans"
+        }
+      ],
+      "coverage": 12,
+      "impact": 0.45,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result summaries. The NYT original was not opened. Who recorded or leaked the audio is unknown, and no statement from Zuckerberg was found. Outlets word some quotes differently. Time estimated from The Verge's report at 22:44 UTC on Dec 29.",
+      "score": {
+        "total": 60.4,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.865,
+          "momentum": 0.503
+        },
+        "coverage": 12,
+        "mentions": 1,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "bytedance-denies-latepost-ascend-950-seedance-inference-arr-4-5b",
+      "title": "ByteDance disputes report that its Ascend 950 chips mostly run Seedance and that ARR neared $4.5B",
+      "original_title": "豆包：Seedance推理主要由老旧型号芯片完成",
+      "summary": "LatePost reported that the Huawei Ascend 950 chips ByteDance recently obtained are used mainly for inference on its Seedance video model, and that Seedance's annualised revenue came close to $4.5 billion in the second half before falling back. Doubao PR head Liu Xing called both claims false in a Weibo post on the evening of Dec 30. Liu said Seedance runs mostly on older chips built for search and recommendation and on other low-end cards, and that the newly obtained domestic compute is not used for it. Liu also said ByteDance ran large-scale Doubao inference on Chinese cards in 2024 and completed large-scale language-model training on them in 2025.",
+      "why_it_matters": "If accurate, the training claim would put ByteDance further along in moving off Nvidia than an inference-only reading suggests. Neither side's account has been independently checked, so demand estimates for Ascend 950 and Seedance revenue remain open.",
+      "key_numbers": [
+        "~$4.5B Seedance ARR (reported, denied)",
+        "2024: large-scale inference on Chinese cards (company claim)",
+        "2025: large-scale LLM training on Chinese cards (company claim)"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "ByteDance",
+        "Huawei"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.guandian.hk/article/20261230/10110189.html",
+          "outlet": "Guandian",
+          "lang": "zh",
+          "tier": "press",
+          "title": "豆包：Seedance推理主要由老舊型號芯片完成"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261230/c683445086.shtml",
+          "outlet": "10jqka",
+          "lang": "zh",
+          "tier": "press",
+          "title": "豆包公关负责人刘星：“Seedance ARR接近45亿美元”信息不实"
+        },
+        {
+          "url": "http://news.10jqka.com.cn/20261230/c683444662.shtml",
+          "outlet": "10jqka",
+          "lang": "zh",
+          "tier": "press",
+          "title": "豆包发言人：字节早已完成国产卡的大规模推理和训练"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LFE6NO8V051481US.html",
+          "outlet": "NetEase",
+          "lang": "zh",
+          "tier": "press",
+          "title": "字节拿昇腾950主要做推理？豆包发言人称“说法不实”"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.55,
+      "novelty": 0.55,
+      "confidence_note": "Publish time estimated (evening of Dec 30, Beijing). The LatePost original was not seen; its claims come from coverage of the denial. The usage and training statements are ByteDance's own. Read through search results only; the article pages could not be opened from this environment.",
+      "follow_up_of": null,
+      "score": {
+        "total": 60.1,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.55,
+          "credibility": 0.834,
+          "breadth": 0.487,
+          "momentum": 0.583
+        },
+        "coverage": 4,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "nrg-15-year-ppa-1gw-ai-hyperscaler-3-2b-texas-gas-plant",
+      "title": "NRG signs 15-year deal to power an unnamed AI hyperscaler from a $3.2B Texas gas plant",
+      "summary": "NRG Energy signed a 15-year power purchase agreement, dated Dec 29, to supply about 1 GW to an unnamed cloud and AI hyperscaler. NRG will build, own and run a 1.2 GW combined-cycle gas plant beside the data centre near Donie, Texas, at a planned cost of $3.2 billion, with the other 200 MW going to the Texas grid. NRG expects a pre-tax unlevered return of 12-15% and is in talks with the same customer on another 2.4 GW elsewhere in Texas.",
+      "why_it_matters": "It is the first project under NRG's 'Bring Your Own Power' strategy, in which large users fund new generation instead of drawing on existing supply. It also ties more AI growth to new gas plants.",
+      "key_numbers": [
+        "~1 GW for 15 years",
+        "1.2 GW gas plant",
+        "$3.2B planned cost",
+        "12-15% pre-tax unlevered IRR",
+        "2.4 GW more in talks"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "NRG Energy"
+      ],
+      "tickers": [
+        "NRG"
+      ],
+      "published_at": "2026-12-30T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm",
+          "outlet": "NRG Energy (SEC 8-K exhibit)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "NRG Energy, Inc. - Form 8-K, Exhibit 99.1"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/nrg-energy-shares-rise-on-12-gw-texas-gas-plant-deal-for-ai-hyperscaler-5107428",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "NRG Energy shares rise on 1.2 GW Texas gas plant deal for AI hyperscaler"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Publish time is estimated (US premarket). The $3.2B is planned investment, not contract value, which was not disclosed. The customer is unnamed.",
+      "score": {
+        "total": 59.7,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.879,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "hong-kong-ai-lockup-selloff-dec30-minimax-down-16pct-zhipu-down-12pct-onerobotics-54pct",
+      "title": "China AI stocks Dec 30: MiniMax −16%, Zhipu −12% as lock-up expiries hit; Hang Seng Tech +0.4%",
+      "original_title": "恒指收升227点 智谱挫12% MINIMAX急泻16%",
+      "summary": "MiniMax fell 16.0% to HK$191 and Zhipu 12.0% to HK$349 in Hong Kong on Dec 30, ahead of the January anniversaries of their listings, when more shares become sellable. Companies that listed a year ago and whose lock-ups had just ended fell harder: 五一视界 (6651.HK) −62.3%, 深演智能 (2723.HK) −54.4%, robot maker 卧安机器人 (6600.HK) −53.7% and 迅策 (3317.HK) −43.4%. The Hang Seng rose 1.01% to 22,723 and the Hang Seng Tech index 0.37% to 3,525. In Shanghai, the STAR 50 gained 0.11%.",
+      "why_it_matters": "The falls came on a rising market and were tied to share supply, not company news. They raise the risk for holders before Zhipu's and MiniMax's own expiries in early January, and for other recent AI listings.",
+      "key_numbers": [
+        "MiniMax −16.0% to HK$191",
+        "Zhipu −12.0% to HK$349",
+        "6600.HK −53.7%",
+        "Hang Seng +1.01%",
+        "Hang Seng Tech +0.37%",
+        "STAR 50 +0.11%"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "MiniMax",
+        "Zhipu"
+      ],
+      "tickers": [
+        "0100.HK",
+        "2513.HK"
+      ],
+      "published_at": "2026-12-30T08:16:00Z",
+      "sources": [
+        {
+          "url": "https://www.aastocks.com/sc/stocks/news/aafn-con/now.1561551/latest-news",
+          "outlet": "AASTOCKS",
+          "lang": "zh",
+          "tier": "press",
+          "title": "《港股》恒指收升227点 智谱挫12% MINIMAX急泻16% 比亚迪涨逾6%"
+        },
+        {
+          "url": "https://longbridge.com/zh-CN/news/310053489",
+          "outlet": "Longbridge",
+          "lang": "zh",
+          "tier": "press",
+          "title": "Top 10 港股跌幅（12月30日）"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34814860",
+          "outlet": "The Paper",
+          "lang": "zh",
+          "tier": "press",
+          "title": "智谱、MiniMax，大跌超10%"
+        },
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883403-20261230.htm",
+          "outlet": "RTHK",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股於期指結算日高收227點 汽車、消費及中資電訊股造好"
+        },
+        {
+          "url": "https://lianban.net/days/2026-12-30.html",
+          "outlet": "lianban.net",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "2026年12月30日A股复盘"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.5,
+      "novelty": 0.45,
+      "confidence_note": "The lock-up explanation is the press's reading. Closes for the four smaller names come from one ranking list. STAR 50 is from recap sites; no Cambricon close was found. Reports differ on how many MiniMax shares unlock in January (about 25M vs 86.1M). Read through search results only; the article pages could not be opened from this environment.",
+      "follow_up_of": null,
+      "score": {
+        "total": 59.5,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.45,
+          "credibility": 0.834,
+          "breadth": 0.777,
+          "momentum": 0.471
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "alibaba-qwen-image-3-5-image-editing-api-arena-1481",
+      "title": "Alibaba releases Qwen-Image-3.5, an API-only image model built for long chains of edits",
+      "original_title": "阿里通义千问发布图像生成与编辑模型Qwen-Image-3.5，支持100轮以上连续编辑",
+      "summary": "Alibaba's Qwen team released Qwen-Image-3.5 on Dec 30, a single model for generating and editing images. Alibaba says unedited areas stay pixel-consistent after more than 100 rounds of edits; the model accepts up to 10 reference images and outputs transparent backgrounds natively. It scored 1,481 (±12) in Arena's single-image editing ranking, reported as 118 points above its predecessor. It is available only through a paid API, at about ¥0.08 per image in China, with no open weights.",
+      "why_it_matters": "Low pricing and stable multi-step editing target design and e-commerce work. Keeping it closed departs from earlier Qwen-Image versions, some of which had open weights.",
+      "key_numbers": [
+        "1,481 ±12 Image Edit Arena",
+        "+118 points vs predecessor",
+        "~¥0.08 per image in China",
+        "$0.012 per 1K / $0.024 per 2K output image (international)",
+        "up to 10 reference images"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Alibaba"
+      ],
+      "tickers": [
+        "9988.HK",
+        "BABA"
+      ],
+      "published_at": "2026-12-30T08:00:00Z",
+      "sources": [
+        {
+          "url": "https://tw.tradingview.com/news/panews:90f21976bacdf:0/",
+          "outlet": "PANews via TradingView",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "阿里通义千问发布图像生成与编辑模型Qwen-Image-3.5，支持100轮以上连续编辑"
+        },
+        {
+          "url": "https://longbridge.com/en/news/310051032",
+          "outlet": "Longbridge",
+          "lang": "en",
+          "tier": "press",
+          "title": "Qwen-Image-3.5 Officially Released: Key Improvements in Multi-Round Editing Capabilities"
+        },
+        {
+          "url": "https://finance.biggo.com/news/924e1be3-bcb4-4204-b3e3-c2d5b40a2ece",
+          "outlet": "BigGo Finance",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion"
+        },
+        {
+          "url": "https://neurohive.io/en/news/qwen-image-3-5-alibaba-image-editing-model/",
+          "outlet": "Neurohive",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Qwen-Image-3.5: Alibaba's Top-3 Arena Image Editing Model"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.5,
+      "novelty": 0.45,
+      "confidence_note": "Publish time estimated. The 100-round consistency claim is Alibaba's. Arena rank is described differently by outlets (tied third among models; second-ranked lab). Read through search results only; the article pages could not be opened from this environment.",
+      "follow_up_of": null,
+      "score": {
+        "total": 58.9,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.45,
+          "credibility": 0.691,
+          "breadth": 0.689,
+          "momentum": 0.826
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "alibaba-qwen-audio-4-live-tts-asr-zhenwu-post-training",
+      "title": "Alibaba launches Qwen-Audio-4 voice models, partly post-trained on its own Zhenwu chips",
+      "original_title": "阿里发布新一代千问语音模型，部分训练采用自研真武AI芯片",
+      "summary": "Alibaba released the Qwen-Audio-4 family on Dec 30: Live for real-time conversation, TTS for speech synthesis and ASR for recognition. Live listens and speaks at the same time, and lets users issue, change or cancel coding tasks by voice while the model works. The TTS model covers 138 languages and 24 dialects. Alibaba said part of the post-training ran on Zhenwu chips from its T-Head unit; live voice starts at ¥0.18 per minute.",
+      "why_it_matters": "It is a small public data point for Alibaba's chips handling training work as well as inference, as US export rules tighten. Only part of the post-training is claimed, so it does not show the chips can train a model from scratch.",
+      "key_numbers": [
+        "3 models: Live, TTS, ASR",
+        "138 languages and 24 dialects (TTS)",
+        "from ¥0.18 per minute (Live)"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "Alibaba",
+        "T-Head"
+      ],
+      "tickers": [
+        "9988.HK",
+        "BABA"
+      ],
+      "published_at": "2026-12-30T06:00:00Z",
+      "sources": [
+        {
+          "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+          "outlet": "TechNode",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips"
+        },
+        {
+          "url": "https://cn.technode.com/post/2026-12-30/alibaba-qwen-audio-4-ai-chips/",
+          "outlet": "TechNode China",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "阿里发布新一代千问语音模型，部分训练采用自研真武AI芯片"
+        },
+        {
+          "url": "https://panews.io/articles/01a2c54c-fc72-7413-b5c1-c3e3d34dcc66",
+          "outlet": "PANews",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Alibaba Releases Next-Generation Speech Model Qwen-Audio-4"
+        },
+        {
+          "url": "https://longbridge.com/en/news/310032439",
+          "outlet": "Longbridge",
+          "lang": "en",
+          "tier": "press",
+          "title": "Alibaba Releases New Generation Speech Model Qwen-Audio-4, with Partial Training Conducted on Pingtouge Chips"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.45,
+      "novelty": 0.45,
+      "confidence_note": "Publish time estimated. TTS leadership on Artificial Analysis was reported, but another outlet notes its score range overlaps the next model's, so it is left out. Read through search results only; the article pages could not be opened from this environment.",
+      "follow_up_of": null,
+      "score": {
+        "total": 55.3,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.45,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.826
+        },
+        "coverage": 5,
+        "mentions": 2,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "anthropic-foiled-hacking-attempts-around-google-gemini-breach-reuters",
+      "title": "Reuters: Anthropic blocked hacking attempts around the time of Google's Gemini code theft",
+      "summary": "Anthropic detected and stopped attempts to break into its systems similar to the intrusion Google disclosed on Dec 29, Reuters reported, citing one person familiar with the matter. The source said Anthropic found no impact on source code, customer or employee data, models or model weights. Reuters could not establish whether the same attacker was behind both.",
+      "why_it_matters": "It suggests more than one frontier lab may have been targeted over Christmas, which raises the stakes for how labs protect code and model weights.",
+      "key_numbers": [
+        "1 anonymous source",
+        "0 reported thefts at Anthropic"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Google"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-30T17:00:00Z",
+      "sources": [
+        {
+          "url": "https://kwsn.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/",
+          "outlet": "Reuters via KWSN",
+          "lang": "en",
+          "tier": "press",
+          "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says"
+        },
+        {
+          "url": "https://forbesmiddleeast.com/innovation/cybersecurity/after-googles-gemini-code-theft-anthropic-said-to-have-foiled-similar-attempts",
+          "outlet": "Forbes Middle East",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic Said To Have Stopped Hackers Amid Gemini Code Theft"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.5,
+      "novelty": 0.45,
+      "follow_up_of": "google-gemini-4-hydrogen-carbon-code-stolen-8k",
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Publish time is estimated. All coverage seen traces back to the single-source Reuters report. No on-record comment from Anthropic was seen.",
+      "score": {
+        "total": 55.1,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.45,
+          "credibility": 0.698,
+          "breadth": 0.689,
+          "momentum": 0.429
+        },
+        "coverage": 7,
+        "mentions": 2,
+        "baseline": 2.571,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "sharon-ai-330m-oaktree-albury-80mw-920m-contract-export-rule-exits",
+      "title": "Sharon AI raises $330M for an Australian AI site; contract total falls to $8.9B after US export rule",
+      "summary": "Sharon AI announced a $330 million private placement, anchored by Oaktree-managed funds, to buy networking and compute equipment for the first 80 MW at Albury, Australia, plus a $920 million GPU contract with an unnamed US AI company. Its contracted total still fell to $8.9 billion from $9.6 billion in November, because it left customer deals affected by revised US export rules. Site developer Stark Focus Group, to be renamed Barry AI, separately signed for up to $280 million, including $100 million from Sharon AI.",
+      "why_it_matters": "It is a concrete case of US chip-export rules costing a smaller cloud provider signed business, even as credit investors keep funding it.",
+      "key_numbers": [
+        "$330M placement",
+        "$920M new contract",
+        "80 MW first phase",
+        "contracts $8.9B, from $9.6B",
+        "up to $280M for the site developer"
+      ],
+      "topic": "compute",
+      "region": "other",
+      "entities": [
+        "Sharon AI",
+        "Oaktree",
+        "Stark Focus Group"
+      ],
+      "tickers": [
+        "SHAZ"
+      ],
+      "published_at": "2026-12-30T13:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0002068385/000149315226058703/ex99-1.htm",
+          "outlet": "Sharon AI (SEC 8-K exhibit)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "SharonAI Holdings Inc. - Form 8-K, Exhibit 99.1"
+        },
+        {
+          "url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Sharon AI signs $920M deal and raises $330M for Australian site"
+        },
+        {
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64506939/whats-going-on-with-sharon-ai-stock-on-wednesday",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "trade",
+          "title": "What's Going On With Sharon AI Stock on Wednesday?"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.35,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Publish time is estimated. The financings have not closed (expected early January) and $100M of the developer's $280M is conditional. The customers that were dropped are not named.",
+      "score": {
+        "total": 52.4,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.4,
+          "credibility": 0.775,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "xihua-technology-chipall-hong-kong-debuts-double-dec30",
+      "title": "Chip designers Xihua and Chipall both more than double on their Hong Kong debuts",
+      "original_title": "年末两只芯片新股首日齐涨 曦华科技和芯天下均涨超100%",
+      "summary": "Edge-AI chip designer Xihua Technology (6155.HK) closed its first trading day on Dec 30 at HK$81.50, up 109.6% from its HK$38.88 offer price. Flash-memory designer Chipall Technology (芯天下, 6678.HK) closed at HK$81.15, up 114.2% from HK$37.88. Xihua's public offer was 6,378.6 times subscribed and Chipall's 403.3 times. Xihua raised about HK$390 million net and is still loss-making.",
+      "why_it_matters": "Buyers still pay up for small new chip listings on the same day that year-old AI listings fell by half as their lock-ups ended. The two moves together show how much scarcity of tradable shares drives these prices.",
+      "key_numbers": [
+        "Xihua +109.6% to HK$81.50",
+        "Chipall +114.2% to HK$81.15",
+        "6,378.6x public subscription (Xihua)",
+        "~HK$390M net raised (Xihua)"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Xihua Technology",
+        "Chipall Technology"
+      ],
+      "tickers": [
+        "6155.HK",
+        "6678.HK"
+      ],
+      "published_at": "2026-12-30T01:30:00Z",
+      "sources": [
+        {
+          "url": "https://www.bastillepost.com/hongkong/article/17493531-%E5%85%A9%E6%96%B0%E8%82%A1%E9%A6%96%E6%8E%9B%E6%94%B6%E5%8D%87%E9%80%BE%E5%80%8D-%E8%8A%AF%E5%A4%A9%E4%B8%8B%E5%85%A8%E6%97%A5%E9%AB%98%E4%BD%8D%E5%BE%98%E5%BE%8A",
+          "outlet": "Bastille Post",
+          "lang": "zh",
+          "tier": "press",
+          "title": "兩新股首掛收升逾倍 芯天下全日高位徘徊"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612303967803353.html",
+          "outlet": "Eastmoney",
+          "lang": "zh",
+          "tier": "press",
+          "title": "年末两只芯片新股首日齐涨 曦华科技和芯天下均涨超100%"
+        },
+        {
+          "url": "https://www.stcn.com/article/detail/4402901.html",
+          "outlet": "Securities Times",
+          "lang": "zh",
+          "tier": "press",
+          "title": "曦华科技上市首日股价翻倍，2026年港股18C板块迎“超级大年”"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.3,
+      "novelty": 0.35,
+      "confidence_note": "Published time is the market open. Read through search results only; the article pages could not be opened from this environment.",
+      "follow_up_of": null,
+      "score": {
+        "total": 50.8,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.35,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "yuyuan-tantian-zhipu-domestic-chip-adaptation-news-soon",
+      "title": "State-media account says Zhipu's work on Chinese chips is paying off, with 'good news' due soon",
+      "original_title": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作 近期就会有好消息发布",
+      "summary": "Yuyuan Tantian, a social-media account linked to state broadcaster CCTV, wrote on Dec 30 that Zhipu and other Chinese model companies are adapting their work to domestic chips and already seeing results in actual model development, with 'good news' to be released soon. It framed this as a response to the new US chip export law, which extends curbs to renting overseas compute. It gave no product, chip or date.",
+      "why_it_matters": "The account is often read as a signal of official messaging. It points to a possible announcement about a model developed on Chinese chips, but there is nothing to verify yet.",
+      "key_numbers": [],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "Zhipu"
+      ],
+      "tickers": [
+        "2513.HK"
+      ],
+      "published_at": "2026-12-30T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://wallstreetcn.com/articles/3789243",
+          "outlet": "Wallstreetcn",
+          "lang": "zh",
+          "tier": "press",
+          "title": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作 近期就会有好消息发布"
+        },
+        {
+          "url": "https://www.guandian.hk/article/20261230/10110198.html",
+          "outlet": "Guandian",
+          "lang": "zh",
+          "tier": "press",
+          "title": "玉淵譚天：智譜等正推進國產芯片適配 近期有好消息"
+        },
+        {
+          "url": "https://www.odaily.news/zh-CN/newsflash/552480",
+          "outlet": "Odaily",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期会有好消息发布"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.35,
+      "novelty": 0.35,
+      "confidence_note": "A teaser, not an announcement; no comment from Zhipu was seen. Publish time estimated. The CCTV link is background knowledge, not from the cited reports. Read through search results only; the article pages could not be opened from this environment.",
+      "follow_up_of": null,
+      "score": {
+        "total": 50.4,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.35,
+          "credibility": 0.773,
+          "breadth": 0.565,
+          "momentum": 0.72
+        },
+        "coverage": 5,
+        "mentions": 2,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "us-stocks-dec30-nvidia-2-5pct-nasdaq-0-8pct-cyber-stocks-rise",
+      "title": "US stocks fall a third day Dec 30: Nvidia -2.5%, Micron -2%, Nasdaq -0.8%; cyber shares rise",
+      "summary": "The Nasdaq Composite fell 0.8% to 24,729.82 on Dec 30, the S&P 500 lost 0.8% to 7,331.44 and the Dow dropped 493 points to 49,962.51. Nvidia fell 2.5% to $136.67, Micron about 2% and Broadcom 1.1%. Fed minutes supported bets on two to three rate rises in 2027. Cybersecurity shares rose after Google's Gemini breach, with CrowdStrike and Palo Alto Networks up roughly 3-6% during the session.",
+      "why_it_matters": "Higher expected rates weigh on debt-funded AI building, while the Gemini breach is steering money towards security vendors.",
+      "key_numbers": [
+        "Nasdaq -0.8% to 24,729.82",
+        "S&P 500 -0.8% to 7,331.44",
+        "Nvidia -2.5% to $136.67",
+        "Micron about -2%",
+        "Broadcom -1.1%"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Micron",
+        "Broadcom"
+      ],
+      "tickers": [
+        "NVDA",
+        "MU"
+      ],
+      "published_at": "2026-12-30T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+          "outlet": "Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes"
+        },
+        {
+          "url": "https://www.oaoa.com/local-news/business/wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/",
+          "outlet": "AP via Odessa American",
+          "lang": "en",
+          "tier": "press",
+          "title": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/tech/26/12/64502816/google-confirms-gemini-code-theft-why-are-palo-alto-networks-and-crowdstrike-rallying",
+          "outlet": "Benzinga",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google Confirms Gemini Code Theft - Why Are Palo Alto Networks and Crowdstrike Rallying"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.4,
+      "novelty": 0.25,
+      "follow_up_of": "us-chip-stocks-dec29-micron-4-5pct-sox-1-9pct-nasdaq-0-6pct",
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Cybersecurity moves are intraday and vary by outlet. No Dec 30 close was found for the Philadelphia Semiconductor Index, AMD, SpaceX or Anthropic.",
+      "score": {
+        "total": 49.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.25,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.308
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 1.714,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "asia-chip-stocks-dec30-kospi-1-2pct-sk-hynix-2-9pct-tsmc-1-6pct",
+      "title": "Asian chip stocks split Dec 30: SK hynix -2.9%, Samsung -2.8% in Seoul's last session; TSMC +1.6%",
+      "summary": "South Korea's KOSPI fell 1.16% to 5,177.80 in its last session of 2026, with Samsung Electronics down 2.76% at 176,100 won and SK hynix down 2.85% at 1,124,000 won. Taiwan's Taiex rose 0.78% to 39,075.91 as TSMC gained 1.64% to NT$2,175. Japan's Nikkei 225 added 0.5% to 61,060.46 on its final trading day.",
+      "why_it_matters": "The KOSPI gained about 22.9% in 2026 but ended 43% below its June record, with Samsung 51% and SK hynix 61% off their peaks, showing how far the memory trade has unwound.",
+      "key_numbers": [
+        "KOSPI -1.16% to 5,177.80",
+        "Samsung -2.76%",
+        "SK hynix -2.85%",
+        "TSMC +1.64% to NT$2,175",
+        "Taiex +0.78%",
+        "Nikkei +0.5% to 61,060.46"
+      ],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "SK hynix",
+        "Samsung",
+        "TSMC"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "2330.TW"
+      ],
+      "published_at": "2026-12-30T06:30:00Z",
+      "sources": [
+        {
+          "url": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000",
+          "outlet": "Seoul Economic Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI Ends 2026 at 5,177.80 After Topping 9,000"
+        },
+        {
+          "url": "https://www.ajupress.com/view/20261230153343505",
+          "outlet": "AJP",
+          "lang": "en",
+          "tier": "press",
+          "title": "KOSPI ends 2026 up 23%, nearly half off its peak"
+        },
+        {
+          "url": "https://news.nextapple.com/finance/20261230/386E0EF78D3EF8D29D3CD4496D4B90D8",
+          "outlet": "Next Apple News",
+          "lang": "zh",
+          "tier": "press",
+          "title": "台股尾盤急拉301點收復3萬9！台積電漲35元收2175元"
+        },
+        {
+          "url": "https://nationthailand.com/news/world/40075252",
+          "outlet": "The Nation Thailand",
+          "lang": "en",
+          "tier": "press",
+          "title": "Japan's Nikkei stock index ends 2026 up 21.3% despite doubts over AI"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.4,
+      "novelty": 0.25,
+      "follow_up_of": "asia-chip-stocks-dec29-kospi-1-9pct-taiex-2-4pct-sk-hynix-2pct-tsmc-0-9pct",
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Publish time is approximate (market close). Kioxia is left out because sources conflict: +4% and -2.4% at different times of day.",
+      "score": {
+        "total": 49.5,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.25,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.354
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "paper-preventing-model-distillation-theory-ghazi-manurangsi-steinke",
+      "title": "Paper: whether a model can be protected from distillation depends on the model class, theorists show",
+      "summary": "Badih Ghazi, Pasin Manurangsi and Thomas Steinke use learning theory to ask when a model's owner can provably stop others from copying it through its answers. For servers that keep no memory of past queries, they tie the existence of universal copying attacks to a classic learnability question (agnostic PAC learning). For servers that track queries, provable defences exist for some model classes and query patterns, while undetectable attacks exist for others.",
+      "why_it_matters": "Distillation is at the centre of current disputes between labs. The result suggests technical defences alone cannot be a general answer, which leaves contracts, monitoring and law to do part of the work.",
+      "key_numbers": [],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "arXiv"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45912",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Is Preventing Model Distillation Possible? A Theoretical Perspective"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result excerpts of the arXiv page; the proofs were not assessed. Preprint, not peer reviewed. Submitted Dec 29; the listing time is estimated. The policy reading in 'why it matters' is ours, not the authors'.",
+      "score": {
+        "total": 46.1,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.5,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.95
+        },
+        "coverage": 1,
+        "mentions": 3,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "paper-memgist-hybrid-memory-qwen3-5-4b-3-66x-decoding",
+      "title": "Paper: MemGist lets a model choose between compressed memory and exact text, decoding 3.66x faster",
+      "summary": "MemGist builds memory into the language model itself: it stores compact latent tokens linked to the original text and learns when to recall the gist and when to fetch exact wording. Starting from Qwen3.5-4B, the authors report scores 7.4% above the best earlier built-in memory method, MemOnce, on average. With 128K-token histories it decodes 3.66 times faster than keeping the full cache.",
+      "why_it_matters": "Long-running agents pay heavily to reread their history. Keeping links to exact text targets the main weakness of compressed memory, which is losing details such as names and numbers.",
+      "key_numbers": [
+        "+7.4% average score vs MemOnce",
+        "3.66x faster decoding at 128K tokens",
+        "4B-parameter base model"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "arXiv"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45943",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result excerpts. Authors' own results on one small model; no independent replication. Submitted Dec 29; the listing time is estimated.",
+      "score": {
+        "total": 45.1,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.45,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.95
+        },
+        "coverage": 1,
+        "mentions": 3,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "paper-x0r-token-embedding-reinjection-higher-learning-rates",
+      "title": "Paper: feeding the token embedding back into every layer lets small transformers train at 1.7-4x higher rates",
+      "summary": "The method, X0R, adds a rescaled copy of each token's original embedding to the input of every transformer block through a learned gate. In tests on models of 102M to 760M parameters, the best learning rate rose 1.7 to 4 times, and gradient spikes appeared in 2 of 38 runs against 10 of 33 without it. Loss improved by up to 0.29 nats, mainly where the baseline was unstable; where the baseline already trained smoothly, results were similar.",
+      "why_it_matters": "Failed or unstable runs waste compute, so a simple stability fix is useful. It has not been shown at the scale of today's large models.",
+      "key_numbers": [
+        "1.7-4x higher optimal learning rate",
+        "Spikes in 2/38 runs vs 10/33",
+        "102M-760M parameters"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "arXiv"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.45945",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result excerpts. Preprint with no independent replication. Submission date inferred as Dec 29 from neighbouring arXiv IDs; the listing time is estimated.",
+      "score": {
+        "total": 42.3,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.95
+        },
+        "coverage": 1,
+        "mentions": 3,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "langlands-lean-repo-213-issues-abc-zilber-pink-not-covered",
+      "title": "Langlands proof claim: outside review says the main checks skip its abc and Zilber-Pink folders",
+      "summary": "Readers have opened more than 200 issues on the anonymous Lean repository that claims Langlands reciprocity for GL(n). One, posted December 30, says the folders named AbcConjecture and ZilberPink appear in none of the 3,858 statements being checked, so even a full pass would say nothing about them. The same reviewer found no custom axioms or known loopholes in the 29 headline results but listed definitions that need closer reading. No confirmed error was found in what we could read.",
+      "why_it_matters": "The question is moving from whether Lean accepts the code to whether the statements say what their names suggest, which needs human experts. The review also narrows what the current checks can prove.",
+      "key_numbers": [
+        "213 open issues",
+        "3,858 checked statements",
+        "0 of them cover the abc or Zilber-Pink folders"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "constantterm"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/constantterm/gln/issues/236",
+          "outlet": "GitHub issue (Impius-Lab)",
+          "lang": "en",
+          "tier": "social",
+          "title": "Spec and coverage audit of Challenge.lean and comparator.json"
+        },
+        {
+          "url": "https://github.com/constantterm/gln/issues",
+          "outlet": "GitHub",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Issues: constantterm/gln"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.4,
+      "novelty": 0.35,
+      "follow_up_of": "anonymous-lean-langlands-reciprocity-gln-claim-sutherland-audit",
+      "confidence_note": "The coverage finding comes from one GitHub user of unknown credentials, had no reply when read, and was not checked by us. Both pages were read through a page-summary tool; only the first of nine issue pages was seen, by title, and many issues are jokes or off-topic. The latest MIT audit status found is still five of eight checks passed, from 15:31 UTC on Dec 29. The issue is dated Dec 30; its hour is estimated.",
+      "score": {
+        "total": 41.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.35,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.632
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 21
+    },
+    {
+      "id": "hengyi-jiyuan-risc-v-data-centre-cpu-angel-round-ex-tencent-chip-head",
+      "title": "Data-centre CPU startup led by Tencent's former chip chief raises hundreds of millions of yuan",
+      "original_title": "恒一纪元完成数亿元天使++轮融资",
+      "summary": "Shenzhen startup 恒一纪元 said on Dec 30 it had closed an angel++ round of several hundred million yuan, its third round in six months. New investors include Qifu Capital (启赋资本) and Zhaoxi Capital (朝希资本), with existing backers adding money. Founded by Tencent's former chip R&D head Gao Jianlin, it is developing RISC-V data-centre CPUs for AI inference and agent workloads. The exact amount and valuation were not disclosed.",
+      "why_it_matters": "Agent workloads lean heavily on CPUs, and investors are funding Chinese designs on the open RISC-V standard as US controls widen.",
+      "key_numbers": [
+        "several hundred million yuan",
+        "3 rounds in 6 months"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "恒一纪元"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T04:00:00Z",
+      "sources": [
+        {
+          "url": "https://news.pedaily.cn/202612/573866.shtml",
+          "outlet": "PEdaily",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "恒一纪元完成数亿元天使++轮融资，专注打造新一代数据中心CPU"
+        },
+        {
+          "url": "https://k.sina.cn/article_5953190046_162d6789e0670404gq.html",
+          "outlet": "Beijing Business Today via Sina",
+          "lang": "zh",
+          "tier": "press",
+          "title": "恒一纪元完成数亿元天使++轮融资"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.25,
+      "novelty": 0.3,
+      "confidence_note": "Publish time estimated; investor names in English are transliterations. Read through search results only; the article pages could not be opened from this environment.",
+      "follow_up_of": null,
+      "score": {
+        "total": 38.7,
+        "components": {
+          "impact": 0.25,
+          "novelty": 0.3,
+          "credibility": 0.587,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 22
+    },
+    {
+      "id": "llama-cpp-dfly2-speculative-decoding-hy4-flash-b13841",
+      "title": "llama.cpp adds built-in draft decoding for Tencent's Hy4 Flash, doubling single-user speed in one test",
+      "summary": "Build b13841 adds native DFly2 drafting, in which a small helper model proposes several tokens at once for the main model to verify. On one RTX PRO 6000 Blackwell GPU, Hy4 Flash went from 83.4 to 169.1 tokens per second for one user and from 201.3 to 282.3 across four. For the newer Hy4.1 Flash, a maintainer measured code editing rising from 71 to 172 tokens per second.",
+      "why_it_matters": "People running this open-weight model on their own hardware get faster replies, most of all for single-user coding. The gain shrinks as more users share the GPU.",
+      "key_numbers": [
+        "83.4 to 169.1 tok/s (1 user, 2.03x)",
+        "1.40x with 4 users",
+        "Hy4.1 code editing: 71 to 172 tok/s"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "llama.cpp",
+        "Tencent"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T19:45:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35929",
+          "outlet": "GitHub (llama.cpp)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "speculative : add native DFly2 drafting for HY4 Flash"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
+          "outlet": "GitHub (llama.cpp)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Release b13841"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Marked experimental: it supports text prompts and greedy drafting only, and 9 of 12 four-user outputs matched the normal output exactly. Benchmarks are the contributors' own small tests (four completions of 64 tokens). Pages read through a page-summary tool; the release time is as displayed on GitHub, assumed UTC.",
+      "score": {
+        "total": 37.8,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.503
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 23
+    },
+    {
+      "id": "litellm-1-116-0-stable-1-117-0-rc1-claude-5-6-lts-fix",
+      "title": "LiteLLM ships 1.116.0, a 1.117 release candidate and a fix for Claude 5.6 tool-call errors",
+      "summary": "The widely used AI gateway published three releases within about two and a half hours. Version 1.116.0 is the new stable build; long-term-support version 1.108.36 fixes failed tool calls with Claude Opus 5.6 and Sonnet 5.6 on its Responses endpoint. The 1.117.0 release candidate merges 1,016 pull requests, adding reviewable change requests for agents and 26 more MCP servers.",
+      "why_it_matters": "Teams that route Claude 5.6 through LiteLLM have a reason to update. The release candidate needs preparation: proxies using the old LDAP sync setting will not start until it is changed.",
+      "key_numbers": [
+        "1,016 merged PRs in 1.117.0-rc.1",
+        "26 more MCP servers, 62 in total",
+        "7 PRs in the LTS patch"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "LiteLLM"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-29T23:57:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/BerriAI/litellm/releases",
+          "outlet": "GitHub (LiteLLM)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Releases: BerriAI/litellm"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.25,
+      "novelty": 0.25,
+      "follow_up_of": null,
+      "confidence_note": "Release page read through a page-summary tool; times are as displayed on GitHub, assumed UTC.",
+      "score": {
+        "total": 34.4,
+        "components": {
+          "impact": 0.25,
+          "novelty": 0.25,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.632
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 24
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-14",
+      "title": "TSMC Q4 2026 earnings conference, 14:00 Taiwan time (date now confirmed)",
+      "kind": "earnings",
+      "confidence": "confirmed",
+      "url": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Responses due at New Mexico Supreme Court on the halted Google Project Rancho bond deal",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://sourcenm.com/2026/12/30/new-mexico-supreme-court-grants-halt-on-lea-county-data-center-deal/"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "AMD event at CES 2027, 10:00 a.m. PT (guides disagree on the speaker)",
+      "kind": "conference",
+      "confidence": "expected",
+      "url": "https://pasqualepillitteri.it/en/news/44538/ces-2027-dates-keynote-times-and-how-to-watch-live"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "OpenAI due to hand documents to Apple in their trade-secret case",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://opentools.ai/news/apple-openai-trade-secret-lawsuit-january-4-documents"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "Stark Focus Group (to become Barry AI) expects to close Albury data-centre financing",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://www.moomoo.com/news/post/1008854730/stark-focus-group-inc-announces-execution-of-definitive-agreements-for"
+    },
+    {
+      "date": "2027-02",
+      "title": "OpenAI may make its IPO filing public as early as late February, The Information reported Dec 16",
+      "kind": "other",
+      "confidence": "rumored",
+      "url": "https://www.investing.com/news/stock-market-news/openai-reportedly-weighs-spring-ipo-after-anthropics-successful-debut-5090624"
+    },
+    {
+      "date": "2027-01",
+      "title": "Xiaomi to open-source its Xiaomi-Robotics-2 robot foundation model (\"near term\", no date given)",
+      "kind": "launch",
+      "confidence": "expected",
+      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-30/doc-inkfxrse1345644.shtml"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "Zhipu (2513.HK) one-year listing anniversary; lock-up on about 178M shares ends around this date",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://longbridge.com/zh-CN/news/310052496"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "MiniMax (0100.HK) one-year listing anniversary; further lock-up expiry around this date",
+      "kind": "other",
+      "confidence": "expected",
+      "url": "https://longbridge.com/zh-CN/news/310052496"
+    }
+  ],
+  "notes": "The latest harvest ended at 01:30 UTC on Dec 30, so most of the window was covered by web search. Almost only GitHub pages could be opened from the research sandbox, so other facts were checked in search summaries only; items say so. Checked and not found by the end of the window: an MIT audit update on the Langlands proof claim after 15:31 UTC on Dec 29, word on whether Gemini model weights were taken, a lawsuit or regulator action over Anthropic's device test, a public-comment draft of China's AI law, or a Dec 30 model launch from a major Western lab. Not scored because its first publication date could not be confirmed: reports citing the NYT that Nvidia kept its no-sell listing of Megaspeed internal while server partners shipped it more than $780M of Blackwell chips.",
+  "learn": [
+    {
+      "id": "largest-stable-learning-rate-sharpness",
+      "gap": "dl-training",
+      "title": "Find the largest stable learning rate from the sharpest direction of the loss",
+      "item_ids": [
+        "paper-x0r-token-embedding-reinjection-higher-learning-rates"
+      ],
+      "why_today": "The X0R authors report that re-adding the token embedding at each block raised the best learning rate 1.7 to 4 times in models of 102M to 760M parameters.",
+      "explanation": "Near a minimum the loss is roughly quadratic, with Hessian H. Gradient descent multiplies the error along each eigenvector by (1 - ηλ) at every step, so it shrinks only if η < 2/λ. The sharpest direction therefore sets the limit for all of them, while flat directions crawl. Capping the largest curvature by a factor of three triples the usable rate, and the flat directions then converge faster. This is one general reason why a change to an architecture can allow higher rates; the item does not say it is how X0R works. The picture breaks for real networks because curvature changes during training, and Adam and gradient noise move the limit. The curvatures in the code are illustrative.",
+      "math": "e_i^{(t+1)} = (1-\\eta\\lambda_i)\\,e_i^{(t)} \\;\\Rightarrow\\; \\eta < \\frac{2}{\\lambda_{\\max}}",
+      "python": "import numpy as np\nrng = np.random.default_rng(0)\nd, steps = 50, 400\nQ, _ = np.linalg.qr(rng.normal(size=(d, d)))\n\ndef final_loss(curv, lr):\n    \"\"\"Gradient descent on L(w) = w'Hw/2, started from a random point.\"\"\"\n    H = Q @ np.diag(curv) @ Q.T\n    w = Q @ np.ones(d)\n    for _ in range(steps):\n        w = w - lr * H @ w\n        if not np.isfinite(w).all() or np.abs(w).max() > 1e12:\n            return np.inf\n    return 0.5 * w @ H @ w\n\nbase = np.geomspace(0.01, 10, d)          # sharpest direction: 10\nflat = np.minimum(base, 10 / 3)           # same problem with sharp directions capped\nfor name, c in ((\"sharp\", base), (\"capped\", flat)):\n    print(f\"{name}: lambda_max={c.max():.2f}  predicted limit 2/lambda={2/c.max():.3f}\")\n    for f in (0.25, 0.5, 0.9, 0.99, 1.01, 1.1):\n        lr = f * 2 / c.max()\n        print(f\"   lr={lr:.3f} ({f:.2f} x limit)  loss={final_loss(c, lr):.3g}\")",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability (Cohen et al., 2021)",
+          "url": "https://arxiv.org/abs/2103.00065"
+        }
+      ]
+    },
+    {
+      "id": "arena-rating-gap-to-win-rate",
+      "gap": "llm-eval",
+      "title": "Turn an arena rating gap into a win rate, and count the votes behind its error bar",
+      "item_ids": [
+        "alibaba-qwen-image-3-5-image-editing-api-arena-1481"
+      ],
+      "why_today": "Qwen-Image-3.5 scored 1,481 ±12 in Arena's single-image editing ranking, reported as 118 points above its predecessor.",
+      "explanation": "Arena-style ratings follow the Bradley-Terry model: the log-odds of winning are linear in the rating gap, with 400 points for each factor of ten in odds. A 118-point gap therefore means winning about 66% of direct comparisons, which is clear but far from total. A 12-point gap means 51.7%, close to a coin flip. The error bar follows from the binomial variance and the delta method, and shrinks as 1/√n. The code treats one pair of models voting head to head; a real leaderboard fits all models jointly, so its vote counts differ. Ratings also measure voters' preference on the prompts they chose, not correctness, and comparing two models needs the error of both.",
+      "math": "p = \\frac{1}{1+10^{-\\Delta/400}}, \\qquad \\mathrm{SE}(\\Delta) \\approx \\frac{400}{\\ln 10}\\,\\frac{1}{\\sqrt{n\\,p(1-p)}}",
+      "python": "from math import log, sqrt\n\ndef win(gap):\n    \"\"\"Expected win rate of the higher-rated model for a rating gap.\"\"\"\n    return 1 / (1 + 10 ** (-gap / 400))\n\ndef gap(p):\n    return 400 * (log(p / (1 - p)) / log(10))\n\ndef half_width(n, p=0.5, z=1.96):\n    \"\"\"95% half-width in rating points after n head-to-head votes.\"\"\"\n    dgap_dp = 400 / log(10) / (p * (1 - p))     # derivative of gap(p)\n    return z * dgap_dp * sqrt(p * (1 - p) / n)\n\nfor g in (0, 12, 30, 118, 200):\n    print(f\"gap {g:4d} -> win rate {win(g):.1%}\")\nprint(\"check: win rate back to gap:\", round(gap(win(118))))\n\nprint(\"\\nvotes  95% half-width (points)\")\nfor n in (100, 1000, 3000, 10000):\n    print(f\"{n:6d}  +/-{half_width(n):.1f}\")\np = win(12)\nneed = (1.96 * 400 / log(10) / 12) ** 2 / (p * (1 - p))\nprint(f\"\\nvotes to pin a 12-point gap to +/-12: about {need:,.0f}\")",
+      "minutes": 10,
+      "refs": [
+        {
+          "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference (Chiang et al., 2024)",
+          "url": "https://arxiv.org/abs/2403.04132"
+        }
+      ]
+    },
+    {
+      "id": "speculative-decoding-speedup-model",
+      "gap": "llm-internals",
+      "title": "Predict speculative decoding speed-up, and choose how many tokens to draft",
+      "item_ids": [
+        "llama-cpp-dfly2-speculative-decoding-hy4-flash-b13841"
+      ],
+      "why_today": "llama.cpp's new drafting made Hy4 Flash 2.03 times faster for one user but only 1.40 times faster across four in one test.",
+      "explanation": "A cheap draft model proposes k tokens and the main model checks them all in one pass. If each draft is accepted with probability α, independently, a pass yields 1 + α + … + α^k tokens on average: the accepted drafts plus one token from the main model. Dividing by the cost 1 + kc gives the speed-up. Returns on k decay geometrically while the cost grows linearly, so there is a best k, and it falls as drafts get dearer. On a busy GPU the spare compute that made checking nearly free is already in use, which would shrink the gain in the direction the test shows. Independence is a simplification: acceptance is higher on predictable text such as code edits. The α and c values are illustrative, not measured from Hy4.",
+      "math": "S(k) = \\frac{1-\\alpha^{k+1}}{(1-\\alpha)(1+kc)}",
+      "python": "import random\nrandom.seed(0)\n\ndef expected(a, k):\n    \"\"\"Mean tokens per target pass: k drafts, each accepted with prob a.\"\"\"\n    return k + 1 if a == 1 else (1 - a ** (k + 1)) / (1 - a)\n\ndef simulate(a, k, n=100_000):\n    tot = 0\n    for _ in range(n):\n        m = 0\n        while m < k and random.random() < a:\n            m += 1\n        tot += m + 1                    # accepted drafts + one target token\n    return tot / n\n\ndef speedup(a, k, c):\n    \"\"\"c = cost of one draft step relative to one target pass.\"\"\"\n    return expected(a, k) / (1 + k * c)\n\nprint(\"formula vs simulation:\", round(expected(.7, 4), 3), round(simulate(.7, 4), 3))\nfor c, label in ((0.05, \"idle GPU, cheap drafts\"), (0.25, \"busy GPU, costly drafts\")):\n    print(f\"\\n{label}: c={c}\")\n    for a in (0.5, 0.7, 0.9):\n        best = max(range(0, 17), key=lambda k: speedup(a, k, c))\n        print(f\"  accept={a}: best k={best:2d}  speedup={speedup(a, best, c):.2f}x\"\n              f\"   (k=8: {speedup(a, 8, c):.2f}x)\")",
+      "minutes": 15,
+      "refs": [
+        {
+          "title": "Fast Inference from Transformers via Speculative Decoding (Leviathan et al., 2022)",
+          "url": "https://arxiv.org/abs/2211.17192"
+        }
+      ]
+    }
+  ]
+}
