@@ -1,0 +1,1760 @@
+{
+  "date": "2026-12-31",
+  "window": {
+    "start": "2026-12-30T21:48:00Z",
+    "end": "2026-12-31T21:48:00Z"
+  },
+  "tldr": [
+    "South Korea opened its call for partners to build a national frontier AI company with at least ₩9 trillion ($6.76 billion) and compute on the scale of 10,000 Nvidia Rubin GPUs. China released its 81-article draft AI law for public comment until January 29, according to several secondary reports.",
+    "Anthropic CEO Dario Amodei said the company was not compromised in this week's attacks and will make security its top priority. He broadly supports laws that tie the compute labs may use for AI research to security milestones.",
+    "Xcel Energy signed a 20-year deal to power an unnamed hyperscaler, backed by 4.4 GW of new generation and about $8 billion of extra spending. The EU received five bids for up to three of its largest AI gigafactory sites."
+  ],
+  "items": [
+    {
+      "id": "south-korea-opens-bidding-frontier-ai-company-9t-won-10000-rubin",
+      "title": "South Korea opens bidding for a ₩9T+ frontier AI company sized around 10,000 Nvidia Rubin GPUs",
+      "summary": "South Korea's science ministry opened its call for private partners on Dec 31, a day after the government approved the Frontier AI Project. The plan puts at least ₩9 trillion ($6.76 billion) into a public-private company meant to rival OpenAI and Anthropic, with private investors holding more than 70%. Bidders must show they can run compute on the scale of 10,000 Nvidia Vera Rubin GPUs. Models should start at 2 trillion or more parameters in 2027 and later pass 10 trillion; the strongest would be sold only through an API.",
+      "why_it_matters": "Seoul is backing one well-funded national company instead of spreading grants across several teams. It also means a large new Nvidia order if a consortium comes forward and Rubin supply holds.",
+      "key_numbers": [
+        "₩9T+ ($6.76B) minimum investment",
+        "10,000 Vera Rubin GPUs",
+        "about ₩4.64T of government money",
+        ">70% private ownership",
+        "2T+ parameters in 2027, 10T+ later"
+      ],
+      "topic": "policy",
+      "region": "other",
+      "entities": [
+        "South Korea Ministry of Science and ICT"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+          "outlet": "The Korea Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "Korea to invest at least $6.76 bil. to set up frontier AI model developer"
+        },
+        {
+          "url": "https://www.kmib.co.kr/en/article/20261230501904",
+          "outlet": "The Kukmin Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Government to Establish AI Company to Develop South Korea's Own 'Claude'"
+        },
+        {
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916951",
+          "outlet": "SBS",
+          "lang": "en",
+          "tier": "press",
+          "title": "Minister Bae Kyung-hoon: Independent AI Model Project Alone Has Limits in Catching Up With US, China; Korea to Take On 10-Trillion-Parameter AI"
+        },
+        {
+          "url": "https://businessupturn.com/technology/south-korea-opens-bidding-for-a-frontier-ai-company-it-will-help-fund-but-not-control/",
+          "outlet": "Business Upturn",
+          "lang": "en",
+          "tier": "trade",
+          "title": "South Korea opens bidding for a frontier AI company it will help fund but not control"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.65,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Publish time estimated from the opening of the call; the plan's approval was reported on Dec 30, before the window. Sources differ on whether the ₩4.64T government share is for 2027 alone or through 2030. No partner has been chosen.",
+      "score": {
+        "total": 69.9,
+        "components": {
+          "impact": 0.65,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.811,
+          "momentum": 0.632
+        },
+        "coverage": 10,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "china-draft-ai-law-text-public-comment-january-29",
+      "title": "China publishes the text of its draft AI law for public comment until January 29",
+      "original_title": null,
+      "summary": "China's top legislature has released the text of the draft Artificial Intelligence Law for public comment through Jan 29, 2027. Its Standing Committee closed a four-day session on Dec 31 without putting the bill to a vote. Reports on the text say providers of designated 'key AI' would have to set up safety-management bodies, name responsible officers, run tests and keep human oversight, and that serious violations could bring shutdown orders. Article 3 also reaches foreign organisations that supply AI into China. NPC Observer expects a second comment round and passage by the end of 2027, according to reports citing it.",
+      "why_it_matters": "Companies can now read the actual clauses instead of a state-media summary. If Article 3 stays, foreign AI providers with users in China would be directly covered.",
+      "key_numbers": [
+        "81 articles",
+        "Comments close Jan 29, 2027",
+        "Passage expected by end-2027 (NPC Observer)"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "National People's Congress Standing Committee"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://chinaiplawupdate.com/2026/12/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions/",
+          "outlet": "China IP Law Update",
+          "lang": "en",
+          "tier": "trade",
+          "title": "China's Draft AI Law and Intellectual Property: Training Data, AI Output, and Open Questions"
+        },
+        {
+          "url": "https://agihunt.info/en/p/1a2cd5f09175af59df4245bd403",
+          "outlet": "AGI Hunt",
+          "lang": "en",
+          "tier": "trade",
+          "title": "China solicits public comment on draft…"
+        },
+        {
+          "url": "https://aicrier.com/post/q5gkesrzltctv146ro0w",
+          "outlet": "AICrier",
+          "lang": "en",
+          "tier": "trade",
+          "title": "China releases draft national AI law"
+        },
+        {
+          "url": "https://digg.com/ai/9fbuubsm",
+          "outlet": "Digg",
+          "lang": "en",
+          "tier": "social",
+          "title": "China's draft AI law would put safety bosses on the 'key AI' org chart"
+        },
+        {
+          "url": "https://www.news.cn/politics/leaders/20261231/4a7712a286ec4998ba18a6ace8b723f3/c.html",
+          "outlet": "Xinhua",
+          "lang": "zh",
+          "tier": "press",
+          "title": "十四届全国人大常委会第二十六次会议在京闭幕"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.75,
+      "novelty": 0.6,
+      "follow_up_of": "china-draft-ai-law-81-articles-npcsc-first-reading",
+      "confidence_note": "The release and the Jan 29 deadline come from several secondary English-language reports that agree; no official NPC notice or Chinese press report of it was found. Xinhua supports only the session's close. The release date is given as Dec 31 by those reports; the time is estimated. Which systems count as 'key AI' is left to later rules, according to one report. Read through search results only; the article pages and the draft itself could not be opened.",
+      "score": {
+        "total": 66.4,
+        "components": {
+          "impact": 0.75,
+          "novelty": 0.6,
+          "credibility": 0.691,
+          "breadth": 0.565,
+          "momentum": 0.583
+        },
+        "coverage": 5,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "anthropic-amodei-security-top-priority-2027-compute-tied-law",
+      "title": "Amodei: Anthropic avoided this week's attacks; backs law tying AI research compute to security",
+      "summary": "Anthropic CEO Dario Amodei wrote on X on Dec 30 that the company was not compromised in this week's attacks and is making security its top priority for the new year. He said Anthropic has moved some of its best capabilities staff to security in recent months and will push that further in January. He argued the industry should spend far more on security even if that slows model development. Anthropic, he said, broadly supports laws linking the compute a lab may use for AI research to clear security milestones.",
+      "why_it_matters": "It turns Reuters' anonymous account of foiled attacks into an on-record statement by the CEO. A compute-for-security rule would make security a condition of growth for every frontier lab, not only a cost.",
+      "key_numbers": [
+        "Security reallocation to increase in January",
+        "0 compromises at Anthropic, per Amodei"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-30T23:32:00Z",
+      "sources": [
+        {
+          "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+          "outlet": "Dario Amodei on X",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Anthropic is making security its top priority in the new year"
+        },
+        {
+          "url": "https://www.thestatesman.com/technology/anthropic-ceo-dario-amodei-prioritises-ai-security-over-model-development-amid-cyberattack-concerns-1503680609.html",
+          "outlet": "The Statesman",
+          "lang": "en",
+          "tier": "press",
+          "title": "AI security fears mount: Anthropic puts security first, Microsoft AI chief warns of rapid advances in 2027"
+        },
+        {
+          "url": "https://etvbharat.com/en/technology/making-security-top-priority-anthropic-ceo-dario-amodei-says-ai-security-a-must-even-if-development-slows-down-enn26123101242",
+          "outlet": "ETV Bharat",
+          "lang": "en",
+          "tier": "press",
+          "title": "'Making Security Top Priority': Anthropic CEO Dario Amodei Says AI Security A Must Even If Development Slows Down"
+        },
+        {
+          "url": "https://cybersecuritynews.com/anthropic-hacking-attempts/",
+          "outlet": "Cybersecurity News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.6,
+      "novelty": 0.55,
+      "follow_up_of": "anthropic-foiled-hacking-attempts-around-google-gemini-breach-reuters",
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Amodei named no specific bill and gave no detail of the attacks. No link to the Google theft is confirmed.",
+      "score": {
+        "total": 66.1,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.55,
+          "credibility": 0.879,
+          "breadth": 0.777,
+          "momentum": 0.487
+        },
+        "coverage": 9,
+        "mentions": 2,
+        "baseline": 2.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "xcel-20-year-hyperscaler-deal-4-4gw-new-generation-8b",
+      "title": "Xcel Energy signs 20-year deal to power an unnamed hyperscaler, adding 4.4 GW of generation",
+      "summary": "Xcel Energy said in an 8-K filing that it signed a 20-year electric service agreement with an unnamed hyperscaler for a data centre. The deal is backed by about 4,400 MW of new generation: 3,000 MW that Xcel would own and 1,400 MW bought through power purchase agreements. Xcel puts its extra capital spending at about $8 billion and says the customer pays the added cost of serving it. The company expects to ask regulators for approval in 2027.",
+      "why_it_matters": "Regulated utilities are winning AI load on terms meant to keep the cost off household bills, which regulators will test next year. The 4.4 GW is supply being built, not the size of the data centre, whose demand was not disclosed.",
+      "key_numbers": [
+        "20-year agreement",
+        "4,400 MW of new generation",
+        "3,000 MW owned, 1,400 MW contracted",
+        "about $8B extra capital spending"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Xcel Energy"
+      ],
+      "tickers": [
+        "XEL"
+      ],
+      "published_at": "2026-12-31T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm",
+          "outlet": "SEC EDGAR",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Xcel Energy Inc. Form 8-K"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Xcel Energy Signs $8 Billion Deal to Power Hyperscaler Data Center"
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+          "outlet": "DCD",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.6,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Publish time estimated; Bloomberg describes a Thursday (Dec 31) filing. Customer, site and state are undisclosed.",
+      "score": {
+        "total": 65.7,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.5,
+          "credibility": 0.835,
+          "breadth": 0.777,
+          "momentum": 0.632
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "eu-ai-gigafactories-five-bids-domyn-italy-germany-spain-portugal",
+      "title": "EU gets five bids for its largest AI gigafactories; Domyn leads Italy's last-minute offer",
+      "summary": "The European Commission received five bids for the large-scale part of its AI gigafactory tender by the Dec 30 deadline: two from Germany and one each from Italy, Spain and Portugal. EuroHPC, which runs the tender, wants up to three projects of that size. Reuters reports that startup Domyn is leading Italy's bid after Telecom Italia, which had been expected to lead, scrapped a final board review over doubts about returns. Bids for up to four medium-sized sites are due on Feb 4.",
+      "why_it_matters": "Five offers for up to three slots gives Brussels a real contest, but Telecom Italia's hesitation shows operators are unsure the sites will pay. France had no bid in the large category.",
+      "key_numbers": [
+        "5 bids for up to 3 large sites",
+        "2 from Germany; 1 each from Italy, Spain, Portugal",
+        ">€30B investment sought",
+        "at least €20B from the private sector",
+        "Feb 4 deadline for medium-sized sites"
+      ],
+      "topic": "compute",
+      "region": "eu",
+      "entities": [
+        "European Commission",
+        "Domyn",
+        "Telecom Italia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T20:33:00Z",
+      "sources": [
+        {
+          "url": "https://live.euronext.com/en/financial-news/domyn-leads-italys-bid-host-eu-ai-gigafactory",
+          "outlet": "Reuters via Euronext",
+          "lang": "en",
+          "tier": "press",
+          "title": "Domyn leads Italy's bid to host EU AI gigafactory"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid"
+        },
+        {
+          "url": "https://telecompaper.com/news/eu-attracts-5-bids-to-set-up-ai-gigafactories--1593189",
+          "outlet": "Telecompaper",
+          "lang": "en",
+          "tier": "trade",
+          "title": "EU attracts 5 bids to set up AI gigafactories"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.55,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Domyn's role rests on people familiar with the matter; its partners, site and financing were not disclosed. That France has no large-category bid is inferred from the country list. published_at is the Reuters time in the harvest.",
+      "score": {
+        "total": 62.7,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.777,
+          "momentum": 0.632
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "chip-export-act-becomes-law-jan-1-china-measured-retaliation-advisers",
+      "title": "US chip-export act set to become law unsigned around Jan 1; advisers expect Beijing to start small",
+      "summary": "The Export Controls Modernization Act is due to become law around Jan 1 without Donald Trump's signature, putting the ban on Nvidia Blackwell sales to China into statute. Rules on cloud access, chipmaking tools and chip tracking still have to be written by the Commerce Department. Bloomberg reports that Chinese government advisers expect a warning first, with stronger steps only if Washington enforces the law. Ideas include buying less from US farmers and trade measures against US medicines. No specific countermeasure had been announced in the reports seen by Dec 31.",
+      "why_it_matters": "How hard the law bites now depends on rules written by an administration that dislikes it. A measured Chinese reply would lower the near-term risk of the rare-earth ban Reuters said Beijing was weighing.",
+      "key_numbers": [
+        "Due to become law around Jan 1, 2027, unsigned",
+        "Passed the House 331–0",
+        "0 specific Chinese countermeasures seen by Dec 31"
+      ],
+      "topic": "policy",
+      "region": "global",
+      "entities": [
+        "US Commerce Department",
+        "China Ministry of Commerce",
+        "Nvidia"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "published_at": "2026-12-30T21:40:00Z",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html",
+          "outlet": "Bloomberg via Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "China Set to Start With Measured Retaliation Over US Chip Curbs"
+        },
+        {
+          "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
+          "outlet": "Quartz",
+          "lang": "en",
+          "tier": "press",
+          "title": "China is likely to start small in retaliation over U.S. chip curbs"
+        },
+        {
+          "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "trade",
+          "title": "China may start small in its answer to US chip law, Bloomberg reports"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+          "outlet": "CBS News",
+          "lang": "en",
+          "tier": "press",
+          "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know."
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.6,
+      "novelty": 0.35,
+      "follow_up_of": "trump-will-not-sign-chip-export-act-becomes-law-without-signature",
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. The Bloomberg report came out around 12:00 UTC on Dec 30, before the window; published_at is the time of a CBS News explainer on the law seen in the harvest. Sources differ on whether the law takes hold on Jan 1 or Jan 2. No confirmation of enactment was found by Dec 31.",
+      "score": {
+        "total": 62.0,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.35,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "china-telecom-xing4-1-flash-285b-open-weights-ascend-910c",
+      "title": "China Telecom opens weights of Xing4.1-Flash, a 285B model trained on 8,192 Huawei chips",
+      "original_title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017",
+      "summary": "China Telecom's XingChen AGI Lab has released Xing4.1-Flash on Hugging Face under the Apache 2.0 licence. It is a mixture-of-experts model with 285 billion parameters, about 17 billion active per token, and a 1M-token context. The model card says it was trained entirely on 8,192 Huawei Ascend 910C chips with the MindSpore framework. Artificial Analysis scores it 33 on its Intelligence Index, against 31 for DeepSeek-V4.1-Flash-1017, though it trails that model on AutomationBench-AA (70.4 vs 73.5).",
+      "why_it_matters": "It is outside evidence that a model trained without Nvidia hardware can match a popular Chinese open model of the 'flash' class. That matters more as the new US export law tightens chip supply.",
+      "key_numbers": [
+        "285B total / 17B active parameters",
+        "8,192 Ascend 910C chips",
+        "Artificial Analysis index 33 vs 31 for DeepSeek-V4.1-Flash-1017",
+        "Terminal-Bench 4.1: 50.0 vs 32.3",
+        "1M-token context"
+      ],
+      "topic": "models",
+      "region": "cn",
+      "entities": [
+        "China Telecom",
+        "Huawei"
+      ],
+      "tickers": [
+        "0728.HK",
+        "601728.SS"
+      ],
+      "published_at": "2026-12-31T05:31:00Z",
+      "sources": [
+        {
+          "url": "https://artificialanalysis.ai/models/xing4-1-flash",
+          "outlet": "Artificial Analysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Xing4.1-flash - Intelligence, Performance & Price Analysis"
+        },
+        {
+          "url": "https://news.17173.com/content/12312026/133154164.shtml",
+          "outlet": "17173 (IT之家)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，智能指数超 DeepSeek-V4.1-Flash-1017"
+        },
+        {
+          "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+          "outlet": "Pandaily",
+          "lang": "en",
+          "tier": "trade",
+          "title": "China Telecom Open-Sources Xing4.1-Flash, a 285B Agentic Model Trained on Ascend 910C"
+        },
+        {
+          "url": "https://superpowerdaily.com/posts/china-telecom-publishes-xing4-1-flash-weights-with-no-hosted-api-yet",
+          "outlet": "Superpower Daily",
+          "lang": "en",
+          "tier": "trade",
+          "title": "China Telecom publishes Xing4.1-Flash weights, with no hosted API yet"
+        },
+        {
+          "url": "https://news.aibase.com/zh/flash/188749804735757049",
+          "outlet": "AIbase",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "中国电信开源 Xing4.1-Flash：2850 亿参数模型由 8192 张昇腾 910C 训练而成"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.6,
+      "novelty": 0.55,
+      "follow_up_of": "china-telecom-xing4-1-preview-8192-ascend-live-training-broadcast",
+      "confidence_note": "Weights were uploaded on Dec 30 at an unknown hour; the time given is that of a Chinese press repost on Dec 31. The training-hardware claim is China Telecom's. No hosted API price was found. A preview version with the same parameter counts was opened in November. Read through search results only; the article pages could not be opened from this environment.",
+      "score": {
+        "total": 61.5,
+        "components": {
+          "impact": 0.6,
+          "novelty": 0.55,
+          "credibility": 0.578,
+          "breadth": 0.777,
+          "momentum": 0.632
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "tencent-2027-staff-letter-core-businesses-ai-overhaul",
+      "title": "Tencent tells staff every core business must be rebuilt around AI in 2027",
+      "original_title": "马化腾刘炽平发布新年内部信：让所有核心业务站在AI革命最前线，开启新一轮创业",
+      "summary": "Tencent's leadership, including Pony Ma and Martin Lau, sent an all-staff New Year letter on Dec 31 setting out its AI strategy for 2027. It names three directions: develop new AI businesses, put all core businesses at the front of the AI shift in 'a new round of entrepreneurship', and have old and new units work together. Managers are told to change first, cut unnecessary layers and processes, and back good ideas from the front line faster. The letter says the aim is not to build another AI company inside Tencent but to make the whole company more creative in the AI era.",
+      "why_it_matters": "Tencent is spreading AI through WeChat, games, ads and cloud instead of concentrating it in one lab. The letter sets direction but gives no new spending figure in the coverage seen.",
+      "key_numbers": [
+        "3 strategic directions for 2027"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Tencent"
+      ],
+      "tickers": [
+        "0700.HK"
+      ],
+      "published_at": "2026-12-31T04:15:00Z",
+      "sources": [
+        {
+          "url": "https://scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34823011",
+          "outlet": "The Paper",
+          "lang": "zh",
+          "tier": "press",
+          "title": "马化腾刘炽平发布新年内部信：让所有核心业务站在AI革命最前线，开启新一轮创业"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzctk0351625.shtml",
+          "outlet": "Sina Tech",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯发全员信：所有核心业务开启AI革命新一轮创业 管理团队要率先改变"
+        },
+        {
+          "url": "https://www.donews.com/news/detail/1/6856312.html",
+          "outlet": "DoNews",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "腾讯发2027全员信：到新世界去创造新的价值"
+        },
+        {
+          "url": "https://news.bjd.com.cn/2026/12/31/12088099.shtml",
+          "outlet": "Beijing Daily",
+          "lang": "zh",
+          "tier": "press",
+          "title": "腾讯新年全员信曝光，马化腾说了27次AI"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.55,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Time estimated. The product examples in 'why it matters' (WeChat, games, ads, cloud) are our reading of 'core businesses', not a list from the letter. Read through search results only; the article pages could not be opened from this environment.",
+      "score": {
+        "total": 60.6,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.777,
+          "momentum": 0.503
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "saline-township-oracle-openai-data-center-tax-break-stay-jan-5",
+      "title": "Michigan judge freezes tax break for Oracle's $43B Saline data centre days before it was to start",
+      "summary": "Ingham County Judge Rosemarie Aquilina has temporarily halted a 12-year property tax break for Oracle's $43 billion data centre in Saline Township, Michigan, which is being built for OpenAI. The order was issued on Dec 29, about two days before the break was due to begin, and a hearing is set for Jan 5. Neighbour Kathryn Haushalter argues the township did not hold a required public hearing before creating the industrial district behind the abatement. The township says hearings took place in September and October 2025. Construction is not affected.",
+      "why_it_matters": "It is the second court setback this week for public support of a giant AI campus, after New Mexico's top court froze Google's bond deal. Opponents are finding procedure an easier target than the projects themselves.",
+      "key_numbers": [
+        "$43B project",
+        "12-year tax break",
+        "Hearing on Jan 5, 2027"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Oracle",
+        "OpenAI"
+      ],
+      "tickers": [
+        "ORCL"
+      ],
+      "published_at": "2026-12-30T17:57:00Z",
+      "sources": [
+        {
+          "url": "https://www.wemu.org/wemu-news/2026-12-30/judge-puts-saline-township-data-center-tax-break-on-hold",
+          "outlet": "WEMU",
+          "lang": "en",
+          "tier": "press",
+          "title": "Judge puts Saline Township data center tax break on hold"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+          "outlet": "Tom's Hardware",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Oracle's $43 billion Michigan data center has 12-year tax break halted"
+        },
+        {
+          "url": "https://thesuntimesnews.com/judge-temporarily-halts-oracles-saline-township-data-center-tax-break/",
+          "outlet": "The Sun Times News",
+          "lang": "en",
+          "tier": "press",
+          "title": "Judge Temporarily Halts Oracle's Saline Township Data Center Tax Break"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. published_at is MLive's first report in the harvest, about four hours before the window; WEMU followed at 23:42 UTC. The stay is temporary and does not cancel the abatement.",
+      "score": {
+        "total": 59.4,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.736,
+          "momentum": 0.541
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "us-stocks-dec31-2026-year-end-nvidia-down-28pct-sox-up-32pct",
+      "title": "Nvidia ends 2026 down 27.7% while the chip index gains about 32%; US stocks fall a fourth day",
+      "summary": "US stocks fell for a fourth session on Dec 31: the Nasdaq Composite lost about 1% to 24,493.17 and the S&P 500 about 0.9% to 7,265.61. Micron fell 2.6%, Broadcom 1.7%, AMD 1.4% and Nvidia 1.3%. Nvidia finished the year down 27.7% after a 41% fourth-quarter drop, leaving it worth about $3.28 trillion against a peak near $5.8 trillion. The Philadelphia Semiconductor Index still rose 31.9% in 2026, according to Reuters. The S&P 500 gained about 6.1% and the Nasdaq 5.4%.",
+      "why_it_matters": "Nvidia lagged a rising chip sector, so 2026's gains went to other chipmakers. Higher oil prices and rate worries go into 2027 as added pressure on expensive AI shares.",
+      "key_numbers": [
+        "Nvidia -27.7% in 2026, -41% in Q4",
+        "Chip index +31.9% in 2026, -26% in Q4",
+        "Nasdaq about -1% to 24,493.17; +5.4% in 2026",
+        "S&P 500 about -0.9% to 7,265.61; +6.1% in 2026",
+        "Micron -2.6% on the day",
+        "Nvidia market value $3.28T"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Nvidia",
+        "Micron",
+        "AMD",
+        "Broadcom"
+      ],
+      "tickers": [
+        "NVDA",
+        "MU",
+        "AMD",
+        "AVGO"
+      ],
+      "published_at": "2026-12-31T21:00:00Z",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html",
+          "outlet": "Reuters via Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "US stocks stumble to end 2026, down for fourth straight day"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
+        },
+        {
+          "url": "https://za.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-4648030",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value"
+        },
+        {
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "outlet": "StockTitan",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Stock Market Today Live, December 31, 2026"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.5,
+      "novelty": 0.35,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. published_at is the market close. Kiplinger gives slightly lower yearly gains (S&P 500 5.9%, Nasdaq 5.1%), and another report puts AMD at -1.2%. Yahoo lists the chip index at 9,339, +31.8%. No reliable Dec 31 closes were found for the chip index's daily move, SpaceX or Anthropic.",
+      "score": {
+        "total": 58.7,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.35,
+          "credibility": 0.834,
+          "breadth": 0.777,
+          "momentum": 0.583
+        },
+        "coverage": 9,
+        "mentions": 2,
+        "baseline": 1.286,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "china-ai-stocks-dec31-year-end-zhipu-193pct-hstech-down-36pct",
+      "title": "China AI stocks close 2026: Zhipu +193% since listing, but Hang Seng Tech falls 36% in the year",
+      "original_title": "2026年港股收官：恒指累计跌超11%、恒科跌超36%",
+      "summary": "In Hong Kong's half-day session on Dec 31, MiniMax fell 3.66% and Zhipu 2.29%, while the Hang Seng rose 0.22% to 22,773.48 and the Hang Seng Tech index 0.09% to 3,528.55. For 2026, Hang Seng Tech lost 36.03% and the Hang Seng 11.15%. Zhipu ended the year up 193.46% and MiniMax up 11.5%, counted from their January listings. In mainland trading the STAR 50 gained 1.69% to 1,238.45 on the day but fell 7.87% over the year, and the ChiNext index dropped 30.47%.",
+      "why_it_matters": "Pure AI-model shares beat the large internet groups by a wide margin in 2026, but both fell sharply this week ahead of January lock-up expiries. Those releases are the next test.",
+      "key_numbers": [
+        "Zhipu +193.46% in 2026 (−2.29% on Dec 31)",
+        "MiniMax +11.5% in 2026 (−3.66% on Dec 31)",
+        "Hang Seng Tech −36.03% in 2026",
+        "Hang Seng −11.15% in 2026",
+        "STAR 50 −7.87% in 2026 (+1.69% on Dec 31)",
+        "ChiNext −30.47% in 2026"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Zhipu",
+        "MiniMax"
+      ],
+      "tickers": [
+        "2513.HK",
+        "0100.HK"
+      ],
+      "published_at": "2026-12-31T04:10:00Z",
+      "sources": [
+        {
+          "url": "https://m.21jingji.com/article/20261231/herald/084b74c508275ce112ed9a6755c4aca2.html",
+          "outlet": "21st Century Business Herald",
+          "lang": "zh",
+          "tier": "press",
+          "title": "2026年港股收官：恒指累计跌超11%、恒科跌超36% 主流机构：2027年不悲观！"
+        },
+        {
+          "url": "https://hk.investing.com/news/stock-market-news/article-1824552",
+          "outlet": "Investing.com (Gelonghui)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股2026年收官：恒指全年跌11.15%、科指重挫36%，科網股深度回調，內銀與AI概念逆勢收升"
+        },
+        {
+          "url": "https://www.moomoo.com/hant/news/post/1008950722",
+          "outlet": "Moomoo (Zhitong)",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "智通港股通活躍成交|12月31日"
+        },
+        {
+          "url": "https://finance.ifeng.com/c/8zIthf9zFla",
+          "outlet": "iFeng",
+          "lang": "zh",
+          "tier": "press",
+          "title": "恒生科技全年跌36.03%，智谱累计涨超190%"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tob/2026-12-31/doc-inkfzctn1002894.shtml",
+          "outlet": "Sina Finance",
+          "lang": "zh",
+          "tier": "press",
+          "title": "A股2026年收官：沪指全年跌9% 科创50指数跌7.8% 建行等多只红利股全年涨超30%"
+        },
+        {
+          "url": "https://www.cls.cn/detail/2578196",
+          "outlet": "Cailian Press",
+          "lang": "zh",
+          "tier": "press",
+          "title": "港股今日小幅收涨 恒生科技指数2026年累跌超36%"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.5,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Zhipu's day change comes from a quote table inside one article whose printed price (HK$340.40) does not exactly match the percentage, so no closing prices are given for the two stocks. Zhipu and MiniMax listed in January 2026; the base for their annual gains is inferred to be the listing, not stated in what we saw. One report carried different index moves for the day. No Dec 31 Cambricon close was found. Read through search results only; the article pages could not be opened from this environment.",
+      "score": {
+        "total": 58.2,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.4,
+          "credibility": 0.834,
+          "breadth": 0.777,
+          "momentum": 0.442
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "five-democratic-governors-joint-frontier-ai-framework-sherrill-shapiro",
+      "title": "Five Democratic governors propose shared state rules for frontier AI, citing federal inaction",
+      "summary": "The governors of New Jersey, Pennsylvania, Delaware, Virginia and Maryland called for coordinated state rules on the most powerful AI systems in a Washington Post op-ed on Dec 30. Their framework asks for disclosure of safety risks, independent testing, liability for harm and authority to shut down dangerous systems. It builds on five principles New Jersey's Mikie Sherrill set out earlier in December. The framework is not binding; each state would have to pass its own law.",
+      "why_it_matters": "A common template across five states could set a de facto standard for labs if Congress stays stuck. It arrives as New York's and Illinois's frontier AI laws take effect on Jan 1.",
+      "key_numbers": [
+        "5 states: NJ, PA, DE, VA, MD",
+        "5 principles as the base"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "New Jersey",
+        "Pennsylvania",
+        "Delaware",
+        "Virginia",
+        "Maryland"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T21:37:00Z",
+      "sources": [
+        {
+          "url": "https://6abc.com/post/gov-mikie-sherrill-josh-shapiro-among-5-governors-calling-coordinated-ai-rules/20209217/",
+          "outlet": "6abc Philadelphia",
+          "lang": "en",
+          "tier": "press",
+          "title": "Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules"
+        },
+        {
+          "url": "https://njtoday.news/2026/12/30/sherrill-4-other-democratic-governors-propose-joint-framework-to-regulate-ai/",
+          "outlet": "NJTODAY.NEWS",
+          "lang": "en",
+          "tier": "press",
+          "title": "Sherrill, 4 other Democratic governors propose joint framework to regulate AI"
+        },
+        {
+          "url": "https://newsroomamerica.com/a/2TRtjrgviK3GDdRPvxaL9Nc8eIy/sherrill-and-four-other-governors-launch-joint-effort-on-ai-safety.html",
+          "outlet": "Newsroom America",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Sherrill and Four Other Governors Launch Joint Effort on AI Safety"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.45,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. The Washington Post op-ed itself was not seen. published_at is the 6abc time in the harvest; the op-ed probably appeared earlier that day.",
+      "score": {
+        "total": 58.2,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.45,
+          "credibility": 0.773,
+          "breadth": 0.777,
+          "momentum": 0.632
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "china-miit-nvdb-alert-ai-bank-enterprise-payment-attacks",
+      "title": "China's industry ministry issues its own alert on AI-assisted theft through bank payment links",
+      "original_title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
+      "summary": "The Ministry of Industry and Information Technology's vulnerability-sharing platform warned on Dec 31 that attackers are using AI tools to forge payment orders and steal money from company accounts. They exploit serious flaws in office, finance, bank-link and underlying software, plus payment APIs with weak or missing authentication. It advises patching, checking API authentication, and limiting traffic or switching the links off outside working hours. SCMP calls it the second urgent official alert in three days and, citing Reuters, says some of China's largest banks are bringing back manual reviews of corporate payments.",
+      "why_it_matters": "The warning has moved from police to the ministry that oversees software, which puts pressure on ERP and office-software vendors to fix flaws. Manual checks will slow automated corporate payments.",
+      "key_numbers": [
+        "2nd urgent alert in 3 days"
+      ],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Ministry of Industry and Information Technology"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T08:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "China issues second urgent alert in three days over AI hackers draining corporate accounts"
+        },
+        {
+          "url": "https://36kr.com/newsflashes/4135870062355974?f=rss",
+          "outlet": "36Kr",
+          "lang": "zh",
+          "tier": "press",
+          "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示"
+        },
+        {
+          "url": "https://www.21jingji.com/article/20261231/herald/f109e899b2657f9c7728a8b0d85f35ce.html",
+          "outlet": "21st Century Business Herald",
+          "lang": "zh",
+          "tier": "press",
+          "title": "工信部，发布风险提示"
+        },
+        {
+          "url": "https://www.dotdotnews.com/a/202612/31/AP6b361681e4b0769bc1d215e7.html",
+          "outlet": "Dot Dot News",
+          "lang": "zh",
+          "tier": "press",
+          "title": "AI黑客偽造指令盜轉企業資金 公安部、工信部等發布風險提示"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.5,
+      "novelty": 0.35,
+      "follow_up_of": "china-police-ai-attacks-bank-enterprise-links-spread-beyond-finance-scmp",
+      "confidence_note": "Time estimated. Read through search results only; the article pages could not be opened from this environment.",
+      "score": {
+        "total": 57.0,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.35,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "openai-richard-ho-chip-fab-not-ruled-out-full-vertical-semafor",
+      "title": "OpenAI's hardware chief says building its own chip factory is not 'out of the question'",
+      "summary": "Richard Ho, OpenAI's vice president of hardware, told Semafor that the company 'definitely wouldn't put it out of the question' to go 'full full full vertical', which would include its own chip plants. He gave no site, budget or timeline. Ho said OpenAI's models can now help optimise cooling, chip networking and rack design, which makes such projects look less far-fetched. OpenAI is working with AMD on new chips and would not rule out working with Nvidia or Google.",
+      "why_it_matters": "It is openness to an idea, not a plan, but it lands as OpenAI's Jalapeño chip moves towards large orders. Even the hint gives OpenAI some leverage with the chipmakers and foundries it depends on.",
+      "key_numbers": [
+        "No site, budget or timeline given"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-30T16:25:00Z",
+      "sources": [
+        {
+          "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+          "outlet": "Semafor",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI's chip guru considers going 'full vertical'"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html",
+          "outlet": "Stocktwits via Yahoo Finance",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI Reportedly Weighs 'Full Vertical Integration' As AI Reshapes Silicon and Data Centers"
+        },
+        {
+          "url": "https://stockanalysis.com/news/openai-hardware-chief-own-chip-fab/",
+          "outlet": "StockAnalysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI hardware chief won't rule out building own chip factory"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.4,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. All coverage traces to one Semafor interview. Time inferred from the Yahoo copy's URL, about 5.4 hours before the window; follow-up coverage ran at 23:09 UTC. Some headlines overstate the remark as 'weighing' a fab.",
+      "score": {
+        "total": 54.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.45,
+          "credibility": 0.773,
+          "breadth": 0.736,
+          "momentum": 0.487
+        },
+        "coverage": 8,
+        "mentions": 2,
+        "baseline": 2.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "xi-new-year-address-2027-domestic-compute-clusters-ai",
+      "title": "Xi praises home-grown AI computing clusters in his New Year address",
+      "original_title": "国家主席习近平发表二〇二七年新年贺词",
+      "summary": "In his televised New Year address on Dec 31, Xi Jinping said AI is developing fast, domestic computing clusters have 'risen from the ground' and large models keep improving. He mentioned his visit to a computing centre in Ulanqab, Inner Mongolia, which he described as a 'cloud valley' on the grassland. He also cited the World AI Conference and China's launch of the World Artificial Intelligence Cooperation Organization.",
+      "why_it_matters": "Naming domestic compute in the annual address signals that building Chinese AI hardware stays a top priority in 2027. It contains no new policy.",
+      "key_numbers": [],
+      "topic": "policy",
+      "region": "cn",
+      "entities": [
+        "Xi Jinping"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T11:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202612/t20261231_12089511.shtml",
+          "outlet": "China's Foreign Ministry",
+          "lang": "zh",
+          "tier": "primary",
+          "title": "国家主席习近平发表二〇二七年新年贺词"
+        },
+        {
+          "url": "https://news.cctv.com/2026/12/31/ARTItdNJ2XhwKZhzVl9pzGwx261231.shtml",
+          "outlet": "CCTV",
+          "lang": "zh",
+          "tier": "press",
+          "title": "国家主席习近平发表二〇二七年新年贺词"
+        },
+        {
+          "url": "https://politics.gmw.cn/2026-12/31/content_39186419.htm",
+          "outlet": "Guangming Online",
+          "lang": "zh",
+          "tier": "press",
+          "title": "国家主席习近平发表二〇二七年新年贺词"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Broadcast time estimated from the usual evening slot. Quotes are our translation. Read through search results only; the article pages could not be opened from this environment.",
+      "score": {
+        "total": 53.2,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.879,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "judge-orrick-denies-injunction-meta-ai-layoffs-25-workers",
+      "title": "Judge rejects bid by 25 ex-Meta workers to undo layoffs they say were picked by biased AI tools",
+      "summary": "US District Judge William Orrick denied a preliminary injunction on Dec 30 to 25 former Meta employees who say the company used AI tools to choose people for its 2026 layoffs. They claim the choices fell on workers with disabilities or on protected leave. Orrick wrote that they were 'a long way from establishing a likelihood of success on the merits' and had not shown irreparable harm. He also said the record was more nuanced than Meta's first statements suggested. Meta denies using AI in the selection, and the claims move to private arbitration.",
+      "why_it_matters": "It is an early sign of how hard it is to prove that software drove a mass layoff when the evidence sits with the employer. The ruling does not decide whether the layoffs were lawful.",
+      "key_numbers": [
+        "25 plaintiffs",
+        "about 8,000 jobs cut, roughly 10% of staff"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Meta"
+      ],
+      "tickers": [
+        "META"
+      ],
+      "published_at": "2026-12-30T19:17:00Z",
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/news/us/articles/us-judge-rejects-bid-reinstate-191723961.html",
+          "outlet": "Reuters via Yahoo News",
+          "lang": "en",
+          "tier": "press",
+          "title": "US judge rejects bid to reinstate Meta workers in AI bias case"
+        },
+        {
+          "url": "https://reason.com/volokh/2026/12/30/no-preliminary-injunction-in-case-alleging-that-meta-used-ai-to-dismiss-employees-in-discriminatory-ways",
+          "outlet": "The Volokh Conspiracy (Reason)",
+          "lang": "en",
+          "tier": "trade",
+          "title": "No Preliminary Injunction in Case Alleging that Meta Used AI to Dismiss Employees in Discriminatory Ways"
+        },
+        {
+          "url": "https://jbiznews.com/judge-denies-ex-meta-workers-bid-ai-layoffs/",
+          "outlet": "JBizNews",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Judge Denies Ex-Meta Workers' Bid to Halt Layoffs They Tie to AI"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.4,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. Publish time inferred from the Yahoo URL, about 2.5 hours before the window. The Yahoo copy is assumed to be Reuters' text. The size of the layoffs comes from secondary coverage.",
+      "score": {
+        "total": 51.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.45,
+          "credibility": 0.691,
+          "breadth": 0.689,
+          "momentum": 0.471
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "li-auto-mahexin-chip-unit-200m-yuan-extra-investment",
+      "title": "Li Auto's chip unit gets ¥200M more from an outside investor, who lets the rest of its option lapse",
+      "original_title": "理想汽车旗下马赫心科技获2亿元追加投资，将不再为全资附属公司",
+      "summary": "Li Auto told the Hong Kong exchange on Dec 31 that investor Hangzhou Jingtao (杭州经韬) is putting another ¥200 million into Mahexin Technology (马赫心科技), its unit for car AI chips and domain controllers. The money buys about 1.19% of the enlarged capital, using an option granted in October that allowed up to ¥500 million; the unused ¥300 million has lapsed. The unit raised ¥1.625 billion in October, including ¥1 billion from Li Auto itself. It stays a consolidated subsidiary but will no longer be wholly owned.",
+      "why_it_matters": "Carmakers are bringing in outside money to share the cost of designing their own AI chips. The investor used only 40% of its option, a sign of limited appetite at the October price.",
+      "key_numbers": [
+        "¥200M for ~1.19%",
+        "¥300M of the option lapsed",
+        "¥1.625B raised in October"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Li Auto"
+      ],
+      "tickers": [
+        "2015.HK",
+        "LI"
+      ],
+      "published_at": "2026-12-30T23:24:00Z",
+      "sources": [
+        {
+          "url": "https://www.ithome.com/1/050/072.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "理想汽车旗下马赫心科技获 2 亿元追加投资，将不再为全资附属公司"
+        },
+        {
+          "url": "https://www.cfi.net.cn/p20261231000723.html",
+          "outlet": "CFi (HKEX filing text)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "[HK]理想汽车-Ｗ(02015):须予披露交易更新 投资者部分行使认购权"
+        },
+        {
+          "url": "https://hk.investing.com/news/stock-market-news/article-1824170",
+          "outlet": "Investing.com (Zhitong)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "理想汽車-W(02015)附屬獲杭州經韜2億元認購額外新增註冊資本"
+        },
+        {
+          "url": "https://tech.ifeng.com/c/8zIR7Rthvg3",
+          "outlet": "iFeng",
+          "lang": "zh",
+          "tier": "press",
+          "title": "理想汽车旗下马赫心科技获2亿元追加投资，将不再为全资附属公司"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.35,
+      "novelty": 0.35,
+      "follow_up_of": null,
+      "confidence_note": "English names of the unit and the investor are our transliterations. The 'limited appetite' reading is ours; the investor gave no reason. The IT之家 summary was read in the harvest feed. Read through search results only; the article pages could not be opened from this environment.",
+      "score": {
+        "total": 51.7,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.35,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "chipone-star-market-ipo-accepted-5b-yuan-ai-soc-dec31",
+      "title": "Display-chip maker Chipone files for a ¥5B Shanghai IPO, with part of the money for AI chips",
+      "original_title": "集创北方科创板IPO申请获受理 拟募资50亿元",
+      "summary": "The Shanghai Stock Exchange accepted Chipone's (集创北方) STAR Market application on Dec 31. The company wants ¥5 billion for AI system-on-chip, OLED display-driver, car-display and next-generation display chips. It withdrew an earlier STAR application in March 2023. At least six other companies' Shanghai filings were shown as accepted in the same batch, including ion-implanter maker Zhongkexin (中科信), which seeks ¥3 billion.",
+      "why_it_matters": "Chinese chip suppliers are lining up for public money while the state pushes home-grown AI hardware. Zhongkexin makes one of the chip-factory tools that US controls aim to restrict.",
+      "key_numbers": [
+        "¥5B sought by Chipone",
+        "¥3B sought by Zhongkexin",
+        "7 Shanghai filings accepted"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Chipone"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908y9w8.html",
+          "outlet": "Sina News",
+          "lang": "zh",
+          "tier": "press",
+          "title": "新浪半导体热点小时报丨2026年12月31日22时"
+        },
+        {
+          "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908y9x9.html",
+          "outlet": "Sina News (IPO digest)",
+          "lang": "zh",
+          "tier": "press",
+          "title": "新浪IPO热点小时报丨2026年12月31日22时"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34827646",
+          "outlet": "The Paper",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中科半导，科创板IPO获受理"
+        },
+        {
+          "url": "https://www.36kr.com/p/3412042288221572",
+          "outlet": "36Kr",
+          "lang": "zh",
+          "tier": "press",
+          "title": "显示芯片龙头,再闯科创板"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.35,
+      "novelty": 0.35,
+      "follow_up_of": null,
+      "confidence_note": "The Chipone figures come from Sina's automated hourly digests; no stand-alone article or exchange page was seen. The 36Kr piece is from 2025 and is background on the earlier attempt. Time estimated; original_title is our short form of the digest entry. The remark on US controls is our context. Read through search results only; the article pages could not be opened from this environment.",
+      "score": {
+        "total": 48.1,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.35,
+          "credibility": 0.834,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "paper-cryptoarena-coding-agents-silent-security-failures",
+      "title": "Paper: coding agents often write cryptography that works but fails security checks; best passes 72.6%",
+      "summary": "CryptoArena gives nine coding agents 62 tasks in cryptographic engineering, protocol analysis and formal verification. Most models pass functional tests on 80-90% of tasks, but the share that also passes every security check runs from 30.6% (GLM-5.3) to 72.6% (Gemini 4 Neon). Removing explicit security checklists from the prompt cut pass rates by roughly 30 to 50 points, mostly through code that worked but was unsafe.",
+      "why_it_matters": "Passing tests is weak evidence that agent-written security code is safe. The checklist result suggests spelling out security requirements makes a large difference.",
+      "key_numbers": [
+        "62 tasks, 9 agents",
+        "72.6% best, 30.6% worst full-pass rate",
+        "-30 to -50 points without a security checklist",
+        "14 of 26 real-repository tasks solved by the top two agents"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "arXiv"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47960",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result excerpts of the arXiv page. Preprint, not peer reviewed; results are the authors' own. Submitted Dec 30; the listing time is estimated.",
+      "score": {
+        "total": 45.3,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.5,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.878
+        },
+        "coverage": 1,
+        "mentions": 3,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "taiwan-stocks-dec31-2026-taiex-record-annual-point-gain-tsmc-38-7pct",
+      "title": "Taiwan's Taiex slips on Dec 31 but ends 2026 up 34.1%, a record point gain; TSMC up 38.7%",
+      "summary": "Taiwan's Taiex closed the last session of 2026 down 240.64 points, or 0.6%, at 38,835.27. TSMC ended at NT$2,150, down about 1.1% from Wednesday. Over the year the index rose 9,871.67 points, or 34.1%, its largest annual point gain on record, and TSMC climbed 38.71%. Seoul and Tokyo had held their final sessions on Dec 30.",
+      "why_it_matters": "TSMC's year shows investors still paying for the company that makes everyone's AI chips even as they sold Nvidia. Its Jan 14 results are the next check on that view.",
+      "key_numbers": [
+        "Taiex -0.6% to 38,835.27",
+        "Taiex +34.1% (+9,871.67 points) in 2026",
+        "TSMC NT$2,150; +38.71% in 2026"
+      ],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "TSMC"
+      ],
+      "tickers": [
+        "2330.TW"
+      ],
+      "published_at": "2026-12-31T05:30:00Z",
+      "sources": [
+        {
+          "url": "https://focustaiwan.tw/business/202612310021",
+          "outlet": "Focus Taiwan",
+          "lang": "en",
+          "tier": "press",
+          "title": "Taiwan stocks end 2026 with record gains"
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870404",
+          "outlet": "Taipei Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "Taiwan stocks end 2026 with record gains"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "follow_up_of": null,
+      "confidence_note": "Built from search-result extracts; the pages themselves could not be opened from the sandbox. published_at is the market close. The day's percentage moves are calculated from the previous closes (39,075.91 and NT$2,175). Both sources probably share the same CNA report. Hong Kong and mainland markets are left to the China desk.",
+      "score": {
+        "total": 42.8,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.698,
+          "breadth": 0.393,
+          "momentum": 0.471
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "paper-block-recurrent-full-bandwidth-transformer-speculative-decoding",
+      "title": "Paper: Block FBT lets feedback-style transformers check several drafted tokens in one pass",
+      "summary": "Full-Bandwidth Transformers feed internal state from one token into the next, which forces token-by-token scoring and blocks the usual speed-up of checking several drafted tokens at once. Block FBT keeps that feedback between small blocks of tokens but drops it within each block, so one pass can verify a whole block. The authors report losing 0.6 points of accuracy with two drafts and 1.9 with four, against up to 5.0 for the original design at the same tokens per pass, while still beating a standard transformer.",
+      "why_it_matters": "Recurrent and looped designs promise better reasoning but are slow to serve. This makes the trade-off adjustable, though the output now depends on the drafting model as well as the main one.",
+      "key_numbers": [
+        "-0.6 points with 2 drafts",
+        "-1.9 points with 4 drafts",
+        "up to -5.0 points for the original FBT when drafting"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "arXiv"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47666",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Block Recurrent Full-Bandwidth Transformer"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.3,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result excerpts covering the abstract and early sections; model sizes and benchmarks were not seen. Preprint, not peer reviewed. Submitted Dec 30; the listing time is estimated.",
+      "score": {
+        "total": 42.6,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.45,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.878
+        },
+        "coverage": 1,
+        "mentions": 3,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 21
+    },
+    {
+      "id": "paper-stitch-agentslips-tiny-model-flags-agent-errors",
+      "title": "Paper: a model under 1M parameters flags bad agent actions before they run, but transfers poorly",
+      "summary": "STITCH is a small transformer that scores each action an AI agent proposes before it executes. On AgentSlips, a set of 12,000 simulated tool-use episodes with nine kinds of injected error, it reaches 0.975 AUROC (1.0 is perfect, 0.5 is chance), against 0.727 for hand-written rules and 0.952 for a simple n-gram model. On task domains it had not seen, it fell to 0.447-0.619, near or below chance.",
+      "why_it_matters": "Cheap checks before an action runs are attractive for agents that can do damage. The strong n-gram baseline and weak transfer suggest much of the score reflects patterns specific to the simulated data.",
+      "key_numbers": [
+        "0.975 AUROC on simulated data",
+        "0.952 for the n-gram baseline",
+        "0.447-0.619 on unseen domains",
+        "12,000 episodes"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "arXiv"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47830",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.3,
+      "novelty": 0.4,
+      "follow_up_of": null,
+      "confidence_note": "Read only as search-result excerpts. Preprint, not peer reviewed. The authors say the scores show what is learnable from clean labels, not performance on deployed agents; the pattern-matching reading in 'why it matters' is ours. Submitted Dec 30; the listing time is estimated.",
+      "score": {
+        "total": 41.6,
+        "components": {
+          "impact": 0.3,
+          "novelty": 0.4,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.878
+        },
+        "coverage": 1,
+        "mentions": 3,
+        "baseline": 0.429,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 22
+    },
+    {
+      "id": "llama-cpp-1-3-0-moe-cache-disk-prompt-cache-new-models",
+      "title": "llama.cpp 1.3.0 ships with a disk-backed expert cache, persistent prompt cache and new model support",
+      "summary": "The open-source inference engine released version 1.3.0 on December 31, packaging recent work into a stable release. It includes a disk-backed cache for mixture-of-experts models, a server prompt cache that survives restarts, opt-in BF16 activations and a new tokenizer engine. New model support includes GLM-5.4 (text only), Mistral NemoChonk Nano and Flash, Microsoft's Aion Instruct and BitNet b1.58 2B4T, and MiniCPM-o 5.5. The tokenizer change fixes 1,374 of 3,615 known mismatches with Hugging Face tokenizers.",
+      "why_it_matters": "Many local-AI tools build on llama.cpp, so a numbered release brings these features to users who do not track nightly builds. Tokenizer mismatches can quietly degrade output, so that fix matters for quality as well as speed.",
+      "key_numbers": [
+        "1,374 of 3,615 tokenizer mismatches fixed",
+        "1M tokens with the deepseek-llm vocabulary: 1.26s to 0.74s (Linux)",
+        "bundles ggml 1.4.0"
+      ],
+      "topic": "products",
+      "region": "global",
+      "entities": [
+        "llama.cpp"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T14:33:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+          "outlet": "GitHub (llama.cpp)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Release v1.3.0"
+        },
+        {
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35021",
+          "outlet": "GitHub (llama.cpp)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Pull request 35021: BPE pre-tokenizer engine"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.4,
+      "novelty": 0.35,
+      "follow_up_of": null,
+      "confidence_note": "Read through a page-summary tool that covered most, not all, of the long release notes. Several features were already in nightly builds and in earlier issues (MoE cache, BF16, BitNet, DFly2). The time is as displayed on GitHub, assumed UTC. Tokenizer timings are the contributor's own, on one Intel CPU; one vocabulary, Kimi K2, was about 11% slower on Windows.",
+      "score": {
+        "total": 40.0,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.35,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.471
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.571,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 23
+    },
+    {
+      "id": "anthropic-staffer-claude-opus-5-6-genealogy-block-false-positive",
+      "title": "Anthropic staffer says Claude Opus 5.6 blocking family-history research is a false positive",
+      "summary": "A Hacker News post showing Claude refusing a family-history prompt that mentioned commercial DNA tests drew more than 100 points. An Anthropic employee replied that genealogy is not banned and the refusal looks like a false positive, AI Weekly reported, and suggested retrying on Opus 5 and filing feedback. Separate bug reports on the Claude Code repository describe the same biology safeguard flagging genealogy work; in one, it flagged the prompt 'Show roadmap for today?' in a project the user says holds no genetic data.",
+      "why_it_matters": "Opus 5.6 shipped on December 21 with deliberately strict biology filters. In long agent sessions a wrong flag can cut off output and push work onto an older model, a real cost for paying users.",
+      "key_numbers": [
+        "113 points, 88 comments on Hacker News",
+        "~15 hours and 67 commits before the first flag in one bug report"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Anthropic"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2026-12-30T22:58:00Z",
+      "sources": [
+        {
+          "url": "https://aiweekly.co/alerts/anthropic-staffer-calls-claude-56-dna-block-a-false-positive",
+          "outlet": "AI Weekly",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Staffer Calls Claude 5.6 DNA Block a False Positive"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/issues/120265",
+          "outlet": "GitHub issue (claude-code)",
+          "lang": "en",
+          "tier": "social",
+          "title": "[Bug] Opus 5.6 [bio] false positive on genealogy session and \"roadmap\" prompt"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/issues/117677",
+          "outlet": "GitHub issue (claude-code)",
+          "lang": "en",
+          "tier": "social",
+          "title": "False positive: [bio] safeguard stops genealogy work on Opus 5.5 and Fable 5.2"
+        }
+      ],
+      "coverage": 4,
+      "impact": 0.35,
+      "novelty": 0.35,
+      "follow_up_of": null,
+      "confidence_note": "The staff reply is known only through a search extract of AI Weekly; the Hacker News comment was not opened, and it is one employee's comment, not a company statement. Issue 120265 was read through a page-summary tool, showed no Anthropic reply and has no confirmed cause; its date was not visible. The Hacker News post dates from 19:13 UTC on Dec 30.",
+      "score": {
+        "total": 37.9,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.35,
+          "credibility": 0.325,
+          "breadth": 0.487,
+          "momentum": 0.487
+        },
+        "coverage": 4,
+        "mentions": 2,
+        "baseline": 2.0,
+        "verified": false
+      },
+      "placement": "noted",
+      "rank": 24
+    },
+    {
+      "id": "langlands-lean-abc-part-independent-rebuild-license-overlap",
+      "title": "Langlands repository: one user rechecks its abc proof without errors, another alleges missing licence notices",
+      "summary": "A GitHub user reports rebuilding the abc-conjecture part of the anonymous Lean repository from source and passing all of it through Lean's own proof checker, with no failures and only the three standard axioms. They also wrote a plain statement of abc using only Lean's standard maths library and showed it follows from the repository's theorem. Separately, another user says 536 files share long passages with Luke Sernau's abc-lean, 423 of them identical, without the attribution its Apache 2.0 licence requires.",
+      "why_it_matters": "The recheck addresses a gap reported a day earlier: the repository's main checks skip its abc folder. The overlap claim, if right, would bear on where the anonymous code came from.",
+      "key_numbers": [
+        "2,536 modules rechecked, 0 failures",
+        "536 files with overlapping passages alleged",
+        "423 files byte-for-byte identical, per the complaint",
+        "247 open issues"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "constantterm"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/constantterm/gln/issues/282",
+          "outlet": "GitHub issue (n-stampfli)",
+          "lang": "en",
+          "tier": "social",
+          "title": "Independent rebuild and kernel recheck of the abc part (AbcConjecture.NumberFields.Effective.Main), with a plain statement of abc written from Mathlib only"
+        },
+        {
+          "url": "https://github.com/constantterm/gln/issues/262",
+          "outlet": "GitHub issue (pjscruggs)",
+          "lang": "en",
+          "tier": "social",
+          "title": "Apache 2.0 license compliance issue with Luke Sernau's abc-lean"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.4,
+      "follow_up_of": "langlands-lean-repo-213-issues-abc-zilber-pink-not-covered",
+      "confidence_note": "Both findings come from individual GitHub users of unknown credentials, and we checked neither. The recheck used only Lean's own kernel and an AI assistant's help, did not recheck the maths library, and covers abc only, not the Langlands claims. Its author notes MIT's Andrew Sutherland had already checked an abc theorem from a different, earlier release, so this is not the first machine-checked abc proof. No reply from the repository owner was seen. Pages read through a page-summary tool; both issues are dated Dec 31 but the hour is estimated.",
+      "score": {
+        "total": 30.4,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.4,
+          "credibility": 0.1,
+          "breadth": 0.154,
+          "momentum": 0.583
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.143,
+        "verified": false
+      },
+      "placement": "noted",
+      "rank": 25
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-05",
+      "title": "Michigan court hearing on the frozen tax break for Oracle's Saline Township data centre",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "OpenAI, Anthropic, Google, Meta and SpaceX due to answer four states' frontier-AI lawsuit (D.R.I.)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://www.recordinglaw.com/news/four-states-sue-ai-companies-safety-injunction/"
+    },
+    {
+      "date": "2027-01-31",
+      "title": "White House AI accord: internal-control standards and first board-committee reviews due",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://finance.biggo.com/news/2bfe299c-a54b-47d0-a54d-518436be8096"
+    },
+    {
+      "date": "2027-02-04",
+      "title": "EuroHPC deadline for bids on up to four medium-sized EU AI gigafactories",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://telecompaper.com/news/eu-attracts-5-bids-to-set-up-ai-gigafactories--1593189"
+    },
+    {
+      "date": "2027-01-29",
+      "title": "Public comments close on China's draft Artificial Intelligence Law (81 articles)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://chinaiplawupdate.com/2026/12/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions/"
+    },
+    {
+      "date": "2027-03-05",
+      "title": "China's National People's Congress opens its annual session in Beijing",
+      "kind": "policy",
+      "confidence": "confirmed",
+      "url": "https://www.news.cn/politics/leaders/20261231/4a7712a286ec4998ba18a6ace8b723f3/c.html"
+    },
+    {
+      "date": "2027-12",
+      "title": "China's AI law expected to pass by the end of 2027 after another comment round (NPC Observer)",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://agihunt.info/en/p/1a2cd5f09175af59df4245bd403"
+    }
+  ],
+  "notes": "The latest harvest ended at 01:15 UTC on Dec 31, so most of the window was covered by web search. Almost only GitHub pages could be opened from the research sandbox, so other facts were checked in search summaries only; items say so. Checked and not found by the end of the window: an official notice that the US chip-export act has been enacted, a specific Chinese countermeasure to it, a reply from Nvidia's board to Senate Banking, the Commerce rule on Chinese firms' use of US data centres, or a Dec 31 model launch from a major Western lab. Left out because they first appeared before the window: Huawei's New Year message forecasting record 2026 revenue above 1 trillion yuan (Dec 30), MiniMax's account of AI attackers breaching its defences (Dec 28-29), a viral user claim that Claude Opus 5.6 quietly removed features from a project (Dec 29, unverified), and Mustafa Suleyman's 2027 predictions (Dec 29).",
+  "learn": [
+    {
+      "id": "measure-file-overlap-with-shingles",
+      "gap": "public-output",
+      "title": "Measure how much of one file appears in another, so readers can rerun your claim",
+      "item_ids": [
+        "langlands-lean-abc-part-independent-rebuild-license-overlap"
+      ],
+      "why_today": "A GitHub user alleges that 536 files in the anonymous Langlands repository share long passages with another project, a claim that others can only judge if the measure is stated.",
+      "explanation": "Split each file into overlapping runs of k tokens (shingles), hash them, and compare the two sets. Jaccard similarity divides the shared shingles by all shingles, so it falls when a copied passage sits in a much larger file. Containment divides by the smaller source file alone, so it still reads 1 in that case; report it when the question is copying. If each token is changed independently with probability q, a shingle survives with probability (1-q)^k, so a larger k makes the test stricter. The method breaks on shared boilerplate, such as import lines or licence text, and on systematic renaming. A useful write-up therefore states k, the tokeniser, the commit hashes and the score of an unrelated pair as a baseline. The files in the code are synthetic.",
+      "math": "J=\\frac{|A\\cap B|}{|A\\cup B|},\\quad C=\\frac{|A\\cap B|}{|A|},\\quad \\mathbb{E}[C]\\approx(1-q)^k",
+      "python": "import hashlib, random\nrandom.seed(0)\n\ndef shingles(text, k=5):\n    \"\"\"Hashes of every run of k consecutive tokens.\"\"\"\n    t = text.split()\n    return {hashlib.sha1(\" \".join(t[i:i+k]).encode()).hexdigest()\n            for i in range(len(t) - k + 1)}\n\ndef compare(a, b):\n    A, B = shingles(a), shingles(b)\n    both = len(A & B)\n    return both / len(A | B), both / len(A)      # Jaccard, share of A found in B\n\nvocab = [f\"w{i}\" for i in range(300)]\ntext = lambda n: \" \".join(random.choices(vocab, k=n))\noriginal = text(400)\ncopy_in_big = text(1500) + \" \" + original + \" \" + text(1500)\nwords = original.split()\nrenamed = \" \".join(random.choice(vocab) if random.random() < 0.10 else w for w in words)\n\ncases = {\"identical\": original, \"pasted into a big file\": copy_in_big,\n         \"10% of tokens changed\": renamed, \"unrelated\": text(400)}\nprint(f\"{'case':<24}{'Jaccard':>9}{'contained':>11}\")\nfor name, other in cases.items():\n    j, c = compare(original, other)\n    print(f\"{name:<24}{j:>9.3f}{c:>11.3f}\")\nprint(\"expected containment at 10% changes, k=5:\", round(0.9**5, 3))",
+      "minutes": 15
+    },
+    {
+      "id": "rank-agents-on-62-tasks",
+      "gap": "llm-eval",
+      "title": "Check whether a 62-task benchmark can tell you which agent is best",
+      "item_ids": [
+        "paper-cryptoarena-coding-agents-silent-security-failures"
+      ],
+      "why_today": "CryptoArena ranks nine coding agents on 62 tasks, with full-pass rates from 30.6% to 72.6%.",
+      "explanation": "A pass rate on n tasks has a standard error of about sqrt(p(1-p)/n), which is close to 6 points at n = 62. The Wilson interval handles this better than the plain normal interval when n is small or p is near 0 or 1. The best and worst agents here are far enough apart that their intervals do not meet. Neighbouring ranks are another matter: the simulation gives one agent a true lead over eight equal rivals and counts how often it comes first alone. The model treats agents as independent. Real agents face the same tasks, so a paired comparison of per-task results is sharper and should be used when those results are published. The simulated leads are illustrative, not estimates for real agents.",
+      "math": "\\frac{\\hat p+\\frac{z^2}{2n}\\pm z\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}+\\frac{z^2}{4n^2}}}{1+\\frac{z^2}{n}}",
+      "python": "from math import sqrt\nimport numpy as np\nrng = np.random.default_rng(0)\n\ndef wilson(k, n, z=1.96):\n    p, d = k / n, 1 + z*z/n\n    mid = (p + z*z/(2*n)) / d\n    half = z * sqrt(p*(1-p)/n + z*z/(4*n*n)) / d\n    return mid - half, mid + half\n\nn = 62\nfor name, k in ((\"best agent\", round(0.726*n)), (\"worst agent\", round(0.306*n))):\n    lo, hi = wilson(k, n)\n    print(f\"{name}: {k}/{n} = {k/n:.1%}, 95% interval {lo:.1%} to {hi:.1%}\")\n\ndef best_named_best(gap, base=0.70, rivals=8, sims=20000):\n    \"\"\"How often the truly best of 9 agents has the top score alone.\"\"\"\n    top = rng.binomial(n, base, sims)\n    rest = rng.binomial(n, base - gap, (sims, rivals)).max(axis=1)\n    return (top > rest).mean()\n\nfor gap in (0.02, 0.05, 0.10, 0.20):\n    print(f\"true lead {gap:.0%}: best agent ranks first alone {best_named_best(gap):.0%} of the time\")",
+      "minutes": 15
+    },
+    {
+      "id": "compound-returns-and-volatility-drag",
+      "gap": "domain-ai",
+      "title": "Recover a hidden period return, and see why volatility lowers the typical outcome",
+      "item_ids": [
+        "us-stocks-dec31-2026-year-end-nvidia-down-28pct-sox-up-32pct"
+      ],
+      "why_today": "Nvidia ended 2026 down 27.7% after a 41% fall in the fourth quarter, which fixes what it must have done in the first nine months.",
+      "explanation": "Simple returns multiply across time, so the missing period is (1 + year)/(1 + Q4) - 1, not the difference between the two. Log returns add, which is why models of price paths use them. The asymmetry also explains recovery: a loss of L needs a gain of L/(1 - L) to undo. Averaged over many small steps, the same effect lowers the expected log growth rate by about half the variance. The mean outcome does not change with volatility, but the median falls, because a few large winners hold up the mean. The approximation assumes independent returns with modest size; jumps and changing volatility break it. The volatility levels in the code are illustrative.",
+      "math": "\\prod_t(1+r_t)=e^{\\sum_t\\ln(1+r_t)},\\quad \\mathbb{E}[\\ln(1+r)]\\approx\\mu-\\tfrac{\\sigma^2}{2}",
+      "python": "import numpy as np\n\nyear, q4 = -0.277, -0.41\nfirst9 = (1 + year) / (1 + q4) - 1\nprint(f\"implied return, Q1-Q3: {first9:+.1%}\")\nprint(f\"naive subtraction:     {year - q4:+.1%}   (wrong: returns multiply)\")\nprint(f\"log returns: {np.log1p(first9):+.3f} + {np.log1p(q4):+.3f} = {np.log1p(year):+.3f}\")\nprint(f\"gain needed to undo Q4: {1/(1+q4) - 1:+.1%}\")\n\n# Illustrative: same average daily return, different volatility\nrng = np.random.default_rng(0)\nmu, days, paths = 0.0004, 252, 20000\nfor vol in (0.01, 0.03, 0.05):\n    r = rng.normal(mu, vol, (paths, days))\n    end = np.prod(1 + r, axis=1) - 1\n    approx = np.exp(days * (mu - vol**2 / 2)) - 1\n    print(f\"daily vol {vol:.0%}: mean {end.mean():+.1%}  \"\n          f\"median {np.median(end):+.1%}  predicted median {approx:+.1%}\")",
+      "minutes": 15
+    }
+  ]
+}
