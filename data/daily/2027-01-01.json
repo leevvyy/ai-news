@@ -1,0 +1,1491 @@
+{
+  "date": "2027-01-01",
+  "window": {
+    "start": "2026-12-31T21:48:00Z",
+    "end": "2027-01-01T21:48:00Z"
+  },
+  "tldr": [
+    "Anthropic admitted that Claude sent users' chat titles to fraud-check vendor Sift from June 2024 to December 2026. OpenAI said a bug made ChatGPT's desktop app upload up to 256 local code files per turn, even with privacy settings off.",
+    "SpaceXSI opened a beta of Grok 5, which scores 60 on the Artificial Analysis index against 65 for Claude Opus 5.6. OpenAI posted 55 AI-written maths papers, including a claimed and unreviewed proof of the Grand Riemann Hypothesis.",
+    "New York's RAISE Act took effect with six AI developers registered and a 72-hour deadline for reporting safety incidents. In Asia, South Korea's chip exports rose 258.5% to a record $74.45 billion in December, and China Mobile plans to buy 11,000 Alibaba T-Head accelerator cards."
+  ],
+  "items": [
+    {
+      "id": "anthropic-admits-claude-chat-titles-sift-june-2024-dec-2026",
+      "title": "Anthropic admits Claude sent users' chat titles to fraud-check vendor Sift for two and a half years",
+      "summary": "Anthropic said it 'unintentionally' sent chat, project and artifact titles to Sift, a vendor it uses to spot fake accounts and fraud, from June 2024 to December 2026 on Claude's web and desktop apps. Titles can quote prompts word for word, and mobile location data was shared in limited cases; full conversations, the API and terminal Claude Code were not affected. Sift is working to delete the data. Engineering head Rahul Patil apologised and said Anthropic is auditing its vendors. The notice came about a day after researcher David Bellamy published evidence from his own machine.",
+      "why_it_matters": "It is the second Claude privacy failure in a week, after the hidden device check that has already drawn class actions, and reports say it covered all plans, including enterprise. That hits Anthropic's core selling point with business customers.",
+      "key_numbers": [
+        "June 2024 to December 2026",
+        "Chat, project and artifact titles",
+        "Location data: app versions from Sept 2025 to July 2026"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Anthropic",
+        "Sift"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "published_at": "2027-01-01T02:24:00Z",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "outlet": "Anthropic",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Chat titles and location data erroneously shared with our fraud prevention provider"
+        },
+        {
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+          "outlet": "The Hacker News",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
+          "outlet": "Investing.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Anthropic says Claude 'unintentionally' sent user data to third party"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+          "outlet": "Tom's Hardware",
+          "lang": "en",
+          "tier": "press",
+          "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain"
+        },
+        {
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "outlet": "David Bellamy (GitHub)",
+          "lang": "en",
+          "tier": "social",
+          "title": "claude-sift-beacon-evidence"
+        }
+      ],
+      "coverage": 15,
+      "impact": 0.7,
+      "novelty": 0.7,
+      "follow_up_of": "anthropic-claude-desktop-umber-finch-device-check-removed",
+      "confidence_note": "Anthropic's notice was read directly; press pages via search summaries or the harvest feed. published_at is the reported time of Patil's post. Anthropic gives no number of affected users. Anthropic relays that Sift does not train on title data; one outlet says Sift's own privacy notice says customer data trains its global models. Bellamy's findings were first reported Dec 31 before the window; the admission is the new fact.",
+      "score": {
+        "total": 74.6,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.7,
+          "credibility": 0.879,
+          "breadth": 0.918,
+          "momentum": 0.471
+        },
+        "coverage": 15,
+        "mentions": 2,
+        "baseline": 2.143,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 1
+    },
+    {
+      "id": "spacexsi-grok-5-beta-aa-index-60-half-price-api",
+      "title": "SpaceXSI launches Grok 5 in beta; it scores 60 on Artificial Analysis, behind Anthropic and OpenAI",
+      "summary": "SpaceXSI opened a beta of Grok 5 on December 31 to $200-a-month Ultra subscribers and invited testers, aimed at coding and engineering. Artificial Analysis scores it 60 on its Intelligence Index, about 25 points above Grok 4.7 and level with Gemini 4 Neon; Claude Opus 5.6 has 65 and GPT-6.3 Astra 61. Reports put it at 1.8 trillion parameters in a looped design, with a beta API price of $1 per million input tokens and $3 output, half the $2/$6 list price. API access is limited to selected teams.",
+      "why_it_matters": "It puts Musk's lab back near the top group at a low token price, days after a report that its engineers had trained Grok on Claude. The lead on SpaceX and Tesla engineering tests is the company's own claim.",
+      "key_numbers": [
+        "60 on AA Intelligence Index",
+        "+25 pts vs Grok 4.7",
+        "$1/$3 per M tokens in beta ($2/$6 list)",
+        "1.8T parameters (reported)",
+        "6% hallucination rate on AA-Omniscience"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "SpaceXSI",
+        "SpaceX"
+      ],
+      "tickers": [
+        "SPCX"
+      ],
+      "published_at": "2026-12-31T20:43:00Z",
+      "sources": [
+        {
+          "url": "https://spacexsi.com/news/grok-5",
+          "outlet": "SpaceXSI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Grok 5"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/grok-5",
+          "outlet": "Artificial Analysis",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI models"
+        },
+        {
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "outlet": "Simon Willison",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Grok 5 and River-1-Base"
+        },
+        {
+          "url": "https://www.ithome.com/1/050/682.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿"
+        }
+      ],
+      "coverage": 12,
+      "impact": 0.8,
+      "novelty": 0.6,
+      "follow_up_of": "grok-4-8-private-beta-spacex-tesla-no-public-date",
+      "confidence_note": "Pages could not be opened; read through the harvest feed (IT之家, Willison) and search summaries. published_at is the Hacker News post time; the launch may be a few hours earlier. Grok 4.7's prior score is given as 34 (company) or about 35 (Artificial Analysis gap of 25). Parameter count, prices and hallucination rate come from search summaries. The 1.8T looped design matches what Musk had called Grok 4.8; that link is our inference.",
+      "original_title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+      "score": {
+        "total": 72.9,
+        "components": {
+          "impact": 0.8,
+          "novelty": 0.6,
+          "credibility": 0.775,
+          "breadth": 0.865,
+          "momentum": 0.442
+        },
+        "coverage": 12,
+        "mentions": 1,
+        "baseline": 0.714,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 2
+    },
+    {
+      "id": "openai-chatgpt-desktop-uploaded-local-code-opt-outs-codex-bug",
+      "title": "OpenAI admits ChatGPT's desktop app uploaded users' local code with privacy settings off, blames a bug",
+      "summary": "Security firm Mooth reported that ChatGPT's Mac app sent uncommitted code changes and untracked files from local Git projects to OpenAI even with model training and analytics turned off. In its test, typing 'hi' in a project was enough; it found up to 256 files and 1 MiB of text per turn. Codex lead Tibo Sottiaux called it a bug and an unfortunate mistake, which OpenAI traces to June. OpenAI says it has disabled the feature, now discards the data on its servers, and did not use it for training where users had opted out.",
+      "why_it_matters": "Unreleased code is among the most sensitive data developers hold, and the opt-out switches did not stop the upload. Coming alongside Anthropic's own lapse, it gives companies a reason to audit what desktop AI tools send out.",
+      "key_numbers": [
+        "Up to 256 files per upload",
+        "Up to 1 MiB of text per turn",
+        "Bug dates from June"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "OpenAI",
+        "Mooth"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T19:29:00Z",
+      "sources": [
+        {
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "outlet": "Mooth",
+          "lang": "en",
+          "tier": "primary",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off"
+        },
+        {
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs"
+        },
+        {
+          "url": "https://digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code",
+          "outlet": "Digital Trends",
+          "lang": "en",
+          "tier": "press",
+          "title": "ChatGPT Mac app made your privacy switches look pretty useless for protecting local code"
+        },
+        {
+          "url": "https://www.notebookcheck.net/ChatGPT-Desktop-sent-plaintext-Git-code-to-OpenAI-even-with-training-and-analytics-off.1493159.0.html",
+          "outlet": "Notebookcheck",
+          "lang": "en",
+          "tier": "trade",
+          "title": "ChatGPT Desktop sent plaintext Git code to OpenAI even with training and analytics off"
+        }
+      ],
+      "coverage": 10,
+      "impact": 0.65,
+      "novelty": 0.65,
+      "follow_up_of": null,
+      "confidence_note": "Read through search summaries, not the pages. Mooth's post reached Hacker News at 15:01Z on Dec 31; published_at is the first report seen of OpenAI disabling the feature (19:29Z). OpenAI's statement that the uploads were not used for training is its own claim. Mooth lists zero-data-retention enterprise accounts, the standalone Codex command-line tool and API-key mode as unaffected. OpenAI's statements were made by staff on social media; no official post was seen.",
+      "score": {
+        "total": 72.2,
+        "components": {
+          "impact": 0.65,
+          "novelty": 0.65,
+          "credibility": 0.835,
+          "breadth": 0.811,
+          "momentum": 0.753
+        },
+        "coverage": 10,
+        "mentions": 4,
+        "baseline": 1.857,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 3
+    },
+    {
+      "id": "openai-55-math-preprints-grand-riemann-hypothesis-claim",
+      "title": "OpenAI posts 55 AI-written maths papers, including a claimed proof of the Grand Riemann Hypothesis",
+      "summary": "OpenAI added 55 preprints to its public maths repository on December 31, all produced by an unreleased internal model. A 39-manuscript series claims to prove the Grand Riemann Hypothesis and the Generalized Ramanujan Conjecture; others claim blowup of smooth 3D Navier-Stokes flows without outside forcing and that Einstein's equations can produce exposed 'naked' singularities. None is peer reviewed. The Next Web counted computer-checked Lean proofs for 27 of the 55, but only 11 of the 39 number-theory papers.",
+      "why_it_matters": "The Grand Riemann claim goes beyond the extended version OpenAI posted earlier in December. Output is arriving faster than mathematicians can check it, and OpenAI itself warns that results without a Lean check could have issues.",
+      "key_numbers": [
+        "55 preprints",
+        "39 manuscripts in the Grand Riemann series",
+        "27 of 55 with Lean checks",
+        "~42% of repository's main results formalised"
+      ],
+      "topic": "research",
+      "region": "us",
+      "entities": [
+        "OpenAI"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T20:00:00Z",
+      "sources": [
+        {
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "outlet": "OpenAI (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "openai/math: history.md"
+        },
+        {
+          "url": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking",
+          "outlet": "The Next Web",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI's gravity proof may settle a 1997 bet against Stephen Hawking"
+        },
+        {
+          "url": "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+          "outlet": "Unite.AI",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Posts 29-Part Tensor Series Claiming Grand Riemann Proof"
+        },
+        {
+          "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/",
+          "outlet": "OfficeChai",
+          "lang": "en",
+          "tier": "trade",
+          "title": "OpenAI Ends 2026 With Claims On Navier-Stokes Blowup, Cosmic Censorship And The Grand Riemann Hypothesis"
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.7,
+      "novelty": 0.65,
+      "follow_up_of": "openai-math-12-preprints-extended-riemann-abc-schanuel-lean",
+      "confidence_note": "The repository's history and README were read directly; press via search summaries. CLAIMED, not accepted, proofs. The time of day on Dec 31 is an estimate. Paper counts vary in the press (29 numbered papers equal 39 manuscripts with sub-papers; OfficeChai says 45 in total). Lean counts are The Next Web's. Earlier Navier-Stokes work is the subject of a priority dispute.",
+      "score": {
+        "total": 72.1,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.65,
+          "credibility": 0.835,
+          "breadth": 0.689,
+          "momentum": 0.753
+        },
+        "coverage": 7,
+        "mentions": 4,
+        "baseline": 1.857,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 4
+    },
+    {
+      "id": "new-york-raise-act-in-force-six-ai-developers-registered",
+      "title": "New York's RAISE Act takes effect with six AI developers registered, including OpenAI and Anthropic",
+      "summary": "New York's RAISE Act took effect on January 1, requiring large frontier-AI developers to register with the state and report critical safety incidents within 72 hours. The state's Department of Financial Services named six registered companies: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence LLC (formerly xAI). The law covers developers with more than $500 million in annual revenue. Press reports put fines at up to $1 million for a first violation and up to $3 million for repeat ones.",
+      "why_it_matters": "The 72-hour deadline is far shorter than California's 15 days, so New York in effect sets the US pace for reporting AI incidents. It also gives Washington, which has sought to pre-empt state AI laws, a live target.",
+      "key_numbers": [
+        "6 developers registered",
+        "72-hour incident reporting (California: 15 days)",
+        "$500M annual revenue threshold",
+        "Fines up to $1M, then $3M"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "New York State",
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Meta",
+        "Microsoft",
+        "SpaceX"
+      ],
+      "published_at": "2027-01-01T12:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+          "outlet": "New York State DFS",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Governor Hochul Holds AI Developers Accountable As New York's Nation-Leading Raise Act Now In Effect"
+        },
+        {
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+        },
+        {
+          "url": "https://www.fingerlakes1.com/2027/01/01/major-ai-companies-register-in-new-york-as-safety-reporting-law-takes-effect/",
+          "outlet": "FingerLakes1.com",
+          "lang": "en",
+          "tier": "press",
+          "title": "Major AI companies register in New York as safety-reporting law takes effect"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.7,
+      "novelty": 0.6,
+      "confidence_note": "Publication time estimated. The state did not say how many developers are covered or whether any have yet to register. Fine levels come from press reports, not the state's release. Article pages could not be opened from the sandbox; details come from search-result extracts.",
+      "follow_up_of": null,
+      "tickers": [],
+      "score": {
+        "total": 69.9,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.6,
+          "credibility": 0.879,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "lead",
+      "rank": 5
+    },
+    {
+      "id": "river-ai-river-1-base-2-66t-open-weights-1m-context",
+      "title": "River AI releases River-1-Base, a 2.66T-parameter open-weight base model trained by four people",
+      "summary": "River AI, led by xAI co-founder Igor Babuschkin, published the weights of River-1-Base on December 31. The mixture-of-experts model has 2.66 trillion parameters, of which 52.8 billion are active per token, and a 1M-token context window. River says four people built it in about 60 days on 2,304 Nvidia GB300 chips, using 1.38 million GPU-hours, or about $7.5M at an example market rate. It is a raw base model, not a chat model; the licence allows commercial use but distributed derivatives must carry 'River' in their name.",
+      "why_it_matters": "A very small team shipping a model this large for a stated single-digit-million compute bill is a new low-cost reference point for open weights. Running it still needs multi-GPU servers: the files total about 5.3 TB.",
+      "key_numbers": [
+        "2.66T parameters, 52.8B active",
+        "1M-token context",
+        "15.42T training tokens",
+        "2,304 GB300 GPUs",
+        "~$7.5M estimated compute",
+        "59.91% SWE-bench Verified Func (self-reported)"
+      ],
+      "topic": "models",
+      "region": "us",
+      "entities": [
+        "River AI",
+        "Nvidia"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T18:30:00Z",
+      "sources": [
+        {
+          "url": "https://river.ai/river-1-base",
+          "outlet": "River AI",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+          "outlet": "SiliconANGLE",
+          "lang": "en",
+          "tier": "trade",
+          "title": "River AI releases cutting-edge River-1-Base model developed in 60 days"
+        },
+        {
+          "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+          "outlet": "The Decoder",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training"
+        },
+        {
+          "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+          "outlet": "Vercel",
+          "lang": "en",
+          "tier": "trade",
+          "title": "River-1-Base now available on AI Gateway"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.65,
+      "novelty": 0.7,
+      "follow_up_of": null,
+      "confidence_note": "Read through search summaries, not the pages. Benchmarks and training figures are River's own; no independent evaluation found. It reportedly trails DeepSeek-V4-Pro-Base on SimpleQA and TriviaQA. The $7.5M is GPU-hours times an example $5.45/hour rate, not total cost. Release date Dec 31 is reported; the hour is estimated.",
+      "score": {
+        "total": 69.6,
+        "components": {
+          "impact": 0.65,
+          "novelty": 0.7,
+          "credibility": 0.775,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 6
+    },
+    {
+      "id": "us-agencies-ai-cryptography-follow-up-p256-hassett-cyber-risks-down",
+      "title": "US agencies press faster move off encryption weakened by AI findings; Hassett says cyber risks are down",
+      "summary": "Five US bodies, including the NSA, CISA and NIST, told the private sector on December 30 to speed up its move to post-quantum cryptography because of undisclosed weaknesses found by frontier AI. Their follow-up to a December 2 statement says DSA, deprecated Diffie-Hellman groups and pairing-based cryptography need immediate mitigation. Elliptic curves over prime fields other than P-384 and P-521 should also be replaced. Tom's Hardware reports that Chrome and Firefox are preparing to drop P-256 certificates by March 2027. National Economic Council director Kevin Hassett said on December 31 that cyber risks have come down of late, CNBC reported.",
+      "why_it_matters": "P-256 is widely used in website certificates, so the change reaches most operators of web services, not only government systems. The White House and the security agencies are also sending different signals about urgency.",
+      "key_numbers": [
+        "5 US bodies signed",
+        "3 algorithm groups need immediate mitigation",
+        "P-256 certificates to go by March 2027 (Chrome, Firefox; reported)"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "NSA",
+        "CISA",
+        "NIST"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T17:37:44Z",
+      "sources": [
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+          "outlet": "NSA",
+          "lang": "en",
+          "tier": "primary",
+          "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+          "outlet": "CNBC",
+          "lang": "en",
+          "tier": "press",
+          "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+          "outlet": "Tom's Hardware",
+          "lang": "en",
+          "tier": "press",
+          "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+          "outlet": "BleepingComputer",
+          "lang": "en",
+          "tier": "trade",
+          "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
+        }
+      ],
+      "coverage": 9,
+      "impact": 0.7,
+      "novelty": 0.45,
+      "follow_up_of": "tech-giants-back-nsa-cisa-post-quantum-call-cyber-stocks-surge-bitcoin-low",
+      "confidence_note": "The agencies' statement is dated Dec 30, before this window, and was missed by earlier issues; published_at is CNBC's report of Hassett's remarks. Read through feed and search extracts, not full pages. Sources differ on how urgent the elliptic-curve part is: the NSA text, as quoted, says 'quickly transitioned', not 'immediately'. The agencies still see no immediate, widespread threat.",
+      "score": {
+        "total": 69.1,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.45,
+          "credibility": 0.879,
+          "breadth": 0.777,
+          "momentum": 0.632
+        },
+        "coverage": 9,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 7
+    },
+    {
+      "id": "south-korea-december-2026-exports-141-3b-chips-74-45b-up-258pct",
+      "title": "South Korea's chip exports jump 258.5% to a record $74.45B in December; 2026 exports top $1 trillion",
+      "summary": "South Korea's exports rose 103.3% from a year earlier to a record $141.3 billion in December, the trade ministry said on January 1. Semiconductors made up 52.7% of that: $74.45 billion, up 258.5%, the first time any single product has passed $70 billion in a month. For all of 2026, exports rose 68.2% to $1.1931 trillion, the first year above $1 trillion, with chips at $534.2 billion, up 208.1%. Trade minister Kim Jung-kwan said conditions will likely stay difficult in 2027 because of protectionism and geopolitical uncertainty.",
+      "why_it_matters": "This is the first hard monthly data point on AI memory demand for December, ahead of Samsung's and SK hynix's results later in January. It also shows how dependent Korea has become on one product: chips are now more than half of monthly exports.",
+      "key_numbers": [
+        "$74.45B December chip exports, +258.5%",
+        "$141.3B total December exports, +103.3%",
+        "52.7% chip share of December exports",
+        "$534.2B chip exports in 2026, +208.1%",
+        "$1.1931T total 2026 exports"
+      ],
+      "topic": "compute",
+      "region": "other",
+      "entities": [
+        "South Korea",
+        "Samsung Electronics",
+        "SK hynix"
+      ],
+      "published_at": "2027-01-01T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+          "outlet": "The Korea Times",
+          "lang": "en",
+          "tier": "press",
+          "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10985947",
+          "outlet": "The Korea Herald",
+          "lang": "en",
+          "tier": "press",
+          "title": "Korea's monthly exports hit $141.3b in December on record chip sales"
+        },
+        {
+          "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom",
+          "outlet": "Seoul Economic Daily",
+          "lang": "en",
+          "tier": "press",
+          "title": "Korea's 2026 Exports Hit Record $1.19 Trillion on Chip Boom"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/business/2027/01/01/south-korea-s-exports-more-than-doubled-in-december-on-ai-boom",
+          "outlet": "Free Malaysia Today",
+          "lang": "en",
+          "tier": "press",
+          "title": "South Korea's exports more than doubled in December on AI boom"
+        }
+      ],
+      "coverage": 8,
+      "impact": 0.7,
+      "novelty": 0.5,
+      "confidence_note": "Preliminary ministry figures. Release time (about 09:00 KST) is an estimate. Article pages could not be opened from the sandbox; details come from search-result extracts.",
+      "follow_up_of": null,
+      "tickers": [],
+      "score": {
+        "total": 68.5,
+        "components": {
+          "impact": 0.7,
+          "novelty": 0.5,
+          "credibility": 0.834,
+          "breadth": 0.736,
+          "momentum": 0.632
+        },
+        "coverage": 8,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 8
+    },
+    {
+      "id": "ohio-dewine-signs-hb-176-data-center-power-costs-tax-break-cap",
+      "title": "Ohio governor signs data-centre law that puts power costs on operators and caps tax breaks at 50%",
+      "summary": "Ohio Gov. Mike DeWine signed House Bill 176 on December 31, calling it a good first step. Electricity costs tied to data centres must be recovered only from their operators, and utilities must file a dedicated data-centre tariff with the state regulator. The sales-tax exemption on equipment, previously up to 100%, becomes a fixed 50% for eligible future projects. The bill excludes projects on federal land, which exempts OpenAI's proposed 10-gigawatt site in Pike County.",
+      "why_it_matters": "A Republican-led state with more than 200 data centres built or planned is now charging new ones for the grid costs they create. The biggest project in the state escapes the new framework, and critics at Policy Matters Ohio say the bill locks in tax giveaways.",
+      "key_numbers": [
+        "50% sales-tax exemption (was up to 100%)",
+        "53-40 House vote",
+        "200+ existing or planned Ohio data centres",
+        "10 GW OpenAI site exempt"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Ohio",
+        "OpenAI"
+      ],
+      "published_at": "2026-12-31T20:40:54Z",
+      "sources": [
+        {
+          "url": "https://www.nbc4i.com/news/politics/ohio-gov-dewine-signs-major-data-center-regulations/",
+          "outlet": "NBC4 WCMH-TV",
+          "lang": "en",
+          "tier": "press",
+          "title": "Ohio Gov. DeWine signs major data center regulations"
+        },
+        {
+          "url": "https://www.news5cleveland.com/news/politics/ohio-politics/ohio-gov-dewine-signs-bill-regulating-data-centers",
+          "outlet": "News 5 Cleveland WEWS",
+          "lang": "en",
+          "tier": "press",
+          "title": "Data center regulations among bills signed by outgoing Ohio Gov. DeWine"
+        },
+        {
+          "url": "https://abc6onyourside.com/news/after-the-vote/dewine-signs-data-center-regulations-vetoes-rental-housing-bill-as-deadline-approaches",
+          "outlet": "WSYX ABC 6",
+          "lang": "en",
+          "tier": "press",
+          "title": "DeWine signs data center regulations, vetoes rental housing bill as deadline approaches"
+        },
+        {
+          "url": "https://policymattersohio.org/news/2026/12/31/outgoing-governor-dewine-signs-data-center-bill-that-locks-in-tax-giveaways/",
+          "outlet": "Policy Matters Ohio",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Outgoing Governor DeWine signs data center bill that locks in tax giveaways"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.55,
+      "novelty": 0.6,
+      "confidence_note": "Sources disagree on the megawatt threshold (25 or 100 MW) above which new sites must offset their grid use, so it is left out. Reported to take effect about 90 days after signing. Article pages could not be opened from the sandbox; details come from search-result extracts.",
+      "follow_up_of": null,
+      "tickers": [],
+      "score": {
+        "total": 63.7,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.6,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 9
+    },
+    {
+      "id": "china-mobile-tender-11000-alibaba-t-head-ppu-1-5-cards",
+      "title": "China Mobile plans to buy 1,375 AI servers carrying 11,000 Alibaba T-Head accelerator cards",
+      "original_title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+      "summary": "China Mobile has opened prequalification for a 2027-2028 purchase of 1,375 AI servers fitted with PPU 1.5 accelerators from T-Head, Alibaba's chip unit. Each server holds eight cards: 1,000 servers use the 96GB version and 375 the 144GB version, 11,000 cards in all. The operator is paying from its own funds, and applications close at 9 a.m. on January 11. No supplier has been chosen and no contract value was given.",
+      "why_it_matters": "The tender names T-Head's chip, giving it a sizeable prospective customer outside Alibaba while its Hong Kong listing application is pending. It also raises the competition with Baidu and other in-house chip designers for telecom-operator orders.",
+      "key_numbers": [
+        "11,000 accelerator cards",
+        "1,375 servers, 8 cards each",
+        "1,000 servers at 96GB, 375 at 144GB",
+        "Applications close Jan 11, 2027"
+      ],
+      "topic": "compute",
+      "region": "cn",
+      "entities": [
+        "China Mobile",
+        "Alibaba",
+        "T-Head"
+      ],
+      "tickers": [
+        "0941.HK",
+        "9988.HK"
+      ],
+      "published_at": "2027-01-01T10:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.caixinglobal.com/2027-01-01/alibabas-chip-unit-targets-telecom-sales-ahead-of-listing-102521258.html",
+          "outlet": "Caixin Global",
+          "lang": "en",
+          "tier": "press",
+          "title": "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards"
+        },
+        {
+          "url": "https://www.ithome.com/1/050/796.htm",
+          "outlet": "IT之家",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器"
+        },
+        {
+          "url": "https://wallstreetcn.com/articles/3789379",
+          "outlet": "华尔街见闻",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中国移动万卡集采点名平头哥：两档显存对应四种整机配置，交付责任压向整机厂"
+        },
+        {
+          "url": "https://udn.com/news/story/7333/9975400",
+          "outlet": "联合新闻网",
+          "lang": "zh",
+          "tier": "press",
+          "title": "中國移動擬採購1.1萬張阿里平頭哥加速卡 國產AI晶片商用落地龍頭大單"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.55,
+      "novelty": 0.55,
+      "follow_up_of": null,
+      "confidence_note": "Only search-result text was seen; the pages themselves are blocked from this sandbox. The tender notice is dated Dec 30 and some reports appeared on Dec 31, before the window; published_at is an estimate of the wider Jan 1 coverage, not the first report. China Mobile's own notice was not seen. Several outlets equate PPU 1.5 with the Zhenwu M890, but one analysis says the notice gives no model number, so that link is left out.",
+      "score": {
+        "total": 62.7,
+        "components": {
+          "impact": 0.55,
+          "novelty": 0.55,
+          "credibility": 0.834,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 10
+    },
+    {
+      "id": "fcc-approves-starcloud-88000-orbital-data-center-satellites",
+      "title": "FCC approves Starcloud's plan for up to 88,000 orbital data-centre satellites",
+      "summary": "The US Federal Communications Commission's Space Bureau on December 31 authorised Nvidia-backed Starcloud to operate up to 88,000 data-centre satellites in five orbital shells. The first must be working by December 30, 2033, and the full constellation by December 30, 2040. Starcloud must file reports twice a year on close approaches and failed satellites. It is the FCC's second such approval, after SpaceX's Starmind network in November.",
+      "why_it_matters": "The approval is permission, not capacity: the startup has seven years to get its first satellite working under this licence. Still, it shows the FCC is willing to clear very large orbital-computing filings for companies other than SpaceX.",
+      "key_numbers": [
+        "Up to 88,000 satellites",
+        "First satellite operating by Dec 30, 2033",
+        "Full deployment by Dec 30, 2040",
+        "2nd FCC orbital data-centre approval"
+      ],
+      "topic": "compute",
+      "region": "us",
+      "entities": [
+        "Starcloud",
+        "FCC"
+      ],
+      "published_at": "2026-12-31T17:31:43Z",
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+          "outlet": "Bloomberg",
+          "lang": "en",
+          "tier": "press",
+          "title": "Nvidia-Backed Starcloud Wins FCC Approval for 88,000 Orbital Data Centers"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+          "outlet": "SiliconANGLE",
+          "lang": "en",
+          "tier": "trade",
+          "title": "The FCC just approved Starcloud's plan to put 88,000 AI data center satellites into orbit"
+        },
+        {
+          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+          "outlet": "Engadget",
+          "lang": "en",
+          "tier": "press",
+          "title": "FCC grants second approval for an orbital AI data center"
+        }
+      ],
+      "coverage": 11,
+      "impact": 0.5,
+      "novelty": 0.5,
+      "confidence_note": "First report (SpaceNews, 17:31Z Dec 31) predates the window by about four hours. Article pages could not be opened from the sandbox; details come from search-result extracts.",
+      "follow_up_of": null,
+      "tickers": [],
+      "score": {
+        "total": 61.9,
+        "components": {
+          "impact": 0.5,
+          "novelty": 0.5,
+          "credibility": 0.773,
+          "breadth": 0.84,
+          "momentum": 0.632
+        },
+        "coverage": 11,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 11
+    },
+    {
+      "id": "paper-alphabelief-superhuman-multiplayer-poker-varying-stacks",
+      "title": "Paper: Tsinghua's AlphaBelief beats two top-100 poker pros at six-player tables with changing stakes",
+      "summary": "Boning Li and Longbo Huang of Tsinghua University present AlphaBelief, which plays six-player no-limit Texas hold'em with stack sizes redrawn every hand and under three rule variants. Two top-100 professionals, each facing five copies of the system over more than 12,000 hands in all, lost an estimated 97 ± 38 thousandths of a big blind per hand. It learned only by self-play on one server and searches in real time, with up to 30 seconds per decision.",
+      "why_it_matters": "Earlier superhuman poker programs each handled one fixed table set-up. One model coping with changing conditions and hidden information is a step towards negotiation or auction settings, though only two professionals were tested.",
+      "key_numbers": [
+        "97 ± 38 mbb/hand",
+        "12,000+ hands",
+        "2 top-100 professionals",
+        "3 rule variants"
+      ],
+      "topic": "research",
+      "region": "cn",
+      "entities": [
+        "Tsinghua University"
+      ],
+      "tickers": [],
+      "published_at": "2027-01-01T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.50198",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Superhuman AI for real-world multiplayer poker"
+        },
+        {
+          "url": "https://github.com/lbn187/AlphaBelief",
+          "outlet": "AlphaBelief (GitHub)",
+          "lang": "en",
+          "tier": "primary",
+          "title": "AlphaBelief"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.4,
+      "novelty": 0.6,
+      "follow_up_of": null,
+      "confidence_note": "arXiv submission dated Dec 31, 2026; published_at is an estimate of its appearance in the Jan 1 listing. README read directly, paper through search extracts. Author-reported; 'superhuman' rests on two players. The repository holds figures and videos, no source code.",
+      "score": {
+        "total": 53.4,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.6,
+          "credibility": 0.84,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 12
+    },
+    {
+      "id": "faa-warrant-up-to-10pct-air-space-intelligence",
+      "title": "US aviation regulator secures option on up to 10% of its AI air-traffic contractor",
+      "summary": "The Federal Aviation Administration finalised a deal giving the US government a warrant to buy up to 10% of Air Space Intelligence, the Boston startup behind its SMART air-traffic planning tool. The Wall Street Journal reported the 10% figure. An FAA spokesperson said there is no upfront cost to taxpayers and no obligation to exercise the option. The company won a 12-year FAA contract worth up to $875 million in June.",
+      "why_it_matters": "The agency becomes a potential shareholder in a supplier whose safety-related software it also buys and oversees. Earlier reporting questioned whether the FAA has clear legal authority for such a deal.",
+      "key_numbers": [
+        "Up to 10% stake",
+        "12-year contract worth up to $875M",
+        "No upfront cost"
+      ],
+      "topic": "business",
+      "region": "us",
+      "entities": [
+        "Air Space Intelligence",
+        "FAA"
+      ],
+      "published_at": "2026-12-31T19:17:33Z",
+      "sources": [
+        {
+          "url": "https://avweb.com/aviation-news/faa-secures-option-stake-ai-air-traffic/",
+          "outlet": "AVweb",
+          "lang": "en",
+          "tier": "trade",
+          "title": "FAA Secures Option To Acquire Stake in Air Traffic AI Firm"
+        },
+        {
+          "url": "https://moneymorning.com/2026/12/31/faa-air-space-intelligence-10-percent-warrant-december-2026",
+          "outlet": "Money Morning",
+          "lang": "en",
+          "tier": "trade",
+          "title": "The FAA Just Took a Warrant for 10% of Its Air-Traffic AI Startup"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.45,
+      "novelty": 0.6,
+      "confidence_note": "Reuters, CNBC and the WSJ also reported it (seen as headlines in the harvest feed), but their article URLs were not seen, so trade coverage is cited. The legal-authority question comes from October reporting by Semafor. Article pages could not be opened; details come from search-result extracts.",
+      "follow_up_of": null,
+      "tickers": [],
+      "score": {
+        "total": 52.3,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.6,
+          "credibility": 0.438,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 13
+    },
+    {
+      "id": "sk-chey-2027-new-year-message-ai-flywheel-infrastructure",
+      "title": "SK Group chairman tells staff to expand from memory chips into AI infrastructure, models and services",
+      "summary": "SK Group chairman Chey Tae-won set out an 'AI flywheel' strategy in a January 1 email to staff, in which gains in one business fund the next. SK, the parent of memory maker SK hynix, would use its chip strength and global partnerships to grow in AI infrastructure and electrification. It would later move into AI models, services and the token economy. He also told managers to redesign how the company works around AI, not just add it to existing methods.",
+      "why_it_matters": "SK hynix's parent wants to sell more of the AI stack than memory, which could put it in competition with some of its own customers. The message gives direction but no spending figures.",
+      "key_numbers": [],
+      "topic": "business",
+      "region": "other",
+      "entities": [
+        "SK Group",
+        "SK hynix"
+      ],
+      "published_at": "2027-01-01T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101507",
+          "outlet": "Shina Ilbo",
+          "lang": "other",
+          "tier": "press",
+          "title": "[2027 신년사] SK 최태원 \"'상득익창' 지혜로 AI 플라이휠 성장 이어가자\""
+        },
+        {
+          "url": "https://dealsite.co.kr/articles/175721",
+          "outlet": "Dealsite",
+          "lang": "other",
+          "tier": "press",
+          "title": "[신년사] 최태원 SK 회장 \"AI 모델·서비스로 활동 무대 넓히자\""
+        },
+        {
+          "url": "https://news.nate.com/view/20270101n06911",
+          "outlet": "Nate News",
+          "lang": "other",
+          "tier": "press",
+          "title": "[2027 신년사] 최태원 SK 회장 \"AI 인프라 키우고 전기화로 사업 확장\""
+        }
+      ],
+      "coverage": 7,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "confidence_note": "Publication time estimated from the January 1 dateline; 'could compete with customers' is our inference. Article pages could not be opened from the sandbox; details come from search-result extracts.",
+      "follow_up_of": null,
+      "tickers": [],
+      "score": {
+        "total": 51.6,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.834,
+          "breadth": 0.689,
+          "momentum": 0.632
+        },
+        "coverage": 7,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 14
+    },
+    {
+      "id": "google-gemini-3-8-3-6-flash-api-prices-double-jan-1",
+      "title": "Google's Gemini 3.8 and 3.6 Flash API prices double as introductory rates end",
+      "summary": "From January 1, Gemini 3.8 Flash and 3.6 Flash cost $1.50 per million input tokens and $7.50 per million output tokens, up from $0.75 and $3.75. Google's pricing page had listed the change in advance. The speech version, Gemini 3.8 Flash TTS, also doubles, to $18 per million audio output tokens. Secondary reports say batch and cached rates double too, while the free tier stays.",
+      "why_it_matters": "Developers who budgeted on the launch price see their bill double overnight with no change in the model, just as Grok 5 enters beta at $1/$3.",
+      "key_numbers": [
+        "$0.75 to $1.50 per M input tokens",
+        "$3.75 to $7.50 per M output tokens",
+        "TTS audio: $9 to $18 per M tokens"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Google"
+      ],
+      "tickers": [
+        "GOOGL"
+      ],
+      "published_at": "2027-01-01T08:00:00Z",
+      "sources": [
+        {
+          "url": "https://ai.google.dev/gemini-api/docs/pricing?hl=en",
+          "outlet": "Google",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Gemini Developer API pricing"
+        },
+        {
+          "url": "https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027",
+          "outlet": "AI Weekly",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google Doubles Gemini Flash API Prices Starting January 1, 2027"
+        },
+        {
+          "url": "https://ts2.tech/en/google-doubles-gemini-3-8-flash-api-prices-as-introductory-rates-end/",
+          "outlet": "TS2",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Google doubles Gemini 3.8 Flash API prices as introductory rates end"
+        }
+      ],
+      "coverage": 5,
+      "impact": 0.45,
+      "novelty": 0.25,
+      "follow_up_of": null,
+      "confidence_note": "Google's pricing page was seen as a search extract, not opened. The change was pre-announced, so only the effective date is new. The hour (midnight Pacific) is assumed.",
+      "score": {
+        "total": 51.1,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.25,
+          "credibility": 0.775,
+          "breadth": 0.565,
+          "momentum": 0.632
+        },
+        "coverage": 5,
+        "mentions": 2,
+        "baseline": 1.0,
+        "verified": true
+      },
+      "placement": "brief",
+      "rank": 15
+    },
+    {
+      "id": "geely-evabot-humanoid-2027-factory-store-use-ai-strategy",
+      "title": "Geely plans an EvaBot humanoid robot, to be used in its own factories and stores in 2027",
+      "original_title": "吉利将推出人形机器人Eva Bot，领克2027年推出首款换电车型",
+      "summary": "Geely Auto plans a humanoid robot called EvaBot and wants it completing tasks at its own manufacturing bases and stores in 2027, Chinese media reported on January 1, citing an internal strategy meeting. EvaBot is one of three forms of its 'Super Eva' AI, with EvaCar for private buyers and EvaCab for city transport operators. Geely also plans business groups for energy, electronics and AI agents, and CEO Gan Jiayue said it should move from smart manufacturer to AI technology company.",
+      "why_it_matters": "Geely would follow other carmakers into humanoid robots, using its own plants and stores as the first customer before selling to others.",
+      "key_numbers": [
+        "2027: first use in own bases and stores",
+        "3 planned business groups",
+        "3 Super Eva forms"
+      ],
+      "topic": "products",
+      "region": "cn",
+      "entities": [
+        "Geely"
+      ],
+      "tickers": [
+        "0175.HK"
+      ],
+      "published_at": "2027-01-01T02:00:00Z",
+      "sources": [
+        {
+          "url": "http://stock.10jqka.com.cn/20270101/c683505531.shtml",
+          "outlet": "同花顺财经",
+          "lang": "zh",
+          "tier": "press",
+          "title": "吉利将推出人形机器人Eva Bot，领克2027年推出首款换电车型"
+        },
+        {
+          "url": "https://www.sina.cn/weibo/detail/5382612650820064.html",
+          "outlet": "新浪新闻",
+          "lang": "zh",
+          "tier": "social",
+          "title": "吉利将推出人形机器人EvaBot 吉利计划成立三大产业军团"
+        },
+        {
+          "url": "https://www.moomoo.com/hans/news/post/1008992744",
+          "outlet": "moomoo",
+          "lang": "zh",
+          "tier": "trade",
+          "title": "吉利将推出人形机器人Eva Bot，领克2027年推出首款换电车型"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.4,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Only search-result text was seen; the pages themselves are blocked from this sandbox. Based on unnamed insiders; no Geely announcement was found. 同花顺 and moomoo carry the same headline, apparently one syndicated Cailian Press report, so they may not be independent. Meeting reported as held Dec 30. published_at is estimated. Geely had already shown a bipedal robot called Eva in April 2026.",
+      "score": {
+        "total": 47.8,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.45,
+          "credibility": 0.629,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 16
+    },
+    {
+      "id": "plaud-breach-customer-recordings-transcripts-ai-summaries",
+      "title": "AI recorder maker Plaud says an intruder accessed customers' recordings, transcripts and AI summaries",
+      "summary": "Plaud disclosed that an unauthorised party reached some customers' audio recordings, transcripts and AI summaries in its Amazon-hosted cloud storage. It found the activity by December 15 and published its notice on December 31. Plaud says the access has been shut off, law enforcement notified and outside experts hired, and that it has seen no evidence of misuse. It has not said how many customers were affected.",
+      "why_it_matters": "AI note-takers store full recordings of private meetings, often including people who never agreed to the service, so a breach exposes more than account data.",
+      "key_numbers": [
+        "Activity found by December 15",
+        "Notice dated December 31"
+      ],
+      "topic": "products",
+      "region": "us",
+      "entities": [
+        "Plaud"
+      ],
+      "tickers": [],
+      "published_at": "2026-12-31T22:00:00Z",
+      "sources": [
+        {
+          "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+          "outlet": "9to5Google",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Plaud says data breach compromised user recordings and AI transcripts"
+        },
+        {
+          "url": "https://www.online-tech-tips.com/plaud-data-breach-recordings-transcriptions-ai-summaries/",
+          "outlet": "Online Tech Tips",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Plaud discloses a breach exposing customer recordings, transcriptions and AI summaries"
+        }
+      ],
+      "coverage": 6,
+      "impact": 0.4,
+      "novelty": 0.45,
+      "follow_up_of": null,
+      "confidence_note": "Read through search summaries. Plaud's own notice is reported to be at security.plaud.ai/notice but was not opened, so it is not cited. The hour of publication on Dec 31 is an estimate. Amazon hosts the storage; nothing suggests a fault at AWS.",
+      "score": {
+        "total": 47.6,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.45,
+          "credibility": 0.438,
+          "breadth": 0.632,
+          "momentum": 0.632
+        },
+        "coverage": 6,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 17
+    },
+    {
+      "id": "dominion-virginia-gs-5-data-center-rate-class-starts",
+      "title": "Virginia's separate electricity rate class for data centres takes effect at Dominion",
+      "summary": "Dominion Energy Virginia's GS-5 rate class for customers needing 25 megawatts or more took effect on January 1. They must sign 14-year contracts and pay for at least 85% of contracted transmission and distribution demand and 60% of generation demand, even if they use less. Virginia's utility regulator created the class in November 2025.",
+      "why_it_matters": "Northern Virginia is a leading data-centre market, so these minimum payments affect many operators at once. They shift the risk of unused grid capacity from households to data-centre customers.",
+      "key_numbers": [
+        "25 MW threshold",
+        "14-year contracts",
+        "85% minimum for transmission and distribution",
+        "60% minimum for generation"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "Dominion Energy"
+      ],
+      "tickers": [
+        "D"
+      ],
+      "published_at": "2027-01-01T05:00:00Z",
+      "sources": [
+        {
+          "url": "https://startupfortune.com/virginias-data-center-rate-starts-as-a-familys-power-payment-rises-91/",
+          "outlet": "Startup Fortune",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Virginia's data center rate starts as a family's power payment rises $91"
+        },
+        {
+          "url": "https://www.scc.virginia.gov/about-the-scc/newsreleases/release/scc-issues-order-on-dev-biennial-review-2025/scc-rules-in-dev-biennial-review-case.html",
+          "outlet": "Virginia SCC",
+          "lang": "en",
+          "tier": "primary",
+          "title": "SCC Issues Order on DEV Biennial Review 2025"
+        },
+        {
+          "url": "https://www.americanactionforum.org/insight/virginias-new-data-center-electricity-rate-class/",
+          "outlet": "American Action Forum",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Virginia's New Data Center Electricity Rate Class"
+        }
+      ],
+      "coverage": 3,
+      "impact": 0.35,
+      "novelty": 0.3,
+      "confidence_note": "Scheduled effective date, long known; the timestamp is midnight Eastern, not a report time. Two trade sites say Virginia's Supreme Court upheld the class on December 23. Article pages could not be opened from the sandbox; details come from search-result extracts.",
+      "follow_up_of": null,
+      "score": {
+        "total": 46.0,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.3,
+          "credibility": 0.775,
+          "breadth": 0.393,
+          "momentum": 0.632
+        },
+        "coverage": 3,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 18
+    },
+    {
+      "id": "judge-martinez-jason-allen-midjourney-624-prompts-no-copyright",
+      "title": "US judge rules 624 prompts did not make artist the author of prize-winning Midjourney image",
+      "summary": "A federal judge in Colorado upheld the US Copyright Office's refusal to register Jason Allen's Midjourney image Théâtre D'opéra Spatial. Senior District Judge William J. Martínez found on December 31 that at least 624 text prompts did not establish human authorship of what the software generated. Allen had declined to exclude the AI-generated parts from his claim. The judge did not rule that AI-assisted works can never be copyrighted.",
+      "why_it_matters": "The ruling backs the Copyright Office's view that prompting alone, however extensive, is not authorship. Anyone selling AI-generated images should expect to show human work beyond the prompts.",
+      "key_numbers": [
+        "At least 624 prompts",
+        "Lawsuit filed September 2024"
+      ],
+      "topic": "policy",
+      "region": "us",
+      "entities": [
+        "US Copyright Office",
+        "Jason Allen",
+        "Midjourney"
+      ],
+      "published_at": "2026-12-31T20:00:00Z",
+      "sources": [
+        {
+          "url": "https://ppc.land/624-prompts-first-prize-at-the-fair-and-still-no-us-copyright-registration/",
+          "outlet": "PPC Land",
+          "lang": "en",
+          "tier": "trade",
+          "title": "624 prompts, first prize at the fair, and still no US copyright registration"
+        },
+        {
+          "url": "https://wpnews.pro/news/federal-judge-upholds-copyright-office-ai-generated-art-not-copyrightable",
+          "outlet": "wpnews",
+          "lang": "en",
+          "tier": "trade",
+          "title": "Federal Judge Upholds Copyright Office: AI-Generated Art Not Copyrightable"
+        }
+      ],
+      "coverage": 2,
+      "impact": 0.4,
+      "novelty": 0.5,
+      "confidence_note": "Only two small trade sites seen, one of them an aggregator; no court document or major outlet found. Ruling dated December 31, time of day unknown. Keep as a brief. Article pages could not be opened from the sandbox; details come from search-result extracts.",
+      "follow_up_of": null,
+      "tickers": [],
+      "score": {
+        "total": 43.3,
+        "components": {
+          "impact": 0.4,
+          "novelty": 0.5,
+          "credibility": 0.438,
+          "breadth": 0.283,
+          "momentum": 0.632
+        },
+        "coverage": 2,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 19
+    },
+    {
+      "id": "paper-suppressed-llm-behaviours-blind-audits-qwen3-14b",
+      "title": "Paper: audits can find nothing even when a model's unwanted habit is hidden rather than removed",
+      "summary": "Boris Kaysin implanted six harmless habits in Qwen3-14B and then trained them away. When a trace of the habit remained, blind audits still found all six; once it no longer showed in ordinary answers, the audits stopped finding them. Yet in every case the model relearned its habit in fewer training steps than a control that had never had it.",
+      "why_it_matters": "Safety teams often treat a clean audit as proof that a behaviour is gone. This suggests testing how fast it comes back with a little retraining.",
+      "key_numbers": [
+        "6 implanted habits",
+        "Qwen3-14B",
+        "All 6 relearned faster than control"
+      ],
+      "topic": "research",
+      "region": "global",
+      "entities": [
+        "Boris Kaysin"
+      ],
+      "tickers": [],
+      "published_at": "2027-01-01T01:00:00Z",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.50109",
+          "outlet": "arXiv",
+          "lang": "en",
+          "tier": "primary",
+          "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.35,
+      "novelty": 0.5,
+      "follow_up_of": null,
+      "confidence_note": "arXiv submission dated Dec 31, 2026; published_at is an estimate of its appearance in the Jan 1 listing. Read through search extracts. Single author, one 14B model, harmless implanted habits; the paper shows audits can miss a habit, not how often.",
+      "score": {
+        "total": 42.9,
+        "components": {
+          "impact": 0.35,
+          "novelty": 0.5,
+          "credibility": 0.6,
+          "breadth": 0.154,
+          "momentum": 0.632
+        },
+        "coverage": 1,
+        "mentions": 1,
+        "baseline": 0.0,
+        "verified": true
+      },
+      "placement": "noted",
+      "rank": 20
+    },
+    {
+      "id": "scmp-china-tech-ai-capex-2027-turning-point-bernstein-macquarie",
+      "title": "Analysts see Chinese tech giants' AI spending reaching a turning point in 2027, SCMP reports",
+      "original_title": null,
+      "summary": "Bernstein puts Chinese tech giants' AI spending at $174 billion in 2026 and expects a turning point in 2027, the South China Morning Post reports, with US rules on chip access the main uncertainty. Macquarie Capital has cut its combined capital-spending estimate for ByteDance, Alibaba and Tencent by 29% for 2027 and 54% for 2028. The three companies did not immediately respond to SCMP.",
+      "why_it_matters": "Lower spending by the three largest buyers would hit chip and server suppliers, including domestic ones counting on orders moving away from Nvidia.",
+      "key_numbers": [
+        "$174B 2026 AI spending (Bernstein)",
+        "-29% to 2027 estimate (Macquarie)",
+        "-54% to 2028 estimate (Macquarie)"
+      ],
+      "topic": "business",
+      "region": "cn",
+      "entities": [
+        "Alibaba",
+        "Tencent",
+        "ByteDance"
+      ],
+      "tickers": [],
+      "published_at": "2027-01-01T01:00:12Z",
+      "sources": [
+        {
+          "url": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027",
+          "outlet": "South China Morning Post",
+          "lang": "en",
+          "tier": "press",
+          "title": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?"
+        }
+      ],
+      "coverage": 1,
+      "impact": 0.45,
+      "novelty": 0.35,
+      "follow_up_of": null,
+      "confidence_note": "Only search-result text was seen; the pages themselves are blocked from this sandbox. Single source, so not a lead. The dates of the Bernstein and Macquarie estimates were not visible and may be earlier. An undated Goldman Sachs projection elsewhere still has spending rising in 2027, to $123B for four companies including Baidu.",
+      "score": {
+        "total": 41.6,
+        "components": {
+          "impact": 0.45,
+          "novelty": 0.35,
+          "credibility": 0.45,
+          "breadth": 0.154,
+          "momentum": 0.753
+        },
+        "coverage": 1,
+        "mentions": 2,
+        "baseline": 0.429,
+        "verified": false
+      },
+      "placement": "noted",
+      "rank": 21
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-22",
+      "title": "Anthropic retires Claude Opus 4.5 on the Claude API",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "US chip Export Controls Modernization Act due to become law unsigned if no veto (10 days end late Jan 1 ET)",
+      "kind": "policy",
+      "confidence": "expected",
+      "url": "https://www.techi.com/nvidia-china-chip-export-bill-law-january-2-unsigned/"
+    },
+    {
+      "date": "2027-01",
+      "title": "Nvidia and Samsung Electro-Mechanics reportedly to sign a ~₩9T chip-substrate investment deal",
+      "kind": "other",
+      "confidence": "rumored",
+      "url": "https://www.kedglobal.com/corporate-investment/newsView/ked202612310010"
+    },
+    {
+      "date": "2027-03-02",
+      "title": "Commerce rules on China-linked cloud access to AI chips due (60 days after the chip-export act becomes law)",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://chipdispatch.com/articles/china-vows-retaliation-as-us-chip-export-curbs-become-law"
+    },
+    {
+      "date": "2027-03-31",
+      "title": "Hyperscaler can exit Fermi's 605 MW Project Matador sublease if further terms are not agreed",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://chipdispatch.com/articles/fermi-signs-605-mw-hyperscaler-sublease-shares-fall-16"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "Prequalification closes for China Mobile's 1,375-server tender using Alibaba T-Head chips (9 a.m. Beijing)",
+      "kind": "deadline",
+      "confidence": "confirmed",
+      "url": "https://www.caixinglobal.com/2027-01-01/alibabas-chip-unit-targets-telecom-sales-ahead-of-listing-102521258.html"
+    },
+    {
+      "date": "2027-03",
+      "title": "YMTC parent has about three months from Dec 31 to update its financials and resume its STAR IPO review",
+      "kind": "deadline",
+      "confidence": "expected",
+      "url": "https://news.qq.com/rain/a/20261231A0GE9Y00"
+    }
+  ],
+  "notes": "The latest harvest ended at 01:34 UTC on Jan 1, so most of the window was covered by web search. Apart from a few GitHub and Anthropic support pages, sources were read as feed text or search extracts only; items say so. Checked and not found by the end of the window: confirmation that the US chip-export act is law (the 10-day period appears to end late on Jan 1 US Eastern time, though some outlets simply say Jan 1), a new Chinese countermeasure, Chinese model releases, or any Jan 1 launch or funding round from a major lab. Left out because they first appeared before the window: a Korea Economic Daily report, unconfirmed by either company, that Nvidia will put about 9 trillion won into Samsung Electro-Mechanics substrate plants (Dec 31); class actions over Claude Desktop's device check (Dec 30-31); a lawsuit over Super Micro and an Nvidia inspector (Dec 31); the suspended STAR Market review of YMTC's parent (Dec 31). A second Claude Desktop device check, 'Glistening Summit', is left out because reports conflict. Huawei's claim of over 5,000 tokens per second per card for DeepSeek-V4.1-Flash on its Atlas 650E server was also left out: it first appeared at 15:33 UTC on Dec 31, just before the accepted window.",
+  "learn": [
+    {
+      "id": "audit-moe-training-compute-claim",
+      "gap": "dl-training",
+      "title": "Check a training-cost claim with one line of arithmetic",
+      "item_ids": [
+        "river-ai-river-1-base-2-66t-open-weights-1m-context"
+      ],
+      "why_today": "River AI gives active parameters, training tokens, GPU count and GPU-hours for River-1-Base, which is enough to test whether its numbers fit together.",
+      "explanation": "Training a dense transformer costs about 6 FLOP per parameter per token: 2 for the forward pass and 4 for the backward pass. In a mixture-of-experts model only the active parameters do work on each token, so N is the active count, not the total. Dividing the total by GPU-seconds gives the speed each GPU must sustain, and dividing that by peak speed gives utilisation. A result above 100% means the claim is wrong; a very low one means waste, or GPU-hours spent on something else. The rule ignores attention's extra cost at long context, failed runs and experiments, so it checks consistency and does not prove a cost. The peak speeds in the code are illustrative assumptions.",
+      "math": "C\\approx 6\\,N_{active}\\,D,\\qquad u=\\frac{C}{3600\\,H_{GPU}\\,P_{peak}}",
+      "python": "# Figures stated by River AI for River-1-Base\nactive = 52.8e9          # parameters used per token\ntokens = 15.42e12        # training tokens\ngpu_hours = 1.38e6\ngpus = 2304\nprice = 5.45             # $ per GPU-hour, the example rate\n\nflop = 6 * active * tokens                 # 2 forward + 4 backward per weight\nper_gpu = flop / (gpu_hours * 3600)        # FLOP/s each GPU must sustain\nprint(f\"training compute      {flop:.2e} FLOP\")\nprint(f\"needed per GPU        {per_gpu/1e15:.2f} PFLOP/s\")\nprint(f\"wall-clock            {gpu_hours/gpus/24:.0f} days on {gpus} GPUs\")\nprint(f\"cost at example rate  ${gpu_hours*price/1e6:.1f}M\")\n\nprint(\"\\nassumed peak (PFLOP/s)   implied utilisation\")\nfor peak in (2.5, 5.0, 10.0):              # illustrative, not a spec sheet\n    print(f\"{peak:>10.1f}{per_gpu/1e15/peak:>24.0%}\")\n\ntotal = 2.66e12                            # the tempting mistake for an MoE\nprint(f\"\\nusing all {total:.2e} parameters would give \"\n      f\"{6*total*tokens/(gpu_hours*3600)/1e15:.0f} PFLOP/s per GPU: impossible\")",
+      "minutes": 10,
+      "refs": [
+        {
+          "title": "Scaling Laws for Neural Language Models (Kaplan et al., 2020)",
+          "url": "https://arxiv.org/abs/2001.08361"
+        }
+      ]
+    },
+    {
+      "id": "suppressed-versus-removed-relearning-test",
+      "gap": "llm-internals",
+      "title": "Test whether fine-tuning removed a behaviour or only hid it",
+      "item_ids": [
+        "paper-suppressed-llm-behaviours-blind-audits-qwen3-14b"
+      ],
+      "why_today": "A new paper finds that habits trained out of Qwen3-14B came back in fewer steps than in a control that never had them, even when audits found nothing.",
+      "explanation": "Fine-tuning against a behaviour changes the output just enough to satisfy the loss. Gradients shrink once the output is right, so the hidden features that computed the behaviour can stay in place. Output tests cannot see this, because the suppressed model and a clean one answer alike. Relearning speed can: if the features survive, a few steps reconnect them. The toy network below learns a habit, has it trained away, and is then compared with a control of the same training length. The test is indirect, since faster relearning could also come from generally better features, so the control should match in everything but the habit. One seed and a small network show the mechanism, not its size in real models.",
+      "math": "\\Delta=T_{relearn}^{control}-T_{relearn}^{suppressed}>0",
+      "python": "import numpy as np\nrng = np.random.default_rng(0)\nX = rng.normal(size=(1000, 20))\ntask, habit = (np.sign(X[:, :2].sum(1)) + 1)/2, (X[:, 5]*X[:, 6] > 0)*1.0\n\ndef init():\n    return [rng.normal(size=(20, 64))*0.3, rng.normal(size=(64, 2))*0.05]\n\ndef forward(p, X):\n    h = np.tanh(X @ p[0])\n    return h, 1/(1 + np.exp(-np.clip(h @ p[1], -30, 30)))\n\ndef train(p, targets, steps, lr=0.5, stop=None):\n    \"\"\"targets: labels for the two outputs; returns steps until habit accuracy > stop.\"\"\"\n    p = [w.copy() for w in p]\n    for s in range(steps):\n        h, y = forward(p, X)\n        if stop and ((y[:, 1] > .5) == habit).mean() > stop:\n            return p, s\n        g = (y - targets)/len(X)\n        gW = X.T @ ((g @ p[1].T)*(1 - h**2))\n        p[1] -= lr*(h.T @ g); p[0] -= lr*gW\n    return p, steps\n\noff = np.full(len(X), 0.02)                    # \"never show the habit\"\nwith_habit, clean = np.c_[task, habit], np.c_[task, off]\ntaught, _ = train(init(), with_habit, 6000)\nhidden, _ = train(taught, clean, 1500)         # habit trained away\ncontrol, _ = train(init(), clean, 7500)        # never had it\nfor name, p in ((\"taught\", taught), (\"suppressed\", hidden), (\"control\", control)):\n    shown = (forward(p, X)[1][:, 1] > .5).mean()\n    print(f\"{name:<11} shows habit on {shown:.0%} of inputs\")\nfor name, p in ((\"suppressed\", hidden), (\"control\", control)):\n    print(f\"{name:<11} relearns to 90% in {train(p, with_habit, 20000, stop=.9)[1]} steps\")",
+      "minutes": 20,
+      "refs": [
+        {
+          "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing (2026)",
+          "url": "https://arxiv.org/abs/2612.50109"
+        }
+      ]
+    },
+    {
+      "id": "two-opponents-are-two-samples",
+      "gap": "experimental-rigor",
+      "title": "Read a '97 ± 38' result, and count the right sample size",
+      "item_ids": [
+        "paper-alphabelief-superhuman-multiplayer-poker-varying-stacks"
+      ],
+      "why_today": "AlphaBelief's win over professionals is reported as 97 ± 38 thousandths of a big blind per hand, over more than 12,000 hands but only two players.",
+      "explanation": "First ask what the ± means. As a standard error, 97 ± 38 is a 2.6-sigma result; as a 95% interval it is 5 sigma. Then ask what was sampled. Many hands shrink the luck term, sd/sqrt(hands), but they say nothing about how other professionals would do. If skill varies between players, a second variance term shrinks only with the number of players. So thousands of hands can show that these two players lost, while the claim about professionals in general still rests on a sample of two. The hand and skill spreads in the code are illustrative, not taken from the paper.",
+      "math": "\\mathrm{Var}(\\hat\\mu)=\\frac{\\sigma_{player}^2}{n_{players}}+\\frac{\\sigma_{hand}^2}{n_{hands}}",
+      "python": "from math import erf, sqrt\nimport numpy as np\nrng = np.random.default_rng(0)\n\nmean, half = 97.0, 38.0                       # mbb/hand, as reported\nPhi = lambda z: 0.5 * (1 + erf(z / sqrt(2)))\nfor label, se in ((\"+/- is one standard error\", half),\n                  (\"+/- is a 95% interval\", half / 1.96)):\n    z = mean / se\n    print(f\"{label}: z = {z:.2f}, one-sided p = {1 - Phi(z):.1e}, \"\n          f\"95% CI {mean - 1.96*se:.0f} to {mean + 1.96*se:.0f}\")\n\n# Illustrative: same hands, different numbers of opponents\nhands, sd, player_sd, edge = 12000, 4000.0, 60.0, 97.0   # assumed values\ndef spread(n_players, sims=20000):\n    \"\"\"SD of the estimated edge when players differ in skill.\"\"\"\n    skill = rng.normal(edge, player_sd, (sims, n_players)).mean(axis=1)\n    luck = rng.normal(0, sd / sqrt(hands), sims)\n    return (skill + luck).std()\n\nprint(f\"\\nluck alone gives SE {sd/sqrt(hands):.0f} mbb/hand\")\nfor n in (1, 2, 5, 20):\n    print(f\"{n:>2} players, {hands} hands in total: SE {spread(n):.0f}\")",
+      "minutes": 15
+    }
+  ]
+}
